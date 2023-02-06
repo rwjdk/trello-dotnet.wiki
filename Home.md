@@ -1,3 +1,5 @@
-Welcome to the TrelloDotNet wiki!
+# Welcome to the TrelloDotNet wiki!
 
-[TrelloClient](TrelloClient)
+## Topics
+- [TrelloClient](TrelloClient)
+- [TrelloClientOptions](TrelloClientOptions)
