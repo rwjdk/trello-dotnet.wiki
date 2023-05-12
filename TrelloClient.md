@@ -182,4 +182,11 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Wehook Features
 | Feature | Description |
 |:---|:---|
-| []() | |
+| [AddWebhookAsync](AddWebhookAsync) | Add a new Webhook |
+| [UpdateWebhookAsync](UpdateWebhookAsync) | Update a webhook |
+| [DeleteWebhookAsync](DeleteWebhookAsync) | Delete a Webhook (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteWebhooksByCallbackUrlAsync](DeleteWebhooksByCallbackUrlAsync) | Delete Webhooks using indicated Callback URL (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteWebhooksByTargetModelIdAsync](DeleteWebhooksByTargetModelIdAsync) | Delete Webhooks using indicated target ModelId (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [GetWebhooksForCurrentTokenAsync](GetWebhooksForCurrentTokenAsync) | Get Webhooks linked with the current Token used to authenticate with the API|
+| [GetWebhookAsync](GetWebhookAsync) | Get a Webhook from its Id |
+| [UpdateWebhookByCallbackUrlAsync](UpdateWebhookByCallbackUrlAsync) | Replace callback URL for one or more Webhooks |
