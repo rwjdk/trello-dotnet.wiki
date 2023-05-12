@@ -78,42 +78,48 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Checklist Features
 | Feature| Description |
 |:---|:---|
-| | |
+| [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card |
+| [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card based on an existing checklist (as a copy) |
+| [UpdateChecklistItemAsync](UpdateChecklistItemAsync) | Update a Check-item on a Card |
+| [GetChecklistAsync](GetChecklistAsync) | Get a Checklist with a specific Id |
+| [GetChecklistsOnBoardAsync](GetChecklistsOnBoardAsync) | Get a list of Checklists that are used on cards on a specific Board |
+| [GetChecklistsOnCardAsync](GetChecklistsOnCardAsync) | Get a list of Checklists that are used on a specific card |
+| [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist (WARNING: THERE IS NO WAY GOING BACK!!!) |
 
 ### Comments Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Cover Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Custom Field Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Generic Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Label Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### List Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Member Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Membership Features
 | Feature| Description |
