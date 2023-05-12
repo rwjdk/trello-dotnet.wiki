@@ -20,6 +20,9 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 |:---|:---|
 | `ApiCallExceptionOption` | Control level of URL Details are shown in Exceptions from calls to the API |
 | `AllowDeleteOfBoards` | Controls if it is allowed to delete Boards (secondary confirmation) |
+| `IncludeCustomFieldsInCardGetMethods` | Control if cards should retrieve Custom Fields when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Custom fields) |
+|`IncludeAttachmentsInCardGetMethods`|Control if cards should retrieve Attachments when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Attachments)|
+|`AllowDeleteOfOrganizations`| Controls if it is allowed to delete Organizations (secondary confirmation) |
 
 ## Features of the API
 
