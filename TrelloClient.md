@@ -12,7 +12,7 @@ In order to instantiate the client you need to provide:
 TrelloClient client = new TrelloClient("APIKey", "TOKEN");
 ```
 
-### Methods
+### Action Features
 
 | Method | Description |
 |:---|:---|
@@ -20,3 +20,32 @@ TrelloClient client = new TrelloClient("APIKey", "TOKEN");
 | [GetActionsOnCardAsync](GetActionsOnCardAsync) | Get the most recent Actions (Changelog Events) on a Card |
 |   |   |
 
+### Attachment Features
+
+### Board Features
+
+### Card Features
+
+### Checklist Features
+
+### Comments Features
+
+### Cover Features
+
+### Custom Field Features
+
+### Generic Features
+
+### Label Features
+
+### List Features
+
+### Member Features
+
+### Membership Features
+
+### Organization Features
+
+### Sticker Features
+
+### Wehook Features
