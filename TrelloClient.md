@@ -120,6 +120,9 @@ Custom Fields are as the name says, fields that you can make yourself in order t
 | [GetCustomFieldsOnBoardAsync](GetCustomFieldsOnBoardAsync) | Get Custom Fields of a Board |
 
 ### Generic Features
+This API does not cover every single little or obscure feature the Trello API has to offer, but it could be that you wish to use something that is not exposed anyway. For that reason, Generic Post, Put, Get, and Delete Methods exist in the API where you can provide the endpoint, parameters and the API will take care of all the core stuff of the call
+>Tip: If you feel it should be in the product then submit it on the [Issues](https://github.com/rwjdk/TrelloDotNet/issues) page). 
+
 | Feature| Description |
 |:---|:---|
 | [PostAsync](PostAsync) | Custom Post Method to be used on unexposed features of the API |
@@ -128,6 +131,8 @@ Custom Fields are as the name says, fields that you can make yourself in order t
 | [DeleteAsync](DeleteAsync) | Custom Delete Method to be used on unexposed features of the API |
 
 ### Label Features
+Labels (or Tags as they are called in other systems) can be assigned to Cards to categorize them. The API provides both CRUD operations for the management of Labels (they belong to a board) and the add/removal of labels on Cards.
+
 | Feature| Description |
 |:---|:---|
 | [AddLabelsToCardAsync](AddLabelsToCardAsync) | Add a Label to a Card |
@@ -139,6 +144,7 @@ Custom Fields are as the name says, fields that you can make yourself in order t
 | [DeleteLabelAsync](DeleteLabelAsync) | Delete a Label from the board and remove it from all cards it was added to (WARNING: THERE IS NO WAY GOING BACK!!!). If you are looking to remove a label from a Card then see 'RemoveLabelsFromCardAsync' and 'RemoveAllLabelsFromCardAsync' |
 
 ### List Features
+Lists are the 'Columns' you see on your Board and hold your Cards. They are pretty simple structures with just an Id and a Name. Via the API you can do standard CRUD operations.
 | Feature| Description |
 |:---|:---|
 | [AddListAsync](AddListAsync) |  Add a List to a Board |
@@ -151,6 +157,7 @@ Custom Fields are as the name says, fields that you can make yourself in order t
 | [GetListsOnBoardAsync](GetListsOnBoardAsync) | Get Lists (Columns) on a Board |
 
 ### Member Features
+`Members` are the users of Trello, and via the API you can manage invites and access to `Boards` and `Organizations`, as well as the assignment of them to `Cards`
 | Feature| Description |
 |:---|:---|
 | [GetMembersOfBoardAsync](GetMembersOfBoardAsync) | Get the Members (users) of a board |
