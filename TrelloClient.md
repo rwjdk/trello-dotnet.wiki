@@ -11,3 +11,12 @@ In order to instantiate the client you need to provide:
 ```cs
 TrelloClient client = new TrelloClient("APIKey", "TOKEN");
 ```
+
+### Methods
+
+| Method | Description |
+|:---|:---|
+| [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
+| [GetActionsOnCardAsync](GetActionsOnCardAsync) | Get the most recent Actions (Changelog Events) on a Card |
+|   |   |
+
