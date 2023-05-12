@@ -144,24 +144,35 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Member Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [GetMembersOfBoardAsync](GetMembersOfBoardAsync) | Get the Members (users) of a board |
+| [GetMembersOfCardAsync](GetMembersOfCardAsync) | Get the Members (users) of a Card |
+| [GetMemberAsync](GetMemberAsync) | Get a Member with a specific Id |
+| [AddMembersToCardAsync](AddMembersToCardAsync) | Add one or more Members to a Card |
+| [RemoveMembersFromCardAsync](RemoveMembersFromCardAsync) | Remove a Member of a Card |
+| [RemoveAllMembersFromCardAsync](RemoveAllMembersFromCardAsync) | Remove all Members of a Card |
+| [AddMemberToBoardAsync](AddMemberToBoardAsync) | Add a Member to a board (aka give them access) |
+| [InviteMemberToBoardViaEmailAsync](InviteMemberToBoardViaEmailAsync) | Invite a Member to a board via email (aka give them access) |
+| [RemoveMemberFromBoardAsync](RemoveMemberFromBoardAsync) | Remove a Member from a board (aka revoke access) |
+| [GetTokenMemberAsync](GetTokenMemberAsync) | Get information about the Member that owns the token used by this TrelloClient |
+| [GetMembersOfOrganizationAsync](GetMembersOfOrganizationAsync) | Get the Members (users) of an Organization |
 
 ### Membership Features
 | Feature| Description |
 |:---|:---|
-| | |
+| [GetMembershipsOfBoardAsync](GetMembershipsOfBoardAsync)  |The Membership Information for a board (aka if Users are Admin, Normal or Observer) |
+| [UpdateMembershipTypeOfMemberOnBoardAsync](UpdateMembershipTypeOfMemberOnBoardAsync) | Change the membership-type of a member Member on a board (Example make them Admin) |
 
 ### Organization Features
 | Feature| Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Sticker Features
 | Feature | Description |
 |:---|:---|
-| | |
+| []() | |
 
 ### Wehook Features
 | Feature | Description |
 |:---|:---|
-| | |
+| []() | |
