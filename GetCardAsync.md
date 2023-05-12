@@ -1,6 +1,6 @@
 Get a Card by its Id 
 
-> Use [this video](https://youtu.be/aWYEg1wPVYY) to find the Id of a Card
+> Tip: Use [this video](https://youtu.be/aWYEg1wPVYY) to find the Id of a Card
 
 ### Signature
 ```cs
