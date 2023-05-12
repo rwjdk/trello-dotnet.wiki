@@ -39,12 +39,22 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Attachment Features
 | Feature| Description |
 |:---|:---|
-| | |
+| [GetAttachmentsOnCardAsync](GetAttachmentsOnCardAsync) | Get Attachments on a card |
+| [DeleteAttachmentOnCardAsync](DeleteAttachmentOnCardAsync) | Delete an Attachments on a card |
+| [AddAttachmentToCardAsync](AddAttachmentToCardAsync) | Add an Attachment to a Card |
 
 ### Board Features
 | Feature| Description |
 |:---|:---|
-| | |
+| [AddBoardAsync](AddBoardAsync) | Add a new Board |
+| [CloseBoardAsync](CloseBoardAsync) | Close (Archive) a Board |
+| [ReOpenBoardAsync](ReOpenBoardAsync) | ReOpen a Board |
+| [UpdateBoardAsync](UpdateBoardAsync) | Update a Board |
+| [DeleteBoardAsync](DeleteBoardAsync) | Delete an entire board (WARNING: THERE IS NO WAY GOING BACK!!!). Alternative use CloseBoard() for non-permanency |
+| [GetBoardAsync](GetBoardAsync) | Get a Board by its Id |
+| [GetBoardsForMemberAsync](GetBoardsForMemberAsync) | Get the Boards that the specified member has access to |
+| [GetBoardsCurrentTokenCanAccessAsync](GetBoardsCurrentTokenCanAccessAsync) | Get the Boards that the token provided to the TrelloClient can Access |
+| [GetBoardsInOrganization](GetBoardsInOrganization) | Get the Boards in an Organization |
 
 ### Card Features
 | Feature| Description |
