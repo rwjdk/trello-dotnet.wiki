@@ -28,38 +28,85 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 
 ### Action Features
 
-| Method | Description | Trello API Reference |
-|:---|:---|:---|
+| Feature | Description |
+|:---|:---|
 | [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
 | [GetActionsOnCardAsync](GetActionsOnCardAsync) | Get the most recent Actions (Changelog Events) on a Card |
-|   |   |
+| [GetActionsForListAsync](GetActionsForListAsync) | Get the most recent Actions (Changelog Events) for a List |
+| [GetActionsForMemberAsync](GetActionsForMemberAsync) | Get the most recent Actions (Changelog Events) for a Member |
+| [GetActionsForOrganizationsAsync](GetActionsForOrganizationsAsync) | Get the most recent Actions (Changelog Events) for an Organization |
 
 ### Attachment Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Board Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Card Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Checklist Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Comments Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Cover Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Custom Field Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Generic Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Label Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### List Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Member Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Membership Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Organization Features
+| Feature| Description |
+|:---|:---|
+| | |
 
 ### Sticker Features
+| Feature | Description |
+|:---|:---|
+| | |
 
 ### Wehook Features
+| Feature | Description |
+|:---|:---|
+| | |
