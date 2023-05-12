@@ -27,7 +27,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ## Features of the API
 
 ### Action Features
-
+Actions in Trello are the 'things' the Members... There are common things like 'Create a Card' or 'Add a Label to a Card', and more obscure things like example 'Accept Enterprise Join Request'. In total, there are over 75 different types of Actions (There is a list of them in `TrelloDotNet.Model.Webhook.WebhookActionTypes`). You can retrieve these events via the API to example get a list of things that happened on a specific card. NB: You can max get the last 1000 Actions that have happened.
 | Feature | Description |
 |:---|:---|
 | [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
@@ -37,6 +37,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [GetActionsForOrganizationsAsync](GetActionsForOrganizationsAsync) | Get the most recent Actions (Changelog Events) for an Organization |
 
 ### Attachment Features
+Cards can have Attachments of various types (Links and Files) and these methods allow you to add, get and delete the attachments.
 | Feature| Description |
 |:---|:---|
 | [GetAttachmentsOnCardAsync](GetAttachmentsOnCardAsync) | Get Attachments on a card |
@@ -44,6 +45,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [AddAttachmentToCardAsync](AddAttachmentToCardAsync) | Add an Attachment to a Card |
 
 ### Board Features
+Boards are where you have your Lists (and Cards on those lists). The API gives standard CRUD features (good if you programmatically wish to spin up template Boards in large organizations). A Board's 'parent' is an Organization (Workspace)
 | Feature| Description |
 |:---|:---|
 | [AddBoardAsync](AddBoardAsync) | Add a new Board |
@@ -57,6 +59,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [GetBoardsInOrganization](GetBoardsInOrganization) | Get the Boards in an Organization |
 
 ### Card Features
+Cards are the main feature of any Trello Board. There are associated with a List and have various core fields (Name, Description, Dates) and Links to other Trello artifacts (Labels, Members, Checklists, Attachments, Stickers, and Covers). Via the API you can do standard CRUD operations and link/unlink the other artifacts.
 | Feature| Description |
 |:---|:---|
 | [AddCardAsync](AddCardAsync) | Add a Card |
@@ -76,6 +79,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [SetStartDateAndDueDateOnCardAsync](SetStartDateAndDueDateOnCardAsync) | Set Start and Due Date on a card |
 
 ### Checklist Features
+On a Card, you can have one or more Checklists that are essential 'SubTasks' for the Card. If you are a free user they are simple checklists, while on a premium account, you can also assign members and due dates to each Check-item. Via the API you can do standard CRUD operations.
 | Feature| Description |
 |:---|:---|
 | [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card |
@@ -87,6 +91,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist (WARNING: THERE IS NO WAY GOING BACK!!!) |
 
 ### Comments Features
+On a Card, the Members of a Board can add Comments (Comments in Trello are essentially special Actions so they will also appear there). Via the API you can do standard CRUD operations.
 | Feature| Description |
 |:---|:---|
 | [AddCommentAsync](AddCommentAsync) | Add a new Comment on a Card |
@@ -96,6 +101,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card (Note: this method can max return up to 50 comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned]) |
 
 ### Cover Features
+Covers are a special visual feature on Cards that can help the card stand out (color at, the top, the full coloring of the card, or have an image at the top of the card). Via the API you can do standard CRUD operations for covers.
 | Feature| Description |
 |:---|:---|
 | [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync)) |
@@ -103,6 +109,9 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [RemoveCoverFromCardAsync](RemoveCoverFromCardAsync) | Remove a cover from a Card |
 
 ### Custom Field Features
+NB: Custom Fields are a Premium Trello Feature only :-/
+Custom Fields are as the name says, fields that you can make yourself in order to add custom values to cards. As an example, Trello does not have a default 'Priority' field, but with a custom field, you could make one.
+
 | Feature| Description |
 |:---|:---|
 | [UpdateCustomFieldValueOnCardAsync](UpdateCustomFieldValueOnCardAsync) | Update a Custom field on a Card |
