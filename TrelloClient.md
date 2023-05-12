@@ -113,7 +113,10 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Generic Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [PostAsync](PostAsync) | Custom Post Method to be used on unexposed features of the API |
+| [PutAsync](PutAsync) | Custom Put Method to be used on unexposed features of the API |
+| [GetAsync](GetAsync) | Custom Get Method to be used on unexposed features of the API |
+| [DeleteAsync](DeleteAsync) | Custom Delete Method to be used on unexposed features of the API |
 
 ### Label Features
 | Feature| Description |
