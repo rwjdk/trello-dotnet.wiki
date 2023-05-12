@@ -162,7 +162,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [GetMembershipsOfBoardAsync](GetMembershipsOfBoardAsync)  |The Membership Information for a board (aka if Users are Admin, Normal or Observer) |
 | [UpdateMembershipTypeOfMemberOnBoardAsync](UpdateMembershipTypeOfMemberOnBoardAsync) | Change the membership-type of a member Member on a board (Example make them Admin) |
 
-### Organization (Workspace) Features
+### Organization Features
 | Feature| Description |
 |:---|:---|
 | [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
