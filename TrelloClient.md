@@ -27,7 +27,7 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 ## Features of the API
 
 ### Action Features
-`Actions` in Trello are the 'things' the Members... There are common things like 'Create a Card' or 'Add a Label to a Card', and more obscure things like example 'Accept Enterprise Join Request'. In total, there are over 75 different types of `Actions` (There is a list of them in `TrelloDotNet.Model.Webhook.WebhookActionTypes`). You can retrieve these events via the API to example get a list of things that happened on a specific card. NB: You can max get the last `1000 Actions` that have happened.
+`Actions` in Trello are the 'things' the `Members` do on a `Board`... There are common things like 'Create a Card' or 'Add a Label to a Card', and more obscure things like example 'Accept Enterprise Join Request'. In total, there are over 75 different types of `Actions` (There is a list of them in `TrelloDotNet.Model.Webhook.WebhookActionTypes`). You can retrieve these events via the API to example get a list of things that happened on a specific card. NB: You can max get the last `1000 Actions` that have happened.
 | Feature | Description |
 |:---|:---|
 | [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
