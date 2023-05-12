@@ -7,7 +7,7 @@ In order to instantiate the client you need to provide:
 - [`Options`](TrelloClientOptions) (Optional)
 - `HttpClient` (Optional)
 
-### Example
+**Example**
 ```cs
 TrelloClient client = new TrelloClient("APIKey", "TOKEN");
 ```
