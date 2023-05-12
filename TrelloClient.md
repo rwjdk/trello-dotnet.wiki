@@ -162,15 +162,22 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [GetMembershipsOfBoardAsync](GetMembershipsOfBoardAsync)  |The Membership Information for a board (aka if Users are Admin, Normal or Observer) |
 | [UpdateMembershipTypeOfMemberOnBoardAsync](UpdateMembershipTypeOfMemberOnBoardAsync) | Change the membership-type of a member Member on a board (Example make them Admin) |
 
-### Organization Features
+### Organization (Workspace) Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
+| [AddOrganizationAsync](AddOrganizationAsync) | Create a new Organization (Workspace) |
+| [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
+| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization include all Boards it contains (WARNING: THERE IS NO WAY GOING BACK!!!) |
 
 ### Sticker Features
 | Feature | Description |
 |:---|:---|
-| []() | |
+| [AddStickerToCardAsync](AddStickerToCardAsync) | Add a sticker to a card |
+| [UpdateStickerAsync](UpdateStickerAsync) | Update a sticker |
+| [GetStickersOnCardAsync](GetStickersOnCardAsync) | Get List of Stickers on a card |
+| [GetStickerAsync](GetStickerAsync) | Get a Stickers with a specific Id |
+| [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker (WARNING: THERE IS NO WAY GOING BACK!!!) |
 
 ### Wehook Features
 | Feature | Description |
