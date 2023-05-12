@@ -132,13 +132,14 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### List Features
 | Feature| Description |
 |:---|:---|
-| []() | |
-| []() | |
-| []() | |
-| []() | |
-| []() | |
-| []() | |
-| []() | |
+| [AddListAsync](AddListAsync) |  Add a List to a Board |
+| [ArchiveListAsync](ArchiveListAsync) | Archive a List |
+| [ReOpenListAsync](ReOpenListAsync) | Reopen a List (Send back to the board) |
+| [UpdateListAsync](UpdateListAsync) | Update a List |
+| [MoveListToBoardAsync](MoveListToBoardAsync) | Move an entire list to another board |
+| [GetListsOnBoardFilteredAsync](GetListsOnBoardFilteredAsync) | Get Lists on board based on their status |
+| [GetListAsync](GetListAsync) | Get a specific List (Column) based on its Id |
+| [GetListsOnBoardAsync](GetListsOnBoardAsync) | Get Lists (Columns) on a Board |
 
 ### Member Features
 | Feature| Description |
