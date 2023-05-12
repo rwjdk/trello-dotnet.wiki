@@ -89,17 +89,26 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Comments Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [AddCommentAsync](AddCommentAsync) | Add a new Comment on a Card |
+| [UpdateCommentActionAsync](UpdateCommentActionAsync) | Update a comment Action (aka only way to update comments as they are not seen as their own objects) |
+| [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment (WARNING: THERE IS NO WAY GOING BACK!!!). |
+| [GetAllCommentsOnCardAsync](GetAllCommentsOnCardAsync) | Get All Comments on a Card |
+| [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card (Note: this method can max return up to 50 comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned]) |
 
 ### Cover Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync)) |
+| [AddCoverToCardAsync](AddCoverToCardAsync) | Add a Cover to a card. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync) |
+| [RemoveCoverFromCardAsync](RemoveCoverFromCardAsync) | Remove a cover from a Card |
 
 ### Custom Field Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [UpdateCustomFieldValueOnCardAsync](UpdateCustomFieldValueOnCardAsync) | Update a Custom field on a Card |
+| [ClearCustomFieldValueOnCardAsync](ClearCustomFieldValueOnCardAsync) | Clear a Custom field on a Card |
+| [GetCustomFieldItemsForCardAsync](GetCustomFieldItemsForCardAsync) | Get Custom Fields for a Card (Tip: Use Extension methods GetCustomFieldValueAsXYZ for a handy way to get values) |
+| [GetCustomFieldsOnBoardAsync](GetCustomFieldsOnBoardAsync) | Get Custom Fields of a Board |
 
 ### Generic Features
 | Feature| Description |
