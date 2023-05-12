@@ -2,21 +2,30 @@ This is the Main Client to communicate with the Trello API (aka everything is do
 
 ## Creating a new TrelloClient
 In order to instantiate the client you need to provide:
-- `ApiKey` (Required)
-- `Token` (Required)
-- [`Options`](TrelloClientOptions) (Optional)
-- `HttpClient` (Optional)
+| Option | Description | 
+|:---|:---|
+| `ApiKey` (Required) | The Trello API Key you get on https://trello.com/power-ups/admin/ |
+| `Token` (Required) | Your Authorization Token you generate get on https://trello.com/power-ups/admin/ |
+| `Options` (Optional) | Various options for the client (if null default options will be used) See below for details |
+| `HttpClient` (Optional) | Optional HTTP Client if you wish to specify it on your own (else an internal static HttpClient will be used for re-use) |
 
 **Example**
 ```cs
 TrelloClient client = new TrelloClient("APIKey", "TOKEN");
 ```
 
+### TrelloClientOptions
+The TrelloClientOptions can be passed optionally to the TrelloClient Constructor with the following options:
+| Option | Description | 
+|:---|:---|
+| `ApiCallExceptionOption` | Control level of URL Details are shown in Exceptions from calls to the API |
+| `AllowDeleteOfBoards` | Controls if it is allowed to delete Boards (secondary confirmation) |
+
 ## Features of the API
 
 ### Action Features
 
-| Method | Description | Trello API Reference
+| Method | Description | Trello API Reference |
 |:---|:---|:---|
 | [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
 | [GetActionsOnCardAsync](GetActionsOnCardAsync) | Get the most recent Actions (Changelog Events) on a Card |
