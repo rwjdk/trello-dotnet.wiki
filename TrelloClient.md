@@ -121,11 +121,23 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 ### Label Features
 | Feature| Description |
 |:---|:---|
-| []() | |
+| [AddLabelsToCardAsync](AddLabelsToCardAsync) | Add a Label to a Card |
+| [RemoveLabelsFromCardAsync](RemoveLabelsFromCardAsync) | Remove a Label of a Card |
+| [RemoveAllLabelsFromCardAsync](RemoveAllLabelsFromCardAsync) | Remove all Labels of a Card |
+| [GetLabelsOfBoardAsync](GetLabelsOfBoardAsync) | Get List of Labels defined for a board |
+| [AddLabelAsync](AddLabelAsync) | Add a new label to the Board (Not to be confused with '[AddLabelsToCardAsync](AddLabelsToCardAsync)' that assign labels to cards) |
+| [UpdateLabelAsync](UpdateLabelAsync) | Update the definition of a label (Name and Color) |
+| [DeleteLabelAsync](DeleteLabelAsync) | Delete a Label from the board and remove it from all cards it was added to (WARNING: THERE IS NO WAY GOING BACK!!!). If you are looking to remove a label from a Card then see 'RemoveLabelsFromCardAsync' and 'RemoveAllLabelsFromCardAsync' |
 
 ### List Features
 | Feature| Description |
 |:---|:---|
+| []() | |
+| []() | |
+| []() | |
+| []() | |
+| []() | |
+| []() | |
 | []() | |
 
 ### Member Features
