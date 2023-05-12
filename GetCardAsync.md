@@ -1,10 +1,20 @@
+Get a Card by its Id 
+
+> Use [this video](https://youtu.be/aWYEg1wPVYY) to find the Id of a Card
+
 ### Signature
-```
+```cs
 /// <summary>
 /// Get Card by its Id
 /// </summary>
 /// <param name="cardId">Id of the Card</param>
 /// <param name="cancellationToken">Cancellation Token</param>
 /// <returns>The Card</returns>
-public async Task<Card> GetCardAsync(string cardId, CancellationToken cancellationToken = default)
+public async Task<Card> GetCardAsync(string cardId, CancellationToken cancellationToken = default) {...}
+```
+
+### Examples
+```cs
+//Get a card with a specific Id
+TrelloDotNet.Model.Card card = await _trelloClient.GetCardAsync("cardId");
 ```
