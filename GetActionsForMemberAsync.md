@@ -12,7 +12,7 @@ Get the most recent Actions (Changelog Events) for a Member (user)
 /// <param name="limit">How many recent events to get back; Default 50, Max 1000</param>
 /// <param name="cancellationToken">Cancellation Token</param>
 /// <returns>List of most Recent Trello Actions</returns>
-public async Task<List<TrelloAction>> GetActionsForMemberAsync(string memberId, List<string> filter = null, int limit = 50, CancellationToken cancellationToken = default)
+public async Task<List<TrelloAction>> GetActionsForMemberAsync(string memberId, List<string> filter = null, int limit = 50, CancellationToken cancellationToken = default) {...}
 ```
 ### Examples
 
