@@ -16,5 +16,5 @@ public async Task<Board> CloseBoardAsync(string boardId, CancellationToken cance
 
 ```cs
 var boardId = "63c939a5cea0cb006dc9e88b";
-var closedBoard = await _trelloClient.CloseBoardAsync(boardId);
+Board closedBoard = await _trelloClient.CloseBoardAsync(boardId);
 ```
