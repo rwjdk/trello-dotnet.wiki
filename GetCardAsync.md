@@ -16,5 +16,6 @@ public async Task<Card> GetCardAsync(string cardId, CancellationToken cancellati
 ### Examples
 ```cs
 //Get a card with a specific Id
-TrelloDotNet.Model.Card card = await _trelloClient.GetCardAsync("cardId");
+string cardId = "342423423423423";
+TrelloDotNet.Model.Card card = await _trelloClient.GetCardAsync(cardId);
 ```
