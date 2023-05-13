@@ -2,7 +2,7 @@ Get the most recent Actions (Changelog Events) of a Card
 
 > Note: By default if no filter is given the default filter of Trello API is 'commentCard, updateCard:idList' (aka 'Move Card To List' and 'Add Comment')
 
-> Tip: Use [this video](https://youtu.be/aWYEg1wPVYY) to find the Id of a Board
+> Tip: Use [this video](https://youtu.be/aWYEg1wPVYY) to find the Id of a Card
 
 ## Signature
 ```cs
