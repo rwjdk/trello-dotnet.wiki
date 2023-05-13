@@ -1,0 +1,20 @@
+[Back to Board Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features)
+
+Update a Board
+
+## Signature
+```cs
+/// <summary>
+/// Get a Board by its Id
+/// </summary>
+/// <param name="boardId">Id of the Board (in its long or short version)</param>
+/// <param name="cancellationToken">Cancellation Token</param>
+/// <returns>The Board</returns>
+public async Task<Board> GetBoardAsync(string boardId, CancellationToken cancellationToken = default) {...}
+```
+### Examples
+
+```cs
+var boardId = "63c939a5cea0cb006dc9e88b";
+Board board = await _trelloClient.GetBoardAsync(boardId);
+```
