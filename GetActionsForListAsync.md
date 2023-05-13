@@ -21,10 +21,10 @@ public async Task<List<TrelloAction>> GetActionsForListAsync(string listId, List
 ```cs
 var listId = "63c939a5cea0cb006dc9e88c";
 
-//Get last 50 actions on a list (Default filter 'commentCard, updateCard:idList')
+//Get last 50 actions on a list
 List<TrelloAction> last50Actions = await _trelloClient.GetActionsForListAsync(listId);
 
-//Get last 200 actions on a list  (Default filter 'commentCard, updateCard:idList')
+//Get last 200 actions on a list
 List<TrelloAction> last200Actions = await _trelloClient.GetActionsForListAsync(listId, limit: 200);
 
 //Get last 100 actions of type 'updateCard:idList' (Move card to List)
