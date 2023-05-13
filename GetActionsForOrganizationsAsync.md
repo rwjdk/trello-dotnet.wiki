@@ -2,6 +2,8 @@
 
 Get the most recent Actions (Changelog Events) for a Organization (Workspace)
 
+> Note: Only organization-specific actions will be returned. For the actions on the boards, see [GetActionsOfBoardAsync](GetActionsOfBoardAsync)
+
 ## Signature
 ```cs
 /// <summary>
@@ -17,18 +19,18 @@ public async Task<List<TrelloAction>> GetActionsForOrganizationsAsync(string org
 ### Examples
 
 ```cs
-var memberId = "63c939a5cea0cb006dc9e88c";
+var organizationId = "63c939a5cea0cb006dc9e88c";
 
 //Get last 50 actions
-List<TrelloAction> last50Actions = await _trelloClient.GetActionsForMemberAsync(memberId);
+List<TrelloAction> last50Actions = await _trelloClient.GetActionsForOrganizationsAsync(organizationId);
 
 //Get last 200 actions
-List<TrelloAction> last200Actions = await _trelloClient.GetActionsForMemberAsync(memberId, limit: 200);
+List<TrelloAction> last200Actions = await _trelloClient.GetActionsForOrganizationsAsync(organizationId, limit: 200);
 
-//Get last 100 actions of type 'addMemberToBoard'
+//Get last 100 actions of type 'updateOrganization'
 var filter = new List<string>
 {
-    TrelloDotNet.Model.Webhook.WebhookActionTypes.AddMemberToBoard,
+    TrelloDotNet.Model.Webhook.WebhookActionTypes.UpdateOrganization,
 };
-List<TrelloAction> last100ActionsOfSpecificTypes = await _trelloClient.GetActionsForMemberAsync(memberId, filter, limit: 100);
+List<TrelloAction> last100ActionsOfSpecificTypes = await _trelloClient.GetActionsForOrganizationsAsync(organizationId, filter, limit: 100);
 ```
