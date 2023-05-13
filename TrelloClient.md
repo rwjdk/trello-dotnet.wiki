@@ -11,7 +11,7 @@ In order to instantiate the client you need to provide:
 
 **Example**
 ```cs
-TrelloClient client = new TrelloClient("APIKey", "TOKEN");
+TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN");
 ```
 
 ### TrelloClientOptions
