@@ -1,6 +1,6 @@
 [Back to Board Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features)
 
-Update a Board
+Get a Board by its Id
 
 ## Signature
 ```cs
