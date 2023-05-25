@@ -25,22 +25,22 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 |`AllowDeleteOfOrganizations`| Controls if it is allowed to delete Organizations (secondary confirmation) |
 
 ## Features of the API
-[Actions](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features) | 
-[Attachments](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) | 
-[Boards](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) | 
-[Cards](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features) | 
-[Checklist](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features) |
-[Comments](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features) |
-[Covers](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features) |
-[Custom Fields](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#custom-field-features) |
-[Generic](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features) |
-[Labels](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features) |
-[Lists](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#list-features) |
-[Members](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#member-features) |
-[Memberships](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#membership-features) |
-[Organisations](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#organization-features) |
-[Stickers](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#sticker-features) |
-[Webhooks](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#wehook-features)
+- [Action Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features)
+- [Attachment Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) 
+- [Board Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) 
+- [Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features) 
+- [Checklist Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
+- [Comments Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
+- [Cover Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
+- [Custom Field Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#custom-field-features)
+- [Generic Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features)
+- [Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
+- [List Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#list-features)
+- [Member Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#member-features)
+- [Membership Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#membership-features)
+- [Organisation Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#organization-features)
+- [Sticker Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#sticker-features)
+- [Webhook Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#wehook-features)
 
 
 ### Action Features
