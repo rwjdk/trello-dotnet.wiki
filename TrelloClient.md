@@ -69,7 +69,7 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 | [CloseBoardAsync](CloseBoardAsync) | Close (Archive) a Board |
 | [ReOpenBoardAsync](ReOpenBoardAsync) | ReOpen a Board |
 | [UpdateBoardAsync](UpdateBoardAsync) | Update a Board |
-| [DeleteBoardAsync](DeleteBoardAsync) | Delete an entire board (WARNING: THERE IS NO WAY GOING BACK!!!). Alternative use CloseBoard() for non-permanency |
+| [DeleteBoardAsync](DeleteBoardAsync) | Delete an entire board |
 | [GetBoardAsync](GetBoardAsync) | Get a Board by its Id |
 | [GetBoardsForMemberAsync](GetBoardsForMemberAsync) | Get the Boards that the specified member has access to |
 | [GetBoardsCurrentTokenCanAccessAsync](GetBoardsCurrentTokenCanAccessAsync) | Get the Boards that the token provided to the TrelloClient can Access |
@@ -85,7 +85,7 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 | [UpdateCardAsync](UpdateCardAsync) | Update a Card |
 | [ArchiveAllCardsInListAsync](ArchiveAllCardsInListAsync) | Archive all cards on in a List |
 | [MoveAllCardsInListAsync](MoveAllCardsInListAsync) | Move all cards of a list to another list |
-| [DeleteCardAsync](DeleteCardAsync) | Delete a Card (WARNING: THERE IS NO WAY GOING BACK!!!). Alternative use CloseCard() for non-permanency |
+| [DeleteCardAsync](DeleteCardAsync) | Delete a Card |
 | [GetCardAsync](GetCardAsync) | Get Card by its Id |
 | [GetCardsOnBoardAsync](GetCardsOnBoardAsync) | Get all open cards on un-archived lists |
 | [GetCardsOnBoardFilteredAsync](GetCardsOnBoardFilteredAsync) | Get the cards on board based on their status regardless if they are on archived lists|
@@ -105,7 +105,7 @@ On a `Card`, you can have one or more `Checklists` that are essential 'SubTasks'
 | [GetChecklistAsync](GetChecklistAsync) | Get a Checklist with a specific Id |
 | [GetChecklistsOnBoardAsync](GetChecklistsOnBoardAsync) | Get a list of Checklists that are used on cards on a specific Board |
 | [GetChecklistsOnCardAsync](GetChecklistsOnCardAsync) | Get a list of Checklists that are used on a specific card |
-| [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist |
 
 ### Comments Features
 On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are essentially special `Actions` so they will also appear there). Via the API you can do standard CRUD operations.
@@ -113,7 +113,7 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 |:---|:---|
 | [AddCommentAsync](AddCommentAsync) | Add a new Comment on a Card |
 | [UpdateCommentActionAsync](UpdateCommentActionAsync) | Update a comment Action (aka only way to update comments as they are not seen as their own objects) |
-| [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment (WARNING: THERE IS NO WAY GOING BACK!!!). |
+| [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment |
 | [GetAllCommentsOnCardAsync](GetAllCommentsOnCardAsync) | Get All Comments on a Card |
 | [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card (Note: this method can max return up to 50 comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned]) |
 
@@ -158,7 +158,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [GetLabelsOfBoardAsync](GetLabelsOfBoardAsync) | Get List of Labels defined for a board |
 | [AddLabelAsync](AddLabelAsync) | Add a new label to the Board (Not to be confused with '[AddLabelsToCardAsync](AddLabelsToCardAsync)' that assign labels to cards) |
 | [UpdateLabelAsync](UpdateLabelAsync) | Update the definition of a label (Name and Color) |
-| [DeleteLabelAsync](DeleteLabelAsync) | Delete a Label from the board and remove it from all cards it was added to (WARNING: THERE IS NO WAY GOING BACK!!!). If you are looking to remove a label from a Card then see 'RemoveLabelsFromCardAsync' and 'RemoveAllLabelsFromCardAsync' |
+| [DeleteLabelAsync](DeleteLabelAsync) | Delete a Label from the board and remove it from all cards it was added to |
 
 ### List Features
 `Lists` are the 'Columns' you see on your Board and hold your Cards. They are pretty simple structures with just an `Id` and a `Name`. Via the API you can do standard CRUD operations.
@@ -205,7 +205,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
 | [AddOrganizationAsync](AddOrganizationAsync) | Create a new Organization (Workspace) |
 | [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
-| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization include all Boards it contains (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization include all Boards it contains |
 
 ### Sticker Features
 `Stickers` are visuals you can 'attach' at the top of `Cards` to indicate something special (for example a warning sticker about something is wrong with the card) or someone did a good/bad job with a thumbs-up/thumbs-down sticker. The API provide operations to add and remove stickers to cards.
@@ -216,7 +216,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [UpdateStickerAsync](UpdateStickerAsync) | Update a sticker |
 | [GetStickersOnCardAsync](GetStickersOnCardAsync) | Get List of Stickers on a card |
 | [GetStickerAsync](GetStickerAsync) | Get a Stickers with a specific Id |
-| [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker |
 
 ### Wehook Features
 Trello has the option to create `Webhooks` that can, on each `Action` event you users do on a `board`, send the information to a `Callback` URL. The raw API provides CRUD operations for managing these Webhook subscriptions. For the reaction of event see the [AutomationEngine](AutomationEngine) system [recommended] and/or the [WebhookDataReceiver](WebhookDataReceiver)
@@ -225,9 +225,9 @@ Trello has the option to create `Webhooks` that can, on each `Action` event you 
 |:---|:---|
 | [AddWebhookAsync](AddWebhookAsync) | Add a new Webhook |
 | [UpdateWebhookAsync](UpdateWebhookAsync) | Update a webhook |
-| [DeleteWebhookAsync](DeleteWebhookAsync) | Delete a Webhook (WARNING: THERE IS NO WAY GOING BACK!!!) |
-| [DeleteWebhooksByCallbackUrlAsync](DeleteWebhooksByCallbackUrlAsync) | Delete Webhooks using indicated Callback URL (WARNING: THERE IS NO WAY GOING BACK!!!) |
-| [DeleteWebhooksByTargetModelIdAsync](DeleteWebhooksByTargetModelIdAsync) | Delete Webhooks using indicated target ModelId (WARNING: THERE IS NO WAY GOING BACK!!!) |
+| [DeleteWebhookAsync](DeleteWebhookAsync) | Delete a Webhook |
+| [DeleteWebhooksByCallbackUrlAsync](DeleteWebhooksByCallbackUrlAsync) | Delete Webhooks using indicated Callback URL |
+| [DeleteWebhooksByTargetModelIdAsync](DeleteWebhooksByTargetModelIdAsync) | Delete Webhooks using indicated target ModelId |
 | [GetWebhooksForCurrentTokenAsync](GetWebhooksForCurrentTokenAsync) | Get Webhooks linked with the current Token used to authenticate with the API|
 | [GetWebhookAsync](GetWebhookAsync) | Get a Webhook from its Id |
 | [UpdateWebhookByCallbackUrlAsync](UpdateWebhookByCallbackUrlAsync) | Replace callback URL for one or more Webhooks |
