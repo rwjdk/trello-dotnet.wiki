@@ -26,9 +26,12 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 
 ## Features of the API
 [Actions](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features) | 
-[Attachments](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attactment-features) | 
+[Attachments](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) | 
 [Boards](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) | 
 [Cards](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features) | 
+[Checklist](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features) |
+[Comments](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features) |
+[Covers](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#covers-features) |
 
 
 
