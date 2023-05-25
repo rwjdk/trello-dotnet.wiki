@@ -1,0 +1,20 @@
+[Back to Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features)
+
+Get all open cards on un-archived lists on a board
+
+## Signature
+```cs
+/// <summary>
+/// Get all open cards on un-archived lists on a board
+/// </summary>
+/// <param name="boardId">Id of the Board (in its long or short version)</param>
+/// <param name="cancellationToken">CancellationToken</param>
+/// <returns>List of Cards</returns>
+public async Task<List<Card>> GetCardsOnBoardAsync(string boardId, CancellationToken cancellationToken = default) {...}
+```
+### Examples
+
+```cs
+string boardId = "63c939a5cea0cb006dc9e88b";
+List<Card> cardsOnBoardAsync = await _trelloClient.GetCardsOnBoardAsync(boardId);
+```
