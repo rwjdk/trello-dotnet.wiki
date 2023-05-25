@@ -7,7 +7,7 @@ The API consists of 3 primary features
 ### [TrelloClient](TrelloClient)
 The TrelloClient is the raw API you use to interact with the Trello API and everything below is built on
 
-_Quick-link:_
+_Quick-link to feature areas:_
 
 [``Actions``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features) 
 [``Attachments``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) 
