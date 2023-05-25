@@ -7,6 +7,8 @@ The API consists of 3 primary features
 ### [TrelloClient](TrelloClient)
 The TrelloClient is the raw API you use to interact with the Trello API and everything below is built on
 
+_Quick-link:_
+
 [``Actions``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features) 
 [``Attachments``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) 
 [``Boards``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) 
@@ -24,8 +26,12 @@ The TrelloClient is the raw API you use to interact with the Trello API and ever
 [``Stickers``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#sticker-features)
 [``Webhooks``](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#wehook-features)
 
+<hr>
+
 ### [AutomationEngine](AutomationEngine)
 The Automation Engine allows you to do automation based on Webhooks
+
+<hr>
 
 ### [WebHookDataReceiver](WebHookDataReceiver)
 The WebHookData Receiver allows you to do custom handling (aka if you do not wish to use the AutomationEngine)
