@@ -71,8 +71,8 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 | [DeleteCardAsync](DeleteCardAsync) | Delete a Card (WARNING: THERE IS NO WAY GOING BACK!!!). Alternative use CloseCard() for non-permanency |
 | [GetCardAsync](GetCardAsync) | Get Card by its Id |
 | [GetCardsOnBoardAsync](GetCardsOnBoardAsync) | Get all open cards on un-archived lists |
-| [GetCardsInListAsync](GetCardsInListAsync) | Get all open cards on a specific list |
 | [GetCardsOnBoardFilteredAsync](GetCardsOnBoardFilteredAsync) | Get the cards on board based on their status regardless if they are on archived lists|
+| [GetCardsInListAsync](GetCardsInListAsync) | Get all open cards on a specific list |
 | [GetCardsForMemberAsync](GetCardsForMemberAsync) | Get all Cards a Member is on (across multiple boards) |
 | [SetDueDateOnCardAsync](SetDueDateOnCardAsync) | Set Due Date on a card |
 | [SetStartDateOnCardAsync](SetStartDateOnCardAsync) | Set Due Date on a card |
