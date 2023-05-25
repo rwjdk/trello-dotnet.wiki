@@ -19,7 +19,7 @@ string listIdToAddTheCardTo = "63d128787441d05619f44dbe"; //Use 'TrelloClient.Ge
 
 //Add a simple Card
 var newSimpleCard = new Card(listIdToAddTheCardTo, "My Card Name/Title");
-var addedSimpleCard = await TrelloClient.AddCardAsync(newSimpleCard);
+var addedSimpleCard = await _trelloClient.AddCardAsync(newSimpleCard);
 
 //Add various things on a card
 var newAdvancedCard = new Card(listIdToAddTheCardTo, "My Advanced Card Name/Title", "My Description");
@@ -30,4 +30,4 @@ newAdvancedCard.LabelIds = new List<string> { "LabelId1", "LabelId2" }; //Use 'T
 newAdvancedCard.MemberIds = new List<string> { "MemberId" }; //Use 'TrelloClient.GetMembersOfBoardAsync()' to find real Ids
 newAdvancedCard.Position = 1.0m; //find other card in list to se there position and give a lower/higher value
 
-var addedAdvancedCard = await TrelloClient.AddCardAsync(newAdvancedCard);```
+var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);```
