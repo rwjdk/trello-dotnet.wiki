@@ -2,6 +2,8 @@
 
 Get Paged Comments on a Card (Note: this method can max return up to 50 latest comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned])
 
+If you wish all comments use [GetAllCommentsOnCardAsync](GetAllCommentsOnCardAsync) instead
+
 ## Signature
 ```cs
 /// <summary>
