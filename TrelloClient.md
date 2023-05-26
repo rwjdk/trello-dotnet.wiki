@@ -99,8 +99,7 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 On a `Card`, you can have one or more `Checklists` that are essential 'SubTasks' for the card. If you are a free user they are simple checklists, while on a premium account, you can also assign members and due dates to each `Check-item`. Via the API you can do standard CRUD operations.
 | Feature| Description |
 |:---|:---|
-| [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card |
-| [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card based on an existing checklist (as a copy) |
+| [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card or Add a Checklist to the card based on an existing checklist (as a copy) |
 | [UpdateChecklistItemAsync](UpdateChecklistItemAsync) | Update a Check-item on a Card |
 | [GetChecklistAsync](GetChecklistAsync) | Get a Checklist with a specific Id |
 | [GetChecklistsOnBoardAsync](GetChecklistsOnBoardAsync) | Get a list of Checklists that are used on cards on a specific Board |
