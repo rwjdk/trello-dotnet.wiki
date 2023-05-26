@@ -15,7 +15,7 @@ Add a Checklist to the card
 public async Task<Checklist> AddChecklistAsync(string cardId, Checklist checklist, bool ignoreIfAChecklistWithThisNameAlreadyExist = false, CancellationToken cancellationToken = default) {...}
 ```
 
-## Signature (Based on Existing Checklist)
+## Signature (New Checklist based on Existing Checklist)
 ```cs
 /// <summary>
 /// Add a Checklist to the card based on an existing checklist (as a copy)
