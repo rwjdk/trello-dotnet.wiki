@@ -41,3 +41,10 @@ var filter = new List<string>
 };
 List<TrelloAction> last100ActionsOnCArdOfSpecificTypes = await _trelloClient.GetActionsOnCardAsync(cardId, filter, limit: 100);
 ```
+
+### Other Action Features
+[`GetActionsOfBoardAsync`](GetActionsOfBoardAsync) 
+[`GetActionsOnCardAsync`](GetActionsOnCardAsync)
+[`GetActionsForListAsync`](GetActionsForListAsync)
+[`GetActionsForMemberAsync`](GetActionsForMemberAsync)
+[`GetActionsForOrganizationsAsync`](GetActionsForOrganizationsAsync)
