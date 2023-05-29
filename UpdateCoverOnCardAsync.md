@@ -2,7 +2,7 @@
 
 Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discoverability. 
 
-> Tip: It is also possible to update the cover via UpdateCardAsync) 
+> Tip: It is also possible to update the cover via [`UpdateCardAsync`](UpdateCardAsync)) 
 
 ## Signature
 ```cs
