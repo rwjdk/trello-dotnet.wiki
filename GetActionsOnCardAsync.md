@@ -1,4 +1,4 @@
-[Back to Action Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features)
+[Back to Action Features](TrelloClient#action-features)
 
 Get the most recent Actions (Changelog Events) of a Card
 

@@ -25,22 +25,22 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 |`AllowDeleteOfOrganizations`| Controls if it is allowed to delete Organizations (secondary confirmation) |
 
 ## Features of the API
-- [Action Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features)
-- [Attachment Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) 
-- [Board Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) 
-- [Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features) 
-- [Checklist Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
-- [Comments Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
-- [Cover Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
-- [Custom Field Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#custom-field-features)
-- [Generic Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features)
-- [Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
-- [List Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#list-features)
-- [Member Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#member-features)
-- [Membership Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#membership-features)
-- [Organisation Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#organization-features)
-- [Sticker Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#sticker-features)
-- [Webhook Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#wehook-features)
+- [Action Features](TrelloClient#action-features)
+- [Attachment Features](TrelloClient#attachment-features) 
+- [Board Features](TrelloClient#board-features) 
+- [Card Features](TrelloClient#card-features) 
+- [Checklist Features](TrelloClient#checklist-features)
+- [Comments Features](TrelloClient#comments-features)
+- [Cover Features](TrelloClient#cover-features)
+- [Custom Field Features](TrelloClient#custom-field-features)
+- [Generic Features](TrelloClient#generic-features)
+- [Label Features](TrelloClient#label-features)
+- [List Features](TrelloClient#list-features)
+- [Member Features](TrelloClient#member-features)
+- [Membership Features](TrelloClient#membership-features)
+- [Organisation Features](TrelloClient#organization-features)
+- [Sticker Features](TrelloClient#sticker-features)
+- [Webhook Features](TrelloClient#wehook-features)
 
 
 ### Action Features
@@ -120,8 +120,8 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 `Covers` are a special visual feature on `Cards` that can help the card stand out (color at, the top, the full coloring of the card, or have an image at the top of the card). Via the API you can do standard CRUD operations for covers.
 | Feature| Description |
 |:---|:---|
-| [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync)) |
 | [AddCoverToCardAsync](AddCoverToCardAsync) | Add a Cover to a card. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync) |
+| [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync)) |
 | [RemoveCoverFromCardAsync](RemoveCoverFromCardAsync) | Remove a cover from a Card |
 
 ### Custom Field Features

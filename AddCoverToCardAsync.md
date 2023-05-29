@@ -1,4 +1,4 @@
-[Back to Cover Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
+[Back to Cover Features](TrelloClient#cover-features)
 
 Add a Cover to a card.
 

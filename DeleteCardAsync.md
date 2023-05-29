@@ -1,4 +1,4 @@
-[Back to Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features)
+[Back to Card Features](TrelloClient#card-features)
 
 Delete a Card (WARNING: THERE IS NO WAY GOING BACK!!!). Alternative use [ArchiveCardAsync()](ArchiveCardAsync) for non-permanency
 

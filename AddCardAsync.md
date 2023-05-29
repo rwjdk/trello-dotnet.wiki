@@ -1,4 +1,4 @@
-[Back to Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features)
+[Back to Card Features](TrelloClient#card-features)
 
 Add a Card
 

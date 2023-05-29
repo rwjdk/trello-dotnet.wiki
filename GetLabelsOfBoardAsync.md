@@ -1,4 +1,4 @@
-[Back to Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
+[Back to Label Features](TrelloClient#label-features)
 
 Get a list of Labels defined for a board
 

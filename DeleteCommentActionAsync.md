@@ -1,4 +1,4 @@
-[Back to Comments Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
+[Back to Comments Features](TrelloClient#comments-features)
 
 Delete a Comment (WARNING: THERE IS NO WAY GOING BACK!!!).
 

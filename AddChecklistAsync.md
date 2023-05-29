@@ -1,4 +1,4 @@
-[Back to Checklist Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
+[Back to Checklist Features](TrelloClient#checklist-features)
 
 Add a Checklist to the card
 

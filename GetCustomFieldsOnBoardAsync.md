@@ -1,4 +1,4 @@
-[Back to Custom Field Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#custom-field-features)
+[Back to Custom Field Features](TrelloClient#custom-field-features)
 
 Get Custom Fields of a Board
 

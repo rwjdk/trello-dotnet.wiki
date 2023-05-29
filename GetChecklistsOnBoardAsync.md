@@ -1,4 +1,4 @@
-[Back to Checklist Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
+[Back to Checklist Features](TrelloClient#checklist-features)
 
 Get a list of Checklists that are used on cards on a specific Board
 

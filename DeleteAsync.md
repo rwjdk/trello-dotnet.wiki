@@ -1,4 +1,4 @@
-[Back to Generic Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features)
+[Back to Generic Features](TrelloClient#generic-features)
 
 Custom Delete Method to be used on unexposed features of the API.
 

@@ -1,4 +1,4 @@
-[Back to Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
+[Back to Label Features](TrelloClient#label-features)
 
 Remove one or more Labels from a Card
 

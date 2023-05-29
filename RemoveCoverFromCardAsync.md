@@ -1,4 +1,4 @@
-[Back to Cover Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
+[Back to Cover Features](TrelloClient#cover-features)
 
 Remove a cover from a Card
 
@@ -21,5 +21,5 @@ await _trelloClient.RemoveCoverFromCardAsync(cardId);
 ```
 
 ### See Also
-- [`UpdateCoverOnCardAsync`](UpdateCoverOnCardAsync)
 - [`AddCoverToCardAsync`](AddCoverToCardAsync)
+- [`UpdateCoverOnCardAsync`](UpdateCoverOnCardAsync)

@@ -10,22 +10,22 @@ The [`TrelloClient`](TrelloClient) is the raw API you use to interact with the T
 
 _Quick-link to feature areas:_
 
-[`Actions`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#action-features) 
-[`Attachments`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features) 
-[`Boards`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features) 
-[`Cards`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features) 
-[`Checklist`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
-[`Comments`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
-[`Covers`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
-[`Custom Fields`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#custom-field-features)
-[`Generic`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features)
-[`Labels`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
-[`Lists`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#list-features)
-[`Members`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#member-features)
-[`Memberships`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#membership-features)
-[`Organisations`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#organization-features)
-[`Stickers`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#sticker-features)
-[`Webhooks`](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#wehook-features)
+[`Actions`](TrelloClient#action-features) 
+[`Attachments`](TrelloClient#attachment-features) 
+[`Boards`](TrelloClient#board-features) 
+[`Cards`](TrelloClient#card-features) 
+[`Checklist`](TrelloClient#checklist-features)
+[`Comments`](TrelloClient#comments-features)
+[`Covers`](TrelloClient#cover-features)
+[`Custom Fields`](TrelloClient#custom-field-features)
+[`Generic`](TrelloClient#generic-features)
+[`Labels`](TrelloClient#label-features)
+[`Lists`](TrelloClient#list-features)
+[`Members`](TrelloClient#member-features)
+[`Memberships`](TrelloClient#membership-features)
+[`Organisations`](TrelloClient#organization-features)
+[`Stickers`](TrelloClient#sticker-features)
+[`Webhooks`](TrelloClient#wehook-features)
 
 <hr>
 

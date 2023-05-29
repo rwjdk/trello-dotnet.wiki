@@ -1,4 +1,4 @@
-[Back to Comments Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
+[Back to Comments Features](TrelloClient#comments-features)
 
 Get All Comments on a Card (if you only wish the latest comments use [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) instead)
 

@@ -1,4 +1,4 @@
-[Back to Card Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#card-features)
+[Back to Card Features](TrelloClient#card-features)
 
 Get all Cards a Member is on (across multiple boards)
 

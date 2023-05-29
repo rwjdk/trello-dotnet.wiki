@@ -1,4 +1,4 @@
-[Back to Board Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#board-features)
+[Back to Board Features](TrelloClient#board-features)
 
 Get the Boards that the specified member has access to
 

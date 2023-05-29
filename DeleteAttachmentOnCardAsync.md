@@ -1,4 +1,4 @@
-[Back to Attachment Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#attachment-features)
+[Back to Attachment Features](TrelloClient#attachment-features)
 
 Delete an Attachments on a card
 

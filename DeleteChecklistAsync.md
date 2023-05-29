@@ -1,4 +1,4 @@
-[Back to Checklist Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#checklist-features)
+[Back to Checklist Features](TrelloClient#checklist-features)
 
 Delete a Checklist (WARNING: THERE IS NO WAY GOING BACK!!!)
 

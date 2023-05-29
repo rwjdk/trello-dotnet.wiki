@@ -1,4 +1,4 @@
-[Back to Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
+[Back to Label Features](TrelloClient#label-features)
 
 Delete a Label from the board and remove it from all cards it was added to (WARNING: THERE IS NO WAY GOING BACK!!!). 
 

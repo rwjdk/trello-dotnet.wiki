@@ -1,4 +1,4 @@
-[Back to Comments Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#comments-features)
+[Back to Comments Features](TrelloClient#comments-features)
 
 Update a comment Action (aka only way to update comments as they are not seen as their own objects)
 
