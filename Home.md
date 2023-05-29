@@ -1,5 +1,5 @@
 # TrelloDotNet
-Welcome to the TrelloDotNet API Reference. 
+Welcome to the TrelloDotNet API Wiki. 
 
 If you are new to Trello API / This API Wrapper, you might want to check out the [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md) first, and then come back here for the full details.
 
