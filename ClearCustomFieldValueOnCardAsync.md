@@ -25,3 +25,8 @@ foreach (var customField in customFieldsOnBoardAsync)
     await _trelloClient.ClearCustomFieldValueOnCardAsync(card.Id, customField);
 }
 ```
+
+### See Also
+- [`GetCustomFieldsOnBoardAsync`](GetCustomFieldsOnBoardAsync)
+- [`UpdateCustomFieldValueOnCardAsync`](UpdateCustomFieldValueOnCardAsync)
+- [`GetCustomFieldItemsForCardAsync`](GetCustomFieldItemsForCardAsync)
