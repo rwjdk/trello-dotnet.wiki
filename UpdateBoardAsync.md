@@ -21,3 +21,13 @@ board.Name = "New name";
 board.Description = "New Description";
 Board updatedBoard = await _trelloClient.UpdateBoardAsync(board);
 ```
+
+### See Also
+- [`AddBoardAsync`](AddBoardAsync)
+- [`GetBoardAsync`](GetBoardAsync)
+- [`GetBoardsForMemberAsync`](GetBoardsForMemberAsync)
+- [`GetBoardsCurrentTokenCanAccessAsync`](GetBoardsCurrentTokenCanAccessAsync)
+- [`GetBoardsInOrganization`](GetBoardsInOrganization)
+- [`CloseBoardAsync`](CloseBoardAsync)
+- [`ReOpenBoardAsync`](ReOpenBoardAsync)
+- [`DeleteBoardAsync`](DeleteBoardAsync)
