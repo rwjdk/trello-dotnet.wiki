@@ -18,3 +18,10 @@ var checklistId = "34435345ea0cb006dc9e23ds";
 
 await _trelloClient.GetChecklistsOnCardAsync(checklistId);
 ```
+
+### See Also
+- [`AddChecklistAsync`](AddChecklistAsync)
+- [`GetChecklistAsync`](GetChecklistAsync)
+- [`GetChecklistsOnBoardAsync`](GetChecklistsOnBoardAsync)
+- [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
+- [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
