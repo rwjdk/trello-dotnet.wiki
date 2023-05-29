@@ -44,7 +44,6 @@ List<TrelloAction> last100ActionsOnCArdOfSpecificTypes = await _trelloClient.Get
 
 ### See Also
 - [`GetActionsOfBoardAsync`](GetActionsOfBoardAsync) 
-- [`GetActionsOnCardAsync`](GetActionsOnCardAsync)
 - [`GetActionsForListAsync`](GetActionsForListAsync)
 - [`GetActionsForMemberAsync`](GetActionsForMemberAsync)
 - [`GetActionsForOrganizationsAsync`](GetActionsForOrganizationsAsync)
