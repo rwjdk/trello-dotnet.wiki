@@ -19,3 +19,9 @@ var cardId = "63c939a5cea0cb006dc9e9dd";
 
 TrelloAction trelloActionComment = await _trelloClient.AddCommentAsync(cardId, new Comment("Hello World"));
 ```
+
+### See Also
+- [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
+- [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
+- [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
+- [`DeleteCommentActionAsync`](DeleteCommentActionAsync)
