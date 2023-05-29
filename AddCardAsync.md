@@ -31,3 +31,19 @@ newAdvancedCard.MemberIds = new List<string> { "MemberId" }; //Use 'TrelloClient
 newAdvancedCard.Position = 1.0m; //find other card in list to se there position and give a lower/higher value
 
 var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);```
+
+### See Also
+- [`GetCardAsync`](GetCardAsync)
+- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
+- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
+- [`GetCardsInListAsync`](GetCardsInListAsync)
+- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
+- [`UpdateCardAsync`](UpdateCardAsync)
+- [`ArchiveCardAsync`](ArchiveCardAsync)
+- [`ReOpenCardAsync`](ReOpenCardAsync)
+- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
+- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
+- [`DeleteCardAsync`](DeleteCardAsync)
+- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
+- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
+- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)
