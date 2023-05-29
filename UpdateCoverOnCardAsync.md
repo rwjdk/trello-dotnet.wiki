@@ -1,6 +1,8 @@
 [Back to Cover Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#cover-features)
 
-Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discoverability. Tip: It is also possible to update the cover via UpdateCardAsync) 
+Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discoverability. 
+
+> Tip: It is also possible to update the cover via UpdateCardAsync) 
 
 ## Signature
 ```cs
