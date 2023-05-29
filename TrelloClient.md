@@ -57,40 +57,40 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 `Cards` can have `Attachments` of various types (Links and Files) and these methods allow you to add, get and delete the attachments.
 | Feature| Description |
 |:---|:---|
+| [AddAttachmentToCardAsync](AddAttachmentToCardAsync) | Add an Attachment to a Card |
 | [GetAttachmentsOnCardAsync](GetAttachmentsOnCardAsync) | Get Attachments on a card |
 | [DeleteAttachmentOnCardAsync](DeleteAttachmentOnCardAsync) | Delete an Attachments on a card |
-| [AddAttachmentToCardAsync](AddAttachmentToCardAsync) | Add an Attachment to a Card |
 
 ### Board Features
 `Boards` are where you have your `Lists` (and `Cards` on those lists). The API gives standard CRUD features (good if you programmatically wish to spin up template `Boards` in large organizations). A Board's 'parent' is an `Organization` (Workspace)
 | Feature| Description |
 |:---|:---|
 | [AddBoardAsync](AddBoardAsync) | Add a new Board |
-| [CloseBoardAsync](CloseBoardAsync) | Close (Archive) a Board |
-| [ReOpenBoardAsync](ReOpenBoardAsync) | ReOpen a Board |
-| [UpdateBoardAsync](UpdateBoardAsync) | Update a Board |
-| [DeleteBoardAsync](DeleteBoardAsync) | Delete an entire board |
 | [GetBoardAsync](GetBoardAsync) | Get a Board by its Id |
 | [GetBoardsForMemberAsync](GetBoardsForMemberAsync) | Get the Boards that the specified member has access to |
 | [GetBoardsCurrentTokenCanAccessAsync](GetBoardsCurrentTokenCanAccessAsync) | Get the Boards that the token provided to the TrelloClient can Access |
 | [GetBoardsInOrganization](GetBoardsInOrganization) | Get the Boards in an Organization |
+| [UpdateBoardAsync](UpdateBoardAsync) | Update a Board |
+| [CloseBoardAsync](CloseBoardAsync) | Close (Archive) a Board |
+| [ReOpenBoardAsync](ReOpenBoardAsync) | ReOpen a Board |
+| [DeleteBoardAsync](DeleteBoardAsync) | Delete an entire board |
 
 ### Card Features
 `Cards` are the main feature of any `Trello Board`. There are associated with a List and have various core fields (`Name`, `Description`, `Dates`) and Links to other Trello artifacts (`Labels`, `Members`, `Checklists`, `Attachments`, `Stickers`, and `Covers`). Via the API you can do standard CRUD operations and link/unlink the other artifacts.
 | Feature| Description |
 |:---|:---|
 | [AddCardAsync](AddCardAsync) | Add a Card |
-| [ArchiveCardAsync](ArchiveCardAsync) | Archive (Close) a Card |
-| [ReOpenCardAsync](ReOpenCardAsync) | ReOpen (Send back to board) a Card|
-| [UpdateCardAsync](UpdateCardAsync) | Update a Card |
-| [ArchiveAllCardsInListAsync](ArchiveAllCardsInListAsync) | Archive all cards on in a List |
-| [MoveAllCardsInListAsync](MoveAllCardsInListAsync) | Move all cards of a list to another list |
-| [DeleteCardAsync](DeleteCardAsync) | Delete a Card |
 | [GetCardAsync](GetCardAsync) | Get Card by its Id |
 | [GetCardsOnBoardAsync](GetCardsOnBoardAsync) | Get all open cards on un-archived lists |
 | [GetCardsOnBoardFilteredAsync](GetCardsOnBoardFilteredAsync) | Get the cards on board based on their status regardless if they are on archived lists|
 | [GetCardsInListAsync](GetCardsInListAsync) | Get all open cards on a specific list |
 | [GetCardsForMemberAsync](GetCardsForMemberAsync) | Get all Cards a Member is on (across multiple boards) |
+| [UpdateCardAsync](UpdateCardAsync) | Update a Card |
+| [ArchiveCardAsync](ArchiveCardAsync) | Archive (Close) a Card |
+| [ReOpenCardAsync](ReOpenCardAsync) | ReOpen (Send back to board) a Card|
+| [ArchiveAllCardsInListAsync](ArchiveAllCardsInListAsync) | Archive all cards on in a List |
+| [MoveAllCardsInListAsync](MoveAllCardsInListAsync) | Move all cards of a list to another list |
+| [DeleteCardAsync](DeleteCardAsync) | Delete a Card |
 | [SetDueDateOnCardAsync](SetDueDateOnCardAsync) | Set Due Date on a card |
 | [SetStartDateOnCardAsync](SetStartDateOnCardAsync) | Set Due Date on a card |
 | [SetStartDateAndDueDateOnCardAsync](SetStartDateAndDueDateOnCardAsync) | Set Start and Due Date on a card |
@@ -100,10 +100,10 @@ On a `Card`, you can have one or more `Checklists` that are essential 'SubTasks'
 | Feature| Description |
 |:---|:---|
 | [AddChecklistAsync](AddChecklistAsync) | Add a Checklist to the card or Add a Checklist to the card based on an existing checklist (as a copy) |
-| [UpdateChecklistItemAsync](UpdateChecklistItemAsync) | Update a Check-item on a Card |
 | [GetChecklistAsync](GetChecklistAsync) | Get a Checklist with a specific Id |
 | [GetChecklistsOnBoardAsync](GetChecklistsOnBoardAsync) | Get a list of Checklists that are used on cards on a specific Board |
 | [GetChecklistsOnCardAsync](GetChecklistsOnCardAsync) | Get a list of Checklists that are used on a specific card |
+| [UpdateChecklistItemAsync](UpdateChecklistItemAsync) | Update a Check-item on a Card |
 | [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist |
 
 ### Comments Features
@@ -111,10 +111,10 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 | Feature| Description |
 |:---|:---|
 | [AddCommentAsync](AddCommentAsync) | Add a new Comment on a Card |
-| [UpdateCommentActionAsync](UpdateCommentActionAsync) | Update a comment Action (aka only way to update comments as they are not seen as their own objects) |
-| [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment |
 | [GetAllCommentsOnCardAsync](GetAllCommentsOnCardAsync) | Get All Comments on a Card |
 | [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card (Note: this method can max return up to 50 comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned]) |
+| [UpdateCommentActionAsync](UpdateCommentActionAsync) | Update a comment Action (aka only way to update comments as they are not seen as their own objects) |
+| [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment |
 
 ### Cover Features
 `Covers` are a special visual feature on `Cards` that can help the card stand out (color at, the top, the full coloring of the card, or have an image at the top of the card). Via the API you can do standard CRUD operations for covers.
@@ -142,8 +142,8 @@ This API does not cover every single little or obscure feature the Trello API ha
 | Feature| Description |
 |:---|:---|
 | [PostAsync](PostAsync) | Custom Post Method to be used on unexposed features of the API |
-| [PutAsync](PutAsync) | Custom Put Method to be used on unexposed features of the API |
 | [GetAsync](GetAsync) | Custom Get Method to be used on unexposed features of the API |
+| [PutAsync](PutAsync) | Custom Put Method to be used on unexposed features of the API |
 | [DeleteAsync](DeleteAsync) | Custom Delete Method to be used on unexposed features of the API |
 
 ### Label Features
@@ -164,29 +164,29 @@ This API does not cover every single little or obscure feature the Trello API ha
 | Feature| Description |
 |:---|:---|
 | [AddListAsync](AddListAsync) |  Add a List to a Board |
-| [ArchiveListAsync](ArchiveListAsync) | Archive a List |
-| [ReOpenListAsync](ReOpenListAsync) | Reopen a List (Send back to the board) |
-| [UpdateListAsync](UpdateListAsync) | Update a List |
-| [MoveListToBoardAsync](MoveListToBoardAsync) | Move an entire list to another board |
-| [GetListsOnBoardFilteredAsync](GetListsOnBoardFilteredAsync) | Get Lists on board based on their status |
 | [GetListAsync](GetListAsync) | Get a specific List (Column) based on its Id |
 | [GetListsOnBoardAsync](GetListsOnBoardAsync) | Get Lists (Columns) on a Board |
+| [GetListsOnBoardFilteredAsync](GetListsOnBoardFilteredAsync) | Get Lists on board based on their status |
+| [UpdateListAsync](UpdateListAsync) | Update a List |
+| [MoveListToBoardAsync](MoveListToBoardAsync) | Move an entire list to another board |
+| [ArchiveListAsync](ArchiveListAsync) | Archive a List |
+| [ReOpenListAsync](ReOpenListAsync) | Reopen a List (Send back to the board) |
 
 ### Member Features
 `Members` are the users of Trello, and via the API you can manage invites and access to `Boards` and `Organizations`, as well as the assignment of them to `Cards`
 | Feature| Description |
 |:---|:---|
-| [GetMembersOfBoardAsync](GetMembersOfBoardAsync) | Get the Members (users) of a board |
-| [GetMembersOfCardAsync](GetMembersOfCardAsync) | Get the Members (users) of a Card |
-| [GetMemberAsync](GetMemberAsync) | Get a Member with a specific Id |
 | [AddMembersToCardAsync](AddMembersToCardAsync) | Add one or more Members to a Card |
+| [AddMemberToBoardAsync](AddMemberToBoardAsync) | Add a Member to a board (aka give them access) |
+| [GetMemberAsync](GetMemberAsync) | Get a Member with a specific Id |
+| [GetMembersOfCardAsync](GetMembersOfCardAsync) | Get the Members (users) of a Card |
+| [GetMembersOfBoardAsync](GetMembersOfBoardAsync) | Get the Members (users) of a board |
+| [GetMembersOfOrganizationAsync](GetMembersOfOrganizationAsync) | Get the Members (users) of an Organization |
 | [RemoveMembersFromCardAsync](RemoveMembersFromCardAsync) | Remove a Member of a Card |
 | [RemoveAllMembersFromCardAsync](RemoveAllMembersFromCardAsync) | Remove all Members of a Card |
-| [AddMemberToBoardAsync](AddMemberToBoardAsync) | Add a Member to a board (aka give them access) |
-| [InviteMemberToBoardViaEmailAsync](InviteMemberToBoardViaEmailAsync) | Invite a Member to a board via email (aka give them access) |
 | [RemoveMemberFromBoardAsync](RemoveMemberFromBoardAsync) | Remove a Member from a board (aka revoke access) |
+| [InviteMemberToBoardViaEmailAsync](InviteMemberToBoardViaEmailAsync) | Invite a Member to a board via email (aka give them access) |
 | [GetTokenMemberAsync](GetTokenMemberAsync) | Get information about the Member that owns the token used by this TrelloClient |
-| [GetMembersOfOrganizationAsync](GetMembersOfOrganizationAsync) | Get the Members (users) of an Organization |
 
 ### Membership Features
 `Memberships` are information about a `Member` access to a thing (Example: if the Member is `Admin` or `Normal User` on a `Board`). Via the API you can get and update the memberships
@@ -197,12 +197,12 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [UpdateMembershipTypeOfMemberOnBoardAsync](UpdateMembershipTypeOfMemberOnBoardAsync) | Change the membership type of a member Member on a board (Example make them Admin) |
 
 ### Organization Features
-`Organizations` are in Trello called `Workspaces` but in the API the `Organization` name is kept to better align with official documentation. The API provide basic CRUD operations
+`Organizations` are in Trello called `Workspaces` but in the API the `Organization` name is kept to better align with official documentation. The API provides basic CRUD operations
 
 | Feature| Description |
 |:---|:---|
-| [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
 | [AddOrganizationAsync](AddOrganizationAsync) | Create a new Organization (Workspace) |
+| [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
 | [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
 | [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization include all Boards it contains |
 
@@ -212,9 +212,9 @@ This API does not cover every single little or obscure feature the Trello API ha
 | Feature | Description |
 |:---|:---|
 | [AddStickerToCardAsync](AddStickerToCardAsync) | Add a sticker to a card |
-| [UpdateStickerAsync](UpdateStickerAsync) | Update a sticker |
-| [GetStickersOnCardAsync](GetStickersOnCardAsync) | Get List of Stickers on a card |
 | [GetStickerAsync](GetStickerAsync) | Get a Stickers with a specific Id |
+| [GetStickersOnCardAsync](GetStickersOnCardAsync) | Get List of Stickers on a card |
+| [UpdateStickerAsync](UpdateStickerAsync) | Update a sticker |
 | [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker |
 
 ### Wehook Features
@@ -223,10 +223,10 @@ Trello has the option to create `Webhooks` that can, on each `Action` event you 
 | Feature | Description |
 |:---|:---|
 | [AddWebhookAsync](AddWebhookAsync) | Add a new Webhook |
+| [GetWebhooksForCurrentTokenAsync](GetWebhooksForCurrentTokenAsync) | Get Webhooks linked with the current Token used to authenticate with the API|
+| [GetWebhookAsync](GetWebhookAsync) | Get a Webhook from its Id |
 | [UpdateWebhookAsync](UpdateWebhookAsync) | Update a webhook |
+| [UpdateWebhookByCallbackUrlAsync](UpdateWebhookByCallbackUrlAsync) | Replace callback URL for one or more Webhooks |
 | [DeleteWebhookAsync](DeleteWebhookAsync) | Delete a Webhook |
 | [DeleteWebhooksByCallbackUrlAsync](DeleteWebhooksByCallbackUrlAsync) | Delete Webhooks using indicated Callback URL |
 | [DeleteWebhooksByTargetModelIdAsync](DeleteWebhooksByTargetModelIdAsync) | Delete Webhooks using indicated target ModelId |
-| [GetWebhooksForCurrentTokenAsync](GetWebhooksForCurrentTokenAsync) | Get Webhooks linked with the current Token used to authenticate with the API|
-| [GetWebhookAsync](GetWebhookAsync) | Get a Webhook from its Id |
-| [UpdateWebhookByCallbackUrlAsync](UpdateWebhookByCallbackUrlAsync) | Replace callback URL for one or more Webhooks |
