@@ -130,10 +130,10 @@ NB: Custom Fields are a Premium Trello Feature only :-/
 
 | Feature| Description |
 |:---|:---|
+| [GetCustomFieldsOnBoardAsync](GetCustomFieldsOnBoardAsync) | Get Custom Fields of a Board |
 | [UpdateCustomFieldValueOnCardAsync](UpdateCustomFieldValueOnCardAsync) | Update a Custom field on a Card |
 | [ClearCustomFieldValueOnCardAsync](ClearCustomFieldValueOnCardAsync) | Clear a Custom field on a Card |
 | [GetCustomFieldItemsForCardAsync](GetCustomFieldItemsForCardAsync) | Get Custom Fields for a Card (Tip: Use Extension methods GetCustomFieldValueAsXYZ for a handy way to get values) |
-| [GetCustomFieldsOnBoardAsync](GetCustomFieldsOnBoardAsync) | Get Custom Fields of a Board |
 
 ### Generic Features
 This API does not cover every single little or obscure feature the Trello API has to offer, but it could be that you wish to use something that is not exposed anyway. For that reason, Generic `Post`, `Put`, `Get`, and `Delete` methods exist in the API where you can provide the endpoint, parameters and the API will take care of all the core stuff of the call
