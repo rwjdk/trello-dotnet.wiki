@@ -37,6 +37,6 @@ var listId = "63c939a5cea0cb006dc9e9dd";
 //Add a Card and get it back as JSON
 string rawPostCardJson = await _trelloClient.PostAsync("cards", new QueryParameter("name", "My Card"), new QueryParameter("idList", listId));
 
-//Add a Card and get it back as Card ObjectSON
+//Add a Card and get it back as Card Object
 Card rawPostCardObject = await _trelloClient.PostAsync<Card>("cards", new QueryParameter("name", "My Card"), new QueryParameter("idList", listId));
 ```
