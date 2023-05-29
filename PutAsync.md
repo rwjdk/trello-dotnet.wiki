@@ -36,9 +36,9 @@ public async Task<T> PutAsync<T>(string urlSuffix, CancellationToken cancellatio
 ```cs
 var cardId = "63c939a5cea0cb006dc9e9ee";
 
-//Add a Card and get it back as JSON
+//Update a Card and get it back as JSON
 string rawUpdate = await TrelloClient.PutAsync($"cards/{cardId}", new QueryParameter("desc", "New Description"));
 
-//Add a Card and get it back as Card ObjectSON
+//Update a Card and get it back as Card Object
 Card rawUpdateCard = await TrelloClient.PutAsync<Card>($"cards/{cardId}", new QueryParameter("desc", "New Description"));
 ```
