@@ -22,5 +22,5 @@ List<Attachment> attachments = await _trelloClient.GetAttachmentsOnCardAsync(car
 ```
 
 ### See Also
-- [`DeleteAttachmentOnCardAsync`](DeleteAttachmentOnCardAsync)
 - [`AddAttachmentToCardAsync`](AddAttachmentToCardAsync)
+- [`DeleteAttachmentOnCardAsync`](DeleteAttachmentOnCardAsync)
