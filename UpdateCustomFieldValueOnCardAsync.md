@@ -30,6 +30,7 @@ public async Task UpdateCustomFieldValueOnCardAsync(string cardId, CustomField c
 ```cs
 var boardId = "641ddde2e37dc99ab1ccc988";
 List<CustomField> customFieldsOnBoardAsync = await _trelloClient.GetCustomFieldsOnBoardAsync(boardId);
+_trelloClient.Options.IncludeCustomFieldsInCardGetMethods = true;
 var card = (await _trelloClient.GetCardsOnBoardAsync(boardId)).First(); //Grab random card
 
 //Sample set all custom fields on the board (in real code only set the ones you wish)
