@@ -25,3 +25,9 @@ trelloActionComment.Data.Text = "Changed Comment";
 //Lets update the comment
 var updatedCommentAction = await _trelloClient.UpdateCommentActionAsync(trelloActionComment);
 ```
+
+### See Also
+- [`AddCommentAsync`](AddCommentAsync)
+- [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
+- [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
+- [`DeleteCommentActionAsync`](DeleteCommentActionAsync)
