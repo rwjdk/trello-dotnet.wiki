@@ -18,3 +18,13 @@ public async Task<Board> ReOpenBoardAsync(string boardId, CancellationToken canc
 var boardId = "63c939a5cea0cb006dc9e88b";
 Board reOpenedBoard = await _trelloClient.ReOpenBoardAsync(boardId);
 ```
+
+### See Also
+- [`AddBoardAsync`](AddBoardAsync)
+- [`GetBoardAsync`](GetBoardAsync)
+- [`GetBoardsForMemberAsync`](GetBoardsForMemberAsync)
+- [`GetBoardsCurrentTokenCanAccessAsync`](GetBoardsCurrentTokenCanAccessAsync)
+- [`GetBoardsInOrganization`](GetBoardsInOrganization)
+- [`UpdateBoardAsync`](UpdateBoardAsync)
+- [`CloseBoardAsync`](CloseBoardAsync)
+- [`DeleteBoardAsync`](DeleteBoardAsync)
