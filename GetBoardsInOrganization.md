@@ -18,3 +18,13 @@ public async Task<List<Board>> GetBoardsInOrganization(string organizationId, Ca
 string organizationId = "63c939a5cea0cb006dc9e34d";
 List<Board> boardsInOrganization = await _trelloClient.GetBoardsInOrganization(organizationId);
 ```
+
+### See Also
+- [`AddBoardAsync`](AddBoardAsync)
+- [`GetBoardAsync`](GetBoardAsync)
+- [`GetBoardsForMemberAsync`](GetBoardsForMemberAsync)
+- [`GetBoardsCurrentTokenCanAccessAsync`](GetBoardsCurrentTokenCanAccessAsync)
+- [`UpdateBoardAsync`](UpdateBoardAsync)
+- [`CloseBoardAsync`](CloseBoardAsync)
+- [`ReOpenBoardAsync`](ReOpenBoardAsync)
+- [`DeleteBoardAsync`](DeleteBoardAsync)
