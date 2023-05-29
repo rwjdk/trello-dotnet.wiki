@@ -30,7 +30,8 @@ newAdvancedCard.LabelIds = new List<string> { "LabelId1", "LabelId2" }; //Use 'T
 newAdvancedCard.MemberIds = new List<string> { "MemberId" }; //Use 'TrelloClient.GetMembersOfBoardAsync()' to find real Ids
 newAdvancedCard.Position = 1.0m; //find other card in list to se there position and give a lower/higher value
 
-var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);```
+var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);
+```
 
 ### See Also
 - [`GetCardAsync`](GetCardAsync)
