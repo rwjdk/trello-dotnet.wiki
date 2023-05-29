@@ -18,7 +18,7 @@ public async Task<Card> RemoveLabelsFromCardAsync(string cardId, CancellationTok
 var boardId = "63c939a5cea0cb006dc9e88b";
 var cardId = "63c939a5cea0cb006dc9e9dd";
 
-var allLabelsOnBoard = await _trelloClient.GetLabelsOfBoardAsync(boardId);
+List<Label> allLabelsOnBoard = await _trelloClient.GetLabelsOfBoardAsync(boardId);
 
 //Find the 'bug' and 'blocked' Labels (or know their Id up front)
 Label labelBug = allLabelsOnBoard.First(x => x.Name == "Bug");
