@@ -13,6 +13,7 @@ Get a list of Checklists that are used on a specific card
 public async Task<List<Checklist>> GetChecklistsOnCardAsync(string cardId, CancellationToken cancellationToken = default) {...}
 ```
 ### Examples
+```cs
 var cardId = "63c939a5cea0cb006dc9e9dd";
 
 var allChecklistsOnCard = await _trelloClient.GetChecklistsOnCardAsync(cardId);
