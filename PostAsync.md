@@ -40,3 +40,8 @@ string rawPostCardJson = await _trelloClient.PostAsync("cards", new QueryParamet
 //Add a Card and get it back as Card Object
 Card rawPostCardObject = await _trelloClient.PostAsync<Card>("cards", new QueryParameter("name", "My Card"), new QueryParameter("idList", listId));
 ```
+
+### See Also
+- [`GetAsync`](GetAsync)
+- [`PutAsync`](PutAsync)
+- [`DeleteAsync`](DeleteAsync)
