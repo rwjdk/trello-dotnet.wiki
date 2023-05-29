@@ -19,3 +19,7 @@ var cardId = "63c939a5cea0cb006dc9e9dd";
 
 await _trelloClient.RemoveCoverFromCardAsync(cardId);
 ```
+
+### See Also
+- [`UpdateCoverOnCardAsync`](UpdateCoverOnCardAsync)
+- [`AddCoverToCardAsync`](AddCoverToCardAsync)
