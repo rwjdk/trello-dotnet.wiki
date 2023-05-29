@@ -1,6 +1,8 @@
 [Back to Label Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#label-features)
 
-Add a new label to the Board (Not to be confused with [`AddLabelsToCardAsync`](AddLabelsToCardAsync) that assign labels to cards)
+Add a new label to the Board 
+
+>Not to be confused with [`AddLabelsToCardAsync`](AddLabelsToCardAsync) that assign labels to cards
 
 ## Signature
 ```cs
