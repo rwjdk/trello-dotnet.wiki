@@ -112,7 +112,7 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 |:---|:---|
 | [AddCommentAsync](AddCommentAsync) | Add a new Comment on a Card |
 | [GetAllCommentsOnCardAsync](GetAllCommentsOnCardAsync) | Get All Comments on a Card |
-| [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card (Note: this method can max return up to 50 comments. For more use the page parameter [note: the API can't give you back how many there are in total so you need to try until non is returned]) |
+| [GetPagedCommentsOnCardAsync](GetPagedCommentsOnCardAsync) | Get Paged Comments on a Card |
 | [UpdateCommentActionAsync](UpdateCommentActionAsync) | Update a comment Action (aka only way to update comments as they are not seen as their own objects) |
 | [DeleteCommentActionAsync](DeleteCommentActionAsync) | Delete a Comment |
 
