@@ -1,6 +1,6 @@
 [Back to Generic Features](https://github.com/rwjdk/TrelloDotNet/wiki/TrelloClient#generic-features)
 
-Custom Put Method to be used on unexposed features of the API
+Custom Get Method to be used on unexposed features of the API
 
 >Tip: Use Trello's API reference to see endpoints and query-parameters: https://developer.atlassian.com/cloud/trello/rest
 
