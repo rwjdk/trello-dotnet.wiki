@@ -17,7 +17,7 @@ public async Task<List<Member>> GetMembersOfBoardAsync(string boardId, Cancellat
 ```cs
 var boardId = "63c939a5cea0cb006dc9e88b";
 
-List<Member> membersOfBoard = await _trelloClient.GetMembersOfBoardAsync(cardId);
+List<Member> membersOfBoard = await _trelloClient.GetMembersOfBoardAsync(boardId);
 ```
 
 ### See Also
