@@ -9,7 +9,7 @@ Add one or more Members to a Card
 /// </summary>
 /// <param name="cardId">Id of the Card</param>
 /// <param name="memberIdsToAdd">One or more Ids of Members to add</param>
-public async Task<Card> AddMembersToCardAsync(string cardId, params string[] memberIdsToAdd) {...}
+public async Task<Card> AddMembersToCardAsync(string cardId, CancellationToken cancellationToken = default, params string[] memberIdsToAdd) {...}
 ```
 ### Examples
 
