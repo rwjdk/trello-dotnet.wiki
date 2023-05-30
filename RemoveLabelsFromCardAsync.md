@@ -24,10 +24,10 @@ List<Label> allLabelsOnBoard = await _trelloClient.GetLabelsOfBoardAsync(boardId
 Label labelBug = allLabelsOnBoard.First(x => x.Name == "Bug");
 Label labelBlocked = allLabelsOnBoard.First(x => x.Name == "Blocked");
 
-//Remove a single label
+//Remove a single label (if the label is not on the card call is ignored)
 Card cardWithOneLabelRemoved = await _trelloClient.RemoveLabelsFromCardAsync(cardId, labelBug.Id);
 
-//Remove two labels
+//Remove two (or more) labels (if any of the labels are not on the card it will remove the labels that are there and ignore the rest)
 Card cardWithTwoLabelsRemoved = await _trelloClient.RemoveLabelsFromCardAsync(cardId, labelBug.Id, labelBlocked.Id);
 
 //Remove all labels
