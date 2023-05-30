@@ -44,7 +44,7 @@ The TrelloClientOptions can be passed optionally to the `TrelloClient` Construct
 
 
 ### Action Features
-`Actions` in Trello are the 'things' the `Members` do on a `Board`... There are common things like 'Create a Card' or 'Add a Label to a Card', and more obscure things like example 'Accept Enterprise Join Request'. In total, there are over 75 different types of `Actions` (There is a list of them in `TrelloDotNet.Model.Webhook.WebhookActionTypes`). You can retrieve these events via the API to example get a list of things that happened on a specific card. NB: You can max get the last `1000 Actions` that have happened.
+`Actions` in Trello are the 'things' the `Members` do on a `Board`... There are common things like 'Create a Card' or 'Add a Label to a Card', and more obscure things like example 'Accept Enterprise Join Request'. In total, there are over 75 different types of `Actions` (There is a list of them in [`TrelloDotNet.Model.Webhook.WebhookActionTypes`](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/Model/Webhook/WebhookActionTypes.cs)). You can retrieve these events via the API to example get a list of things that happened on a specific card. NB: You can max get the last `1000 Actions` that have happened.
 | Feature | Description |
 |:---|:---|
 | [GetActionsOfBoardAsync](GetActionsOfBoardAsync) | Get the most recent Actions (Changelog Events) of a board |
@@ -121,7 +121,7 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 | Feature| Description |
 |:---|:---|
 | [AddCoverToCardAsync](AddCoverToCardAsync) | Add a Cover to a card. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync) |
-| [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [UpdateCardAsync](UpdateCardAsync)) |
+| [UpdateCoverOnCardAsync](UpdateCoverOnCardAsync) | Update a Cover to a card (this is equivalent to AddCoverToCardAsync, but here for discover-ability. Tip: It is also possible to update the cover via [`UpdateCardAsync`](UpdateCardAsync)) |
 | [RemoveCoverFromCardAsync](RemoveCoverFromCardAsync) | Remove a cover from a Card |
 
 ### Custom Field Features
@@ -155,7 +155,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [RemoveLabelsFromCardAsync](RemoveLabelsFromCardAsync) | Remove a Label of a Card |
 | [RemoveAllLabelsFromCardAsync](RemoveAllLabelsFromCardAsync) | Remove all Labels of a Card |
 | [GetLabelsOfBoardAsync](GetLabelsOfBoardAsync) | Get List of Labels defined for a board |
-| [AddLabelAsync](AddLabelAsync) | Add a new label to the Board (Not to be confused with '[AddLabelsToCardAsync](AddLabelsToCardAsync)' that assign labels to cards) |
+| [AddLabelAsync](AddLabelAsync) | Add a new label to the Board (Not to be confused with [`AddLabelsToCardAsync`](AddLabelsToCardAsync) that assign labels to cards) |
 | [UpdateLabelAsync](UpdateLabelAsync) | Update the definition of a label (Name and Color) |
 | [DeleteLabelAsync](DeleteLabelAsync) | Delete a Label from the board and remove it from all cards it was added to |
 
@@ -204,10 +204,10 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [AddOrganizationAsync](AddOrganizationAsync) | Create a new Organization (Workspace) |
 | [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
 | [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
-| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization include all Boards it contains |
+| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization including all Boards it contains |
 
 ### Sticker Features
-`Stickers` are visuals you can 'attach' at the top of `Cards` to indicate something special (for example a warning sticker about something is wrong with the card) or someone did a good/bad job with a thumbs-up/thumbs-down sticker. The API provide operations to add and remove stickers to cards.
+`Stickers` are visuals you can 'attach' at the top of `Cards` to indicate something special (for example a warning sticker about something is wrong with the card) or someone did a good/bad job with a thumbs-up/thumbs-down sticker. The API provides operations to add and remove stickers to cards.
 
 | Feature | Description |
 |:---|:---|
