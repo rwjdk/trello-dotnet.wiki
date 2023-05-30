@@ -15,7 +15,7 @@ TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN");
 ```
 
 ### TrelloClientOptions
-The TrelloClientOptions can be passed optionally to the `TrelloClient` Constructor with the following options:
+The TrelloClientOptions can be passed optionally to the TrelloClient Constructor with the following options:
 | Option | Description | 
 |:---|:---|
 | `ApiCallExceptionOption` | Control level of URL Details are shown in Exceptions from calls to the API |
