@@ -23,8 +23,82 @@ In order to get the Automation Engine working you need to do the following steps
 2. Create a C# Based API Endpoint ([Azure Function](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview?pivots=programming-language-csharp), [ASP.NET Core API](https://learn.microsoft.com/en-us/aspnet/core/mvc/overview?view=aspnetcore-7.0), [Minimal API](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview?view=aspnetcore-7.0), or similar) that can accept HTTP POST and HEAD messages and run on HTTPS
 > TIP: For Local development use [NGROK](https://ngrok.com/) or Visual Studio [DevTunnels](https://learn.microsoft.com/en-us/connectors/custom-connectors/port-tunneling) for local development
 3. Add NuGet package [TrelloDotNet](https://www.nuget.org/packages/TrelloDotNet) to the project
-3. Add the following basic code for now to the Endpoint ()
+4. Add the following basic code for now to the Endpoint (Code is based on Azure Function but adjust accordingly)
 
+```cs
+public class WebhookReceiver
+{
+    [Function("WebhookReceiver")]
+    public async Task<HttpResponseData> Run([HttpTrigger(AuthorizationLevel.Function, "post", "head")] HttpRequestData req)
+    {
+        try
+        {
+            //Get a configured Trello client
+            var trelloClient = new TrelloClient("MY_API_KEY", "MY_TOKEN");
+
+            //Create the configuration 
+            List<Automation> automations = new List<Automation>
+            {
+                //todo - Added you needed automations. Here is a dummy Automation as example:
+
+                new Automation("Name of Automation: Example When Card is moved to In Progress Column, Add Definition of Done Checklist",
+                    new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "In Progress")
+                    {
+                        TreatListNameAsId = true
+                    },
+                    new List<IAutomationCondition>
+                    {
+                        new LabelCondition(LabelConditionConstraint.AnyOfThesePresent, "Bug")
+                        {
+                            TreatLabelNameAsId = true
+                        }
+                    },
+                    new List<IAutomationAction>
+                    {
+                        new AddChecklistToCardAction(new Checklist("Bug Definition of Done Checklist", new List<ChecklistItem>
+                        {
+                            new ChecklistItem("Reproduce error in local environment"),
+                            new ChecklistItem("Add Unit-test to cover bug"),
+                            new ChecklistItem("Do Root cause analysis")
+                        }))
+
+                    })
+
+            };
+            var configuration = new Configuration(trelloClient, automations.ToArray());
+
+            //Create the Automation controller
+            var automationController = new TrelloDotNet.AutomationEngine.AutomationController(configuration);
+
+            //Get The raw JSON from the webhook and process it
+            using var streamReader = new StreamReader(req.Body);
+            var json = await streamReader.ReadToEndAsync();
+            var result = await automationController.ProcessJsonFromWebhookAsync(new ProcessingRequest(json));
+            //todo - Optional: use result for any sort of post-processing of stats
+        }
+        catch (Exception e)
+        {
+            //todo - deal with exceptions (error mail or the like) and potential retry
+        }
+
+        return req.CreateResponse(HttpStatusCode.OK);//This is still OK as Trello should not see exception as the receiver 
+    }
+}
+```
+
+5. Run the Code so it is publically accessible to the internet
+6. Make a Console App or similar with the TrelloDotNet Nuget to [register the Webhook](AddWebhookAsync) (alternative use Postman as it is one-time code)
+7. Add the following code and run it:
+```cs
+var trelloClient = new TrelloClient("MY_API_KEY", "MY_TOKEN");
+string description = "My first Webhook";
+string callbackUrl = "https://myUrlThatCanReceiveTheWebhook";
+var idOfTypeYouWishToMonitor = boardId;
+var webhook = new Webhook(description, callbackUrl, idOfTypeYouWishToMonitor);
+var addedWebhook = trelloClient.AddWebhookAsync(webhook);
+```
+
+**You should now see the dummy automation trigger if the trigger and condition is met, and you are ready to use the below <`Trigger(s)`>, <`Condition(s)`>, and <`Action(s)`> to create your real Automations.**
 
 Here is the full setup in overview form:
 
