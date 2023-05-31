@@ -113,6 +113,7 @@ The Automation engine has the following out-of-the-box Triggers
 | [CardMovedToBoardTrigger](CardMovedToBoardTrigger) | Trigger that happens when a card is moved to the board |
 | [CardMovedToListTrigger](CardMovedToListTrigger) | Trigger of an event that is a Card is Moved to a List |
 | [CardUpdatedTrigger](CardUpdatedTrigger) | Trigger when a card is updated |
+| [CheckItemStateUpdatedOnCardTrigger](CheckItemStateUpdatedOnCardTrigger) | Trigger that occurs when a Check-item on a Card Change State |
 | [LabelAddedToCardTrigger](LabelAddedToCardTrigger) | Trigger that occurs when a Card gets a new label Added |
 | [LabelRemovedFromCardTrigger](LabelRemovedFromCardTrigger) | Trigger that occurs when a Card has a label removed |
 | [MemberAddedToCardTrigger](MemberAddedToCardTrigger) | Trigger that occurs when a Card gets a new Member Added |
