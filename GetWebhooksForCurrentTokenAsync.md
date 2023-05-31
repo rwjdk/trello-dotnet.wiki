@@ -14,7 +14,6 @@
 
 ### See Also
 - [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
 - [`GetWebhookAsync`](GetWebhookAsync)
 - [`UpdateWebhookAsync`](UpdateWebhookAsync)
 - [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
