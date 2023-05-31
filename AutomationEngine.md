@@ -1,4 +1,34 @@
-TODO
+The TrelloDotNet Automation Engine, is a system that leverages [`Trello Webhooks`](TrelloClient#webhook-features), in order to automate processes on a Trello Board when users trigger certain scenarios.
+
+You can break any automation down to 3 parts; A <`Trigger`>, optional <`Condition(s)`>, and <`Action(s)`>
+#### A <`Trigger`>:
+The user-action on a Trello Board (Examples: 'Move a Card to another list', 'Add a Member to a Card', 'Remove a Label from a Card', 'Create a Card', etc.)
+
+#### Zero, one or more <`Condition(s)`>:
+The Condition of an object, most often a card, have at the time of the trigger (Examples: 'Card have no members', 'Card is in List 'In Progress', 'There is an incomplete checklist on the Card')
+
+#### One or More <`Action(s)`>: 
+If the trigger happens and Condition(s) are met, it is time to do the Automation Action. The Action will often be something affecting the Trello Board (often on a card) or some 3rd party system with a [Custom Action](CustomAutomationActions) (Examples: 'Add a Label', 'Add a Warning sticker', 'Add a Checklist', 'Remove a member')
+
+## Examples of Automations the system supports (for inspiration):
+1. When a Card is moved to the In Progress Column <`Trigger`> and it has Label 'Product Feature' <`Condition`> then add a [Definition of Done](https://www.agilealliance.org/glossary/definition-of-done/) Checklist <`Action`>.
+2. When a Card is moved to the 'Done' List <`Trigger`>, check if there are incomplete checklists <`Condition`> and if so add a warning sticker <`Action`>
+3. When the 'Bug' label is added to a Card <`Trigger`>, and there is no members on the Card <`Condition`>, Send a e-mail to warn Trello Board Administrators <`Custom Action`>
+
+_(There is no fixed set of scenarios the system can handle, only your imaganation)_
+
+## How to set up (Building Blocks)
+In order to get the Automation Engine working you need to do the following steps:
+1. Get an [API Key and Token](https://youtu.be/ndLSAD3StH8)
+2. Create a C# Based API Endpoint ([Azure Function](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview?pivots=programming-language-csharp), [ASP.NET Core API](https://learn.microsoft.com/en-us/aspnet/core/mvc/overview?view=aspnetcore-7.0), [Minimal API](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview?view=aspnetcore-7.0), or similar) that can accept HTTP POST and HEAD messages and run on HTTPS
+> TIP: For Local development use [NGROK](https://ngrok.com/) or Visual Studio [DevTunnels](https://learn.microsoft.com/en-us/connectors/custom-connectors/port-tunneling) for local development
+3. Add NuGet package [TrelloDotNet](https://www.nuget.org/packages/TrelloDotNet) to the project
+3. Add the following basic code for now to the Endpoint ()
+
+
+Here is the full setup in overview form:
+
+![image](https://github.com/rwjdk/TrelloDotNet/assets/7032102/0d5eb770-4c36-42e8-bac6-734d23e7bc23)
 
 ## Triggers
 The Automation engine has the following out-of-the-box Triggers
