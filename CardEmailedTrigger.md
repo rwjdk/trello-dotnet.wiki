@@ -10,7 +10,7 @@ Trigger when a card is emailed to the board
 ```cs
 var cardEmailedTriggerAutomation = new Automation("Add a 'From Email' Checklist to card if it is emailed to the board",
     new CardEmailedTrigger(), // <-- Our trigger is when a Card is Emailed
-    null, //We have no specific condition in this example
+    null, //No Condition
     new List<IAutomationAction>
     {
         new AddChecklistToCardAction(new Checklist("Email Follow-up", new List<ChecklistItem>
