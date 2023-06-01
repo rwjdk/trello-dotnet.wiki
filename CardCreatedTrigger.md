@@ -2,8 +2,8 @@
 
 Trigger when a card is added
 
-### Input Options
-- None needed
+### Input options
+- None
 
 ### Examples
 
