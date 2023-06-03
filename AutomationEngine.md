@@ -144,8 +144,9 @@ The Automation engine has the following out-of-the-box Actions
 | [AddChecklistToCardAction](AddChecklistToCardAction) | This Automation Action adds a specific Checklist to a card if it is not already present. (This is often used for automation of 'Definition of Done') |
 | [AddChecklistToCardIfLabelMatchAction](AddChecklistToCardIfLabelMatchAction) | This Automation Action adds Checklists to cards if it is not already present based on what Labels are present on the card. |
 | [AddCommentToCardAction](AddCommentToCardAction) | Add a Comment to the Card |
-| [AddCoverOnCardAction](AddCoverOnCardAction) | This Automation Action adds/updates a Cover on a card (This is often used to warn about something irregular on a Card, Example when it is moved to 'Done') |
-| [AddStickerToCardAction](AddStickerToCardAction) | This Automation Action adds a specific Sticker to a card if it is not already present. (This is often used to warn about something irregular on a Card, Example when it is moved to 'Done') |
+| [AddCoverOnCardAction](AddCoverOnCardAction) | This Automation Action adds/updates a Cover on a card (This is often used to warn about something irregular on a Card, for example when it is moved to 'Done') |
+| [AddStickerToCardAction](AddStickerToCardAction) | This Automation Action adds a specific Sticker to a card if it is not already present. (This is often used to warn about something irregular on a Card, for example when it is moved to 'Done') |
+| [RemoveCardDataAction](RemoveCardDataAction) | Action to remove one or more field values on a card
 | [RemoveChecklistFromCardAction](RemoveChecklistFromCardAction) | This Automation Action Removes a Checklist from a Card if it is present |
 | [RemoveCoverFromCardAction](RemoveCoverFromCardAction) | This Automation Action Removes a Cover from a card |
 | [RemoveLabelsFromCardAction](RemoveLabelsFromCardAction) | Remove one or more Labels |
