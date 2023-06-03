@@ -3,6 +3,8 @@ The [Automation Engine](AutomationEngine) has various [out-of-the box Triggers](
 
 > It is from experience more common to make [Custom Conditions](CustomAutomationConditions) and [Custom Actions](CustomAutomationActions)), but it is still doable of cause
 
+> If you think the Trigger you need so be an out-of-the-box trigger feel free to [open an issue](https://github.com/rwjdk/TrelloDotNet/issues) or [create a Pull Request](https://github.com/rwjdk/TrelloDotNet/pulls) with your custom Trigger
+
 ### Steps to make a custom Trigger
 
 1. Make a new C# class and Call it 'MyCustomTrigger' (or what you like it to be called but it is recommended to suffix it 'Trigger')
@@ -17,21 +19,19 @@ public class MyCustomTrigger : IAutomationTrigger
 {
     public async Task<bool> IsTriggerMetAsync(WebhookAction webhookAction)
     {
-        await Task.CompletedTask; //This method support async/await for completeness sake but try to avoid it being a too expensive check as Trigger are evaluate a lot!
+        await Task.CompletedTask; //This method supports async/await for completeness' sake but try to avoid it being a too expensive check as triggers are evaluated a lot!
 
-        //Your Logic it the trigger is met
+        //Your Logic if the trigger is met
 
         var eventType = webhookAction.Type; //This is the event of the webhook
-        WebhookActionData webhookActionData = webhookAction.Data; //This object have data about the event
+        WebhookActionData webhookActionData = webhookAction.Data; //This object has data about the event
         TrelloClient trelloClient = webhookAction.TrelloClient; //If you need the TrelloClient to access data from Trello to evaluate your event you have access to it here
-        WebhookActionDisplay webhookActionDisplay = webhookAction.Display; //This one often can help you better understand what event happened easier
+        WebhookActionDisplay webhookActionDisplay = webhookAction.Display; //This one often can help you better understand what event happened more easier
 
-        return false; //Return true if trigger is met (aka continue to condition) or False if not met (stop processing)
+        return false; //Return true if the trigger is met (aka continue to condition) or False if not met (stop processing)
     }
 }
 ```
-
-> If you think the Trigger you need so be an out-of-the-box trigger feel free to [open an issue](https://github.com/rwjdk/TrelloDotNet/issues) or [create a Pull Request](https://github.com/rwjdk/TrelloDotNet/pulls) with your custom Trigger
 
 Inside the `IsTriggerMetAsync` you have access to the WebhookAction (aka the JSON given by the Webhook) + The 
 
