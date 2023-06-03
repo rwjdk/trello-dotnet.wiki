@@ -1,3 +1,4 @@
+# How to Create a Custom Trigger?
 The [Automation Engine](AutomationEngine) has various [out-of-the box Triggers](AutomationEngine#Triggers), but there can be rare cases where you wish to make your own trigger 
 
 > It is from experience more common to make [Custom Conditions](CustomAutomationConditions) and [Custom Actions](CustomAutomationActions)), but it is still doable of cause
