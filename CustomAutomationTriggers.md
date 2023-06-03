@@ -31,6 +31,8 @@ public class MyCustomTrigger : IAutomationTrigger
 }
 ```
 
+> If you think the Trigger you need so be an out-of-the-box trigger feel free to [open an issue](https://github.com/rwjdk/TrelloDotNet/issues) or [create a Pull Request](https://github.com/rwjdk/TrelloDotNet/pulls) with your custom Trigger
+
 Inside the `IsTriggerMetAsync` you have access to the WebhookAction (aka the JSON given by the Webhook) + The 
 
 #### Real Examples
