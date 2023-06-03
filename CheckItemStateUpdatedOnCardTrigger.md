@@ -20,7 +20,7 @@ var sampleTrigger = new("Remove Warning Sticker when present and you complete la
     {
         new RemoveStickerFromCardAction(StickerDefaultImageId.Warning)
     }),
-}),
+});
 ```
 
 ### See Also
