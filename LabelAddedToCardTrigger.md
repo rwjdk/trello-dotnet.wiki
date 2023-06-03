@@ -38,7 +38,6 @@ var sampleTrigger = new("Add DoD if a card is already on a 'In Progress' list an
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CardUpdatedTrigger`](CardUpdatedTrigger)
 - [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
 - [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
 - [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
 - [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)
