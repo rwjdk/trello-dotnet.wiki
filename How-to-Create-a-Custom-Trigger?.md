@@ -1,0 +1,1 @@
+The [Automation Engine](AutomationEngine) have various [out-of-the box Triggers](AutomationEngine#Triggers)
