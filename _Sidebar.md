@@ -1,4 +1,4 @@
-Navigation:
+## Navigation
 - [Home](Home)
   - [Trello Introduction](Trello-Introduction)
   - [TrelloClient](TrelloClient)
