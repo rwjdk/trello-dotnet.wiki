@@ -1,4 +1,5 @@
 ## Navigation
+> If You are looking for documentation on a specific Method expand page-list above and enter the Method-name
 - [Home](Home)
   - [Trello Introduction](Trello-Introduction)
 - [TrelloClient](TrelloClient)
