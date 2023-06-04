@@ -1,5 +1,5 @@
 ## Navigation
-> If You are looking for documentation on a specific Method expand page-list above and enter the Method-name
+> If You are looking for documentation on a specific Method expand page-list above and enter the method-name in the 'Find a Page' field (example: `AddCardAsync`)
 - [Home](Home)
   - [Trello Introduction](Trello-Introduction)
 - [TrelloClient](TrelloClient)
