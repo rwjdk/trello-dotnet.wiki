@@ -24,7 +24,7 @@
   - [Triggers](Automation-Engine#triggers)
   - [Conditions](Automation-Engine#conditions)
   - [Actions](Automation-Engine#actions)
-- [WebHookData Receiver](WebHookDataReceiver)
+- [WebHookData Receiver](Webhook-Data-Receiver)
 
 ## Other Handy Links
 - [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md)

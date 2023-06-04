@@ -256,7 +256,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker |
 
 ### Wehook Features
-Trello has the option to create `Webhooks` that can, on each `Action` event you users do on a `board`, send the information to a `Callback` URL. The raw API provides CRUD operations for managing these Webhook subscriptions. For the reaction of event see the [Automation Engine](Automation-Engine) system [recommended] and/or the [WebhookDataReceiver](WebhookDataReceiver)
+Trello has the option to create `Webhooks` that can, on each `Action` event you users do on a `board`, send the information to a `Callback` URL. The raw API provides CRUD operations for managing these Webhook subscriptions. For the reaction of event see the [Automation Engine](Automation-Engine) system [recommended] and/or the [Webhook Data Receiver](Webhook-Data-Receiver)
 
 | Feature | Description |
 |:---|:---|
