@@ -12,7 +12,7 @@ In order to instantiate the client you need to provide:
 **Example**
 ```cs
 //Create the Trello Client
-TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN");
+TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN"); //IMPORTANT: Remember to not leave Key and Token in clear text!
 
 //Get a board
 Board board = await client.GetBoardAsync("<boardId>");
