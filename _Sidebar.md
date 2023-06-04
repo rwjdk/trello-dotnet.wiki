@@ -28,7 +28,7 @@
 - [WebHookData Receiver](WebHookDataReceiver)
 
 ## Other Handy Links
-- [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md)
+- [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md){:target="_blank" rel="noopener noreferrer"}
 - [Changelog](https://github.com/rwjdk/TrelloDotNet/blob/main/Changelog.md)
 - [TrelloDotNet Nuget Package](https://www.nuget.org/packages/TrelloDotNet) 
 - [Developers LinkedIn Group](https://www.linkedin.com/groups/12847286/) 
