@@ -19,9 +19,13 @@ Navigation:
     - [Stickers](TrelloClient#sticker-features)
     - [Webhooks](TrelloClient#wehook-features)
   - [Automation Engine](AutomationEngine)
+    - [How to Set Up (Building Blocks)](AutomationEngine#how-to-set-up-building-blocks)
+    - [Triggers](AutomationEngine#triggers)
+    - [Conditions](AutomationEngine#conditions)
+    - [Actions](AutomationEngine#actions)
   - [WebHookData Receiver](WebHookDataReceiver)
 
-Other Handy External Links: 
+Other Handy Links: 
 - [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md)
 - [Changelog](https://github.com/rwjdk/TrelloDotNet/blob/main/Changelog.md)
 - [TrelloDotNet Nuget Package](https://www.nuget.org/packages/TrelloDotNet) 
