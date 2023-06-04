@@ -11,7 +11,40 @@ In order to instantiate the client you need to provide:
 
 **Example**
 ```cs
+//Create the Trello Client
 TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN");
+
+//Get a board
+Board board = await client.GetBoardAsync("<boardId>");
+
+//Get Lists on a board
+List<List> lists = await client.GetCardsOnBoardAsync("<boardId>");
+
+//Get a card
+Card card = await client.GetCardAsync("<cardId>");
+
+//Get Cards on Board
+List<Card> cardsOnBoard = await trelloClient.GetCardsOnBoardAsync("<boardId>");
+
+//Get Cards in List
+List<Card> cardsInList = await trelloClient.GetCardsInListAsync("<listId>");
+
+//Add a card
+var input = new Card("<listId>", "My Card", "My Card description");
+//todo - add more about the card 
+var newCard = await client.AddCardAsync(input);
+
+//Add a Checklist to a card
+var checklistItems = new List<ChecklistItem>
+{
+    new("ItemA"),
+    new("ItemB"),
+    new("ItemC")
+};
+var newChecklist = new Checklist("Sample Checklist", checklistItems);
+var addedChecklist = await client.AddChecklistAsync("<cardId>", newChecklist);
+
+
 ```
 
 ### TrelloClientOptions
