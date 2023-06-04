@@ -1,4 +1,4 @@
-[Back to Automation Trigger List](AutomationEngine#triggers)
+[Back to Automation Trigger List](Automation-Engine#triggers)
 
 Action to remove one or more field values on a card
 

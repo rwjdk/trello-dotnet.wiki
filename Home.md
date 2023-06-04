@@ -32,9 +32,9 @@ _Quick-link to feature areas:_
 <hr>
 
 ## 2: Automation Engine
-The [Automation Engine](AutomationEngine) allows you to do automation based on Webhooks
+The [Automation Engine](Automation-Engine) allows you to do automation based on Webhooks
 
 <hr>
 
 ## 3: WebHook Data Receiver
-The [WebHook Data Receiver](WebHookDataReceiver) allows you to do custom handling (aka if you do not wish to use the [AutomationEngine](AutomationEngine))
+The [WebHook Data Receiver](WebHookDataReceiver) allows you to do custom handling (aka if you do not wish to use the [Automation Engine](Automation-Engine))

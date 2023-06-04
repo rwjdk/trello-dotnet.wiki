@@ -1,4 +1,4 @@
-[Back to Automation Trigger List](AutomationEngine#triggers)
+[Back to Automation Trigger List](Automation-Engine#triggers)
 
 Trigger when a card is added
 

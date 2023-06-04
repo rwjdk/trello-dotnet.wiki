@@ -19,11 +19,11 @@
   - [Organisations](TrelloClient#organization-features)
   - [Stickers](TrelloClient#sticker-features)
   - [Webhooks](TrelloClient#wehook-features)
-- [Automation Engine](AutomationEngine)
-  - [How to Set Up (Building Blocks)](AutomationEngine#how-to-set-up-building-blocks)
-  - [Triggers](AutomationEngine#triggers)
-  - [Conditions](AutomationEngine#conditions)
-  - [Actions](AutomationEngine#actions)
+- [Automation Engine](Automation-Engine)
+  - [How to Set Up (Building Blocks)](Automation-Engine#how-to-set-up-building-blocks)
+  - [Triggers](Automation-Engine#triggers)
+  - [Conditions](Automation-Engine#conditions)
+  - [Actions](Automation-Engine#actions)
 - [WebHookData Receiver](WebHookDataReceiver)
 
 ## Other Handy Links
