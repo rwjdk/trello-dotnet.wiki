@@ -25,7 +25,7 @@
     - [Actions](AutomationEngine#actions)
   - [WebHookData Receiver](WebHookDataReceiver)
 
-Other Handy Links: 
+## Other Handy Links
 - [ReadMe](https://github.com/rwjdk/TrelloDotNet/blob/main/README.md)
 - [Changelog](https://github.com/rwjdk/TrelloDotNet/blob/main/Changelog.md)
 - [TrelloDotNet Nuget Package](https://www.nuget.org/packages/TrelloDotNet) 
