@@ -10,3 +10,7 @@ This page compares the two in various aspects for you to choose which is suitabl
 | Aspect | Automation Engine | Webhook Data Receiver
 |:---|:---:|:---:|
 | Easy of Use | 9/10 ⭐ | 5/10 ⭐ |
+| Implementation Time | 10/10 ⭐ | 5/10 ⭐ |
+| Amount of Code (More ⭐ = Less Code) | 10/10 ⭐ | 3/10 ⭐ |
+| Flexibility | 8/10 ⭐ | 10/10 ⭐ |
+| Performance | 9/10 ⭐ | 10/10 ⭐ |
