@@ -1,6 +1,6 @@
 The TrelloDotNet Automation Engine, is a system that leverages [`Trello Webhooks`](TrelloClient#webhook-features), in order to automate processes on a Trello Board when users trigger certain scenarios.
 
-> A more manual alternative to the Automation Engine is the [Webhook data receiver](WebHookDataReceiver). For comparison see [this page]()
+> A more manual alternative to the Automation Engine is the [Webhook data receiver](WebHookDataReceiver). For comparison see [this page](Automation-Engine-vs-WebHook-DataReceiver-Comparison)
 
 You can break any automation down to 3 parts; A <`Trigger`>, optional <`Condition(s)`>, and <`Action(s)`>
 #### A <`Trigger`>:
