@@ -1,5 +1,5 @@
 ## Navigation
-> Tip: If you are looking for info on a specific method then expand the page list above and input the MethodName (example: 'AddCardAsync')
+> Tip: If you are looking for info on a specific method then expand the page list above and input the 'MethodName' in 'Find a Page...' (example: 'AddCardAsync')
 - [Home](Home)
   - [Trello Introduction](Trello-Introduction)
 - [TrelloClient](TrelloClient)
