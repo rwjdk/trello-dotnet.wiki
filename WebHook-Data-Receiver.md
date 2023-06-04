@@ -10,7 +10,7 @@ In order to get the Webhook Data Receiver working you need to do the following s
 2. Create a C# Based API Endpoint ([Azure Function](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview?pivots=programming-language-csharp), [ASP.NET Core API](https://learn.microsoft.com/en-us/aspnet/core/mvc/overview?view=aspnetcore-7.0), [Minimal API](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview?view=aspnetcore-7.0), or similar) that can accept HTTP POST and HEAD messages and run on HTTPS
 > TIP: For Local development use [NGROK](https://ngrok.com/) or Visual Studio [DevTunnels](https://learn.microsoft.com/en-us/connectors/custom-connectors/port-tunneling) for local development
 3. Add NuGet package [TrelloDotNet](https://www.nuget.org/packages/TrelloDotNet) to the project
-4. Add the following basic code for now to the Endpoint (Code is based on Azure Function but adjust accordingly)
+4. Add the following basic code for now to the Endpoint (Code is based on Azure Function but adjust accordingly to get the JSON)
 
 ``` cs
 public class WebhookReceiversample
