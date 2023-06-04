@@ -7,6 +7,6 @@ This page compares the two in various aspects for you to choose which is suitabl
 
 > For personal preference and having made both I personally prefer the [Automation Engine](Automation-Engine) despite liking control.
 
-| Property | Automation Engine | Webhook Data Receiver
-|---|---|---|
+| Aspect | Automation Engine | Webhook Data Receiver
+|:---|:---:|:---:|
 | Easy of Use | 9/10 ⭐ | 5/10 ⭐ |
