@@ -2,7 +2,7 @@ With the Webhook Data Receiver, you are able to easily turn the JSON received fr
 
 ![image](https://github.com/rwjdk/TrelloDotNet/assets/7032102/7db2f1a6-b59f-43a9-b0cb-e945908bea1e)
 
-> A more automated alternative to the Webhook Data Receiver is the [Automation Engine](Automation-Engine). For comparison see [this page](Automation-Engine-vs-WebHook-DataReceiver-Comparison)
+> A more automated alternative to the Webhook Data Receiver is the [Automation Engine](Automation-Engine). For comparison see [this page](Automation-Engine-vs-WebHook-Data-Receiver-Comparison)
 
 ## How to set up
 In order to get the Webhook Data Receiver working you need to do the following steps:
