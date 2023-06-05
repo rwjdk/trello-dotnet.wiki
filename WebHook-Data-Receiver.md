@@ -44,7 +44,7 @@ public class WebhookReceiversample
             //Todo: Use above to react and do what you need to do
 
             //--------------------------------------------------------------------------------------------------------------
-            //Option 2: Let the Webhook Receiver sent you C# Event based on the incoming data
+            //Option 2: Let the Webhook Receiver send you C# Event based on the incoming data
 
             //You can subscribe to basic raw events (there are over 70 of these)
             webhookDataReceiver.BasicEvents.OnUpdateCard += BasicEvents_OnUpdateCard;
