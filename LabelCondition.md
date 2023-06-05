@@ -16,7 +16,7 @@ Automation sampleAutomation = new Automation("A Definition of Done if Card is mo
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "In Progress") { TreatListNameAsId = true },
     new List<IAutomationCondition>
     {
-        new LabelCondition(LabelConditionConstraint.AnyOfThesePresent, "Feature", "DRQ") // <-- Our condition
+        new LabelCondition(LabelConditionConstraint.AnyOfThesePresent, "Feature", "DRQ") {TreatLabelNameAsId = true } // <-- Our condition
     },
     new List<IAutomationAction>
     {
