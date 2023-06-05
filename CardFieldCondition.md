@@ -15,7 +15,7 @@ Check if a Card Field has a particular value
 ### Examples
 
 ```cs
-Automation sampleAutomation = new Automation("Set Due Date 3 days from now if there is a Start Date on card when moved to 'In Progress List'",
+Automation sampleAutomation1 = new Automation("Set Due Date 3 days from now if there is a Start Date on card when moved to 'In Progress List'",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "In Progress") { TreatListNameAsId = true },
     new List<IAutomationCondition>
     {
@@ -24,6 +24,17 @@ Automation sampleAutomation = new Automation("Set Due Date 3 days from now if th
     new List<IAutomationAction>
     {
         new SetFieldsOnCardAction(new SetCardDueFieldValue(DateTimeOffset.UtcNow.AddDays(3)))
+    });
+
+Automation sampleAutomation2 = new Automation("Add the Bug Label if the name of the card contains the word 'Bug' when created",
+    new CardCreatedTrigger(),
+    new List<IAutomationCondition>
+    {
+        new CardFieldCondition(CardField.Name, CardFieldConditionConstraint.Value, "Bug", StringMatchCriteria.Contains) // <-- Our condition
+    },
+    new List<IAutomationAction>
+    {
+        new AddLabelsToCardAction("Bug") { TreatLabelNameAsId = true }
     });
 ```
 
