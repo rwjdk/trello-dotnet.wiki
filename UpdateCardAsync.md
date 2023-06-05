@@ -26,6 +26,16 @@ cardToUpdate.Cover = null; //Set to Null to remove cover
 cardToUpdate.LabelIds.Add("My extra Label Id"); //Add One more label (Use 'TrelloClient.GetLabelsOfBoardAsync()' to find real ids)
 
 var updatedCard = await _trelloClient.UpdateCardAsync(cardToUpdate);
+
+//*********************************************************************
+
+//Move the card to another List and/or Position
+var cardToMove = await _trelloClient.GetCardAsync(cardId); //Get the card you wish to update
+
+cardToMove.ListId = "IdOfTheListToMoveTo";
+cardToMove.Position = 1; //Low number to move to the top, high number to move to the bottom
+
+await _trelloClient.UpdateCardAsync(cardToMove);
 ```
 
 ### See Also
