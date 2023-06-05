@@ -136,7 +136,7 @@ The Automation engine has the following out-of-the-box Conditions
 | [CardCoverCondition](CardCoverCondition) | Check if a Card has a specific Cover or not |
 | [CardFieldCondition](CardFieldCondition) | Check if a Card Field has a particular value |
 | [ChecklistItemsCompleteCondition](ChecklistItemsCompleteCondition) | Condition that checks if a Card has all its check-items complete |
-| [ChecklistItemsIncompleteCondition](ChecklistItemsIncompleteCondition) 
+| [ChecklistItemsIncompleteCondition](ChecklistItemsIncompleteCondition) | Condition that checks if a Card has one or more incomplete check items on any of its checklists |
 | [ChecklistIncompleteCondition](ChecklistIncompleteCondition) | Condition that checks if a Card has a checklist with a specific name and that checklist has one or more incomplete items | Condition that checks if a Card has one or more incomplete check items on any of its checklists |
 | [ChecklistNotStartedCondition](ChecklistNotStartedCondition) | Condition that checks if a Card has a checklist with a specific name and that none of the items on that list is completed (aka the Checklist has not been started) |
 | [LabelCondition](LabelCondition) | Condition that checks labels on a Card is present/not present |
