@@ -108,6 +108,9 @@ Here is the full setup in overview form:
 
 ## Triggers
 The Automation engine has the following out-of-the-box Triggers
+
+> Note: In the examples of Triggers below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+
 | Trigger | Description |
 |:---|:---|
 | [CardCreatedTrigger](CardCreatedTrigger) | Trigger when a card is added |
@@ -125,6 +128,9 @@ _If you need other/more advanced triggers then please submit a [feature request 
 
 ## Conditions
 The Automation engine has the following out-of-the-box Conditions
+
+> Note: In the examples of Conditions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+
 | Condition | Description |
 |:---|:---|
 | [CardCoverCondition](CardCoverCondition) | Check if a Card has a specific Cover or not |
@@ -141,6 +147,9 @@ _If you need other/more advanced conditions then please submit a [feature reques
 
 ## Actions
 The Automation engine has the following out-of-the-box Actions
+
+> Note: In the examples of Actions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+
 | Action | Description |
 |:---|:---|
 | [AddChecklistToCardAction](AddChecklistToCardAction) | This Automation Action adds a specific Checklist to a card if it is not already present. (This is often used for automation of 'Definition of Done') |
