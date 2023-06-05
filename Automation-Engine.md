@@ -147,11 +147,14 @@ The Automation engine has the following out-of-the-box Actions
 | [AddChecklistToCardIfLabelMatchAction](AddChecklistToCardIfLabelMatchAction) | This Automation Action adds Checklists to cards if it is not already present based on what Labels are present on the card. |
 | [AddCommentToCardAction](AddCommentToCardAction) | Add a Comment to the Card |
 | [AddCoverOnCardAction](AddCoverOnCardAction) | This Automation Action adds/updates a Cover on a card (This is often used to warn about something irregular on a Card, for example when it is moved to 'Done') |
+| [AddLabelsToCardAction](AddLabelsToCardAction) | This Automation Action adds a set of Labels to a card if they are not already present. |
+| [AddMembersToCardAction](AddMembersToCardAction) | This Automation Action adds a set of Members to a card if they are not already present. |
 | [AddStickerToCardAction](AddStickerToCardAction) | This Automation Action adds a specific Sticker to a card if it is not already present. (This is often used to warn about something irregular on a Card, for example when it is moved to 'Done') |
 | [RemoveCardDataAction](RemoveCardDataAction) | Action to remove one or more field values on a card
 | [RemoveChecklistFromCardAction](RemoveChecklistFromCardAction) | This Automation Action Removes a Checklist from a Card if it is present |
 | [RemoveCoverFromCardAction](RemoveCoverFromCardAction) | This Automation Action Removes a Cover from a card |
-| [RemoveLabelsFromCardAction](RemoveLabelsFromCardAction) | Remove one or more Labels |
+| [RemoveLabelsFromCardAction](RemoveLabelsFromCardAction) | Remove one or more Labels from a card |
+| [RemoveMembersFromCardAction](RemoveMembersFromCardAction) | Remove one or more Members from a card |
 | [RemoveStickerFromCardAction](RemoveStickerFromCardAction) | This Automation Action removes a specific Sticker from a card based on imageId |
 | [SetFieldsOnCardAction](SetFieldsOnCardAction) | Action to set one or more fields on a card |
 | [StopProcessingFurtherAction](StopProcessingFurtherAction) | An action that will stop any further processing of automations after this one for the given Webhook Receive Request |
