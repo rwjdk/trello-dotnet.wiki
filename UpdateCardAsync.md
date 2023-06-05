@@ -15,7 +15,7 @@ public async Task<Card> UpdateCardAsync(Card cardWithChanges, CancellationToken 
 ### Examples
 
 ```cs
-var cardId = "63c939a5cea0cb006dc9e9dd"; //Closed/Archived Card Id
+var cardId = "63c939a5cea0cb006dc9e9dd";
 var cardToUpdate = await _trelloClient.GetCardAsync(cardId); //Get the card you wish to update
 
 //Update various aspects of a card
