@@ -30,12 +30,15 @@ Inside the `IsConditionMetAsync` you have access to the WebhookAction (aka the J
 
 #### Real Examples
 To better get a sense of how `Conditions` look are here links to the various real-time implementations for inspiration:
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
-- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [CardCoverCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/CardCoverCondition.cs)
+- Source Code: [CardFieldCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/CardFieldCondition.cs)
+- Source Code: [ChecklistItemsCompleteCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/ChecklistItemsCompleteCondition.cs)
+- Source Code: [ChecklistItemsIncompleteCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/ChecklistItemsIncompleteCondition.cs)
+- Source Code: [ChecklistIncompleteCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/ChecklistIncompleteCondition.cs)
+- Source Code: [ChecklistNotStartedCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/ChecklistNotStartedCondition.cs)
+- Source Code: [LabelCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/LabelCondition.cs)
+- Source Code: [ListCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/ListCondition.cs)
+- Source Code: [MemberCondition](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Conditions/MemberCondition.cs)
+
 
 
