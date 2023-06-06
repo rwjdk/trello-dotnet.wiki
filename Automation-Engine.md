@@ -124,7 +124,7 @@ The Automation engine has the following out-of-the-box Triggers
 | [MemberAddedToCardTrigger](MemberAddedToCardTrigger) | Trigger that occurs when a Card gets a new Member Added |
 | [MemberRemovedFromCardTrigger](MemberRemovedFromCardTrigger) | Trigger that occurs when a Card has a Member removed |
 
-_If you need other/more advanced triggers then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Trigger](CustomAutomationTriggers)_
+_If you need other/more advanced triggers then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Trigger](Custom-Automation-Triggers)_
 
 ## Conditions
 The Automation engine has the following out-of-the-box Conditions
@@ -143,7 +143,7 @@ The Automation engine has the following out-of-the-box Conditions
 | [ListCondition](ListCondition) | Condition that checks if a card is on a specific list or the event involved a specific list |
 | [MemberCondition](MemberCondition) | Condition that checks Members on a Card is present/not present |
 
-_If you need other/more advanced conditions then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Condition](CustomAutomationConditions)_
+_If you need other/more advanced conditions then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Condition](Custom-Automation-Conditions)_
 
 ## Actions
 The Automation engine has the following out-of-the-box Actions
@@ -168,4 +168,4 @@ The Automation engine has the following out-of-the-box Actions
 | [SetFieldsOnCardAction](SetFieldsOnCardAction) | Action to set one or more fields on a card |
 | [StopProcessingFurtherAction](StopProcessingFurtherAction) | An action that will stop any further processing of automations after this one for the given Webhook Receive Request |
 
-_If you need other/more advanced Actions then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Action](CustomAutomationActions)_
+_If you need other/more advanced Actions then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Action](Custom-Automation-Actions)_
