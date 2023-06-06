@@ -32,7 +32,7 @@ public class MyCustomTrigger : IAutomationTrigger
 }
 ```
 
-Inside the `IsTriggerMetAsync` you have access to the WebhookAction (aka the JSON given by the Webhook) + The 
+Inside the `IsTriggerMetAsync` you have access to the WebhookAction (aka the JSON given by the Webhook) + The Trello Client in the rare cases you need further data from the board (not normal or recommended for Triggers)
 
 #### Real Examples
 To better get a sense of how `Triggers` look are here links to the various real-time implementations for inspiration:
