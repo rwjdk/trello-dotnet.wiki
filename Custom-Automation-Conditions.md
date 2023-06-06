@@ -16,7 +16,7 @@ public class MyCustomCondition: IAutomationCondition
 {
     public async Task<bool> IsConditionMetAsync(WebhookAction webhookAction)
     {
-        //Your Logic if the trigger is met
+        //Your Logic if the Condition is met
 
         WebhookActionData webhookActionData = webhookAction.Data; //This object has data about the event
         TrelloClient trelloClient = webhookAction.TrelloClient; //If you need the TrelloClient to access data from Trello to evaluate your event you have access to it here
