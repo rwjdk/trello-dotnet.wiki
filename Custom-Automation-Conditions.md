@@ -31,4 +31,11 @@ Inside the `IsConditionMetAsync` you have access to the WebhookAction (aka the J
 #### Real Examples
 To better get a sense of how `Conditions` look are here links to the various real-time implementations for inspiration:
 - Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+- Source Code: [](https://github.com/rwjdk/TrelloDotNet/blob/main/TrelloDotNet/TrelloDotNet/AutomationEngine/Model/Triggers/.cs)
+
 
