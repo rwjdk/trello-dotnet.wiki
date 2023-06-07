@@ -10,12 +10,12 @@ Add a Comment to the Card
 ### Examples
 
 ```cs
-Automation sampleAtomation = new Automation("Add Card is moved to on of the 'Done' column, Add a @Reply comment to the sales team member.",
+Automation sampleAutomation = new Automation("Add Card is moved to on of the 'Done' column, Add a @Reply comment to the sales team member.",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "Done") { TreatListNameAsId = true },
     null, // No conditions necessary
     new List<IAutomationAction>
     {
-        new AddCommentToCardAction("@SalesTeamUser The work is now done :-)")
+        new AddCommentToCardAction("@SalesTeamUser The work is now done :-)") //<-- Our Action
     });
 
 ```
