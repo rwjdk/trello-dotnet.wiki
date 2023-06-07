@@ -10,7 +10,7 @@ This Automation Action adds Checklists to cards if it is not already present bas
 ### Examples
 
 ```cs
-Automation automation = new Automation("Add DoD to Card when moved to on of the 'In Progress' column.",
+Automation automation = new Automation("Add DoD to Card when moved to the 'In Progress' column.",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "In Progress") { TreatListNameAsId = true },
     null, // No conditions necessary
     new List<IAutomationAction>
