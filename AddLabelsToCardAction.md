@@ -11,7 +11,7 @@ This Automation Action adds a set of Labels to a card if they are not already pr
 ### Examples
 
 ```cs
-Automation sampleAutomation = new Automation("Add Card is moved to on of the 'On Hold' column, Add a the Blocked Label to the card",
+Automation sampleAutomation = new Automation("When Card is moved to the 'On Hold' column, Add a the Blocked Label to the card",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "On Hold") { TreatListNameAsId = true },
     null, // No conditions necessary
     new List<IAutomationAction>
