@@ -29,8 +29,7 @@ Automation automation = new Automation("Add DoD to Card when moved to on of the 
                     new ChecklistItem("Backend item 1"),
                     new ChecklistItem("Backend item 2"),
                     new ChecklistItem("Backend item 3"),
-                })
-                )) { TreatLabelNameAsId = true}
+                }))) { TreatLabelNameAsId = true}
         )
     });
 ```
