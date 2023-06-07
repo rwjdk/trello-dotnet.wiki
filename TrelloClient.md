@@ -128,6 +128,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [ReOpenCardAsync](ReOpenCardAsync) | ReOpen (Send back to board) a Card|
 | [ArchiveAllCardsInListAsync](ArchiveAllCardsInListAsync) | Archive all cards on in a List |
 | [MoveAllCardsInListAsync](MoveAllCardsInListAsync) | Move all cards of a list to another list |
+| [MoveCardToListAsync](MoveCardToListAsync) | Move card to another list on the board |
 | [DeleteCardAsync](DeleteCardAsync) | Delete a Card |
 | [SetDueDateOnCardAsync](SetDueDateOnCardAsync) | Set Due Date on a card |
 | [SetStartDateOnCardAsync](SetStartDateOnCardAsync) | Set Due Date on a card |
