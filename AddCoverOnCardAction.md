@@ -10,7 +10,7 @@ This Automation Action adds/updates a Cover on a card
 ### Examples
 
 ```cs
-Automation sampleAutomation = new Automation("Add Card is moved to on of the 'On Hold' column, Add a Full red cover to highlight the card",
+Automation sampleAutomation = new Automation("When Card is moved to the 'On Hold' column, Add a Full red cover to highlight the card",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "On Hold") { TreatListNameAsId = true },
     null, // No conditions necessary
     new List<IAutomationAction>
