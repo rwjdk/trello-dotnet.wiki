@@ -10,7 +10,7 @@ Action to set one or more fields on a card
 ### Examples
 
 ```cs
-Automation sampleAutomation = new("Add Start Date to Card when moved to any of the Wor in Progress lists",
+Automation sampleAutomation = new("Add Start Date to Card when moved to any of the Work in Progress lists",
     new CardMovedToListTrigger(CardMovedToListTriggerConstraint.AnyOfTheseListsAreMovedTo, "In Progress", "Review", "Test", "Deploy") { TreatListNameAsId = true },
     null,
     new List<IAutomationAction>
