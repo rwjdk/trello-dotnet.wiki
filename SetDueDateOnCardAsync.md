@@ -32,6 +32,7 @@ var cardWithDueDate = await _trelloClient.SetDueDateOnCardAsync(cardId, DateTime
 - [`ReOpenCardAsync`](ReOpenCardAsync)
 - [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
 - [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
+- [`MoveCardToListAsync`](MoveCardToListAsync)
 - [`DeleteCardAsync`](DeleteCardAsync)
 - [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
 - [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

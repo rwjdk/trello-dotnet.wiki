@@ -44,6 +44,7 @@ var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);
 - [`ReOpenCardAsync`](ReOpenCardAsync)
 - [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
 - [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
+- [`MoveCardToListAsync`](MoveCardToListAsync)
 - [`DeleteCardAsync`](DeleteCardAsync)
 - [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
 - [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)

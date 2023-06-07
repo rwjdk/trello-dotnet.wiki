@@ -29,6 +29,7 @@ var cardsMemberIsAssignedTo = await _trelloClient.GetCardsForMemberAsync(memberI
 - [`ReOpenCardAsync`](ReOpenCardAsync)
 - [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
 - [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
+- [`MoveCardToListAsync`](MoveCardToListAsync)
 - [`DeleteCardAsync`](DeleteCardAsync)
 - [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
 - [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)

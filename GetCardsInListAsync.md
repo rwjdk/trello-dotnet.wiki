@@ -29,6 +29,7 @@ var cardsOnList = await _trelloClient.GetCardsInListAsync(listId);
 - [`ReOpenCardAsync`](ReOpenCardAsync)
 - [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
 - [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
+- [`MoveCardToListAsync`](MoveCardToListAsync)
 - [`DeleteCardAsync`](DeleteCardAsync)
 - [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
 - [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)

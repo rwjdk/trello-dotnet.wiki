@@ -31,6 +31,7 @@ await _trelloClient.MoveAllCardsInListAsync(idOfListToMoveAllCardsFrom, idOfList
 - [`ArchiveCardAsync`](ArchiveCardAsync)
 - [`ReOpenCardAsync`](ReOpenCardAsync)
 - [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
+- [`MoveCardToListAsync`](MoveCardToListAsync)
 - [`DeleteCardAsync`](DeleteCardAsync)
 - [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
 - [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
