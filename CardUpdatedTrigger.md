@@ -23,6 +23,7 @@ var sampleTrigger = new Automation("Whenever a card in 'In Progress' list is upd
 ### See Also
 - [`CardCreatedTrigger`](CardCreatedTrigger)
 - [`CardEmailedTrigger`](CardEmailedTrigger)
+- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
 - [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
