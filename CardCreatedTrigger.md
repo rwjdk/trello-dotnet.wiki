@@ -22,6 +22,7 @@ var automation = new Automation("Add Start date to card if it is created in the 
 
 ### See Also
 - [`CardEmailedTrigger`](CardEmailedTrigger)
+- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
 - [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CardUpdatedTrigger`](CardUpdatedTrigger)
