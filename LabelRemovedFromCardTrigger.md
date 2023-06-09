@@ -24,6 +24,7 @@ var sampleTrigger = new("Remove 'Bug Checklist' when label 'Bug' is removed from
 ### See Also
 - [`CardCreatedTrigger`](CardCreatedTrigger)
 - [`CardEmailedTrigger`](CardEmailedTrigger)
+- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
 - [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CardUpdatedTrigger`](CardUpdatedTrigger)
