@@ -27,6 +27,7 @@ var sampleTrigger = new("When a member is added to a card that is in 'Backlog' l
 ### See Also
 - [`CardCreatedTrigger`](CardCreatedTrigger)
 - [`CardEmailedTrigger`](CardEmailedTrigger)
+- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
 - [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CardUpdatedTrigger`](CardUpdatedTrigger)
