@@ -26,6 +26,7 @@ var sampleTrigger = new("Remove Warning Sticker when present and you complete la
 ### See Also
 - [`CardCreatedTrigger`](CardCreatedTrigger)
 - [`CardEmailedTrigger`](CardEmailedTrigger)
+- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
 - [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
 - [`CardMovedToListTrigger`](CardMovedToListTrigger)
 - [`CardUpdatedTrigger`](CardUpdatedTrigger)
