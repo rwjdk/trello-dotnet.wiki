@@ -115,6 +115,7 @@ The Automation engine has the following out-of-the-box Triggers
 |:---|:---|
 | [CardCreatedTrigger](CardCreatedTrigger) | Trigger when a card is added |
 | [CardEmailedTrigger](CardEmailedTrigger) | Trigger when a card is emailed to the board |
+| [CardMovedAwayFromListTrigger](CardMovedAwayFromListTrigger) | Trigger of an event that is a Card is Moved away from a List |
 | [CardMovedToBoardTrigger](CardMovedToBoardTrigger) | Trigger that happens when a card is moved to the board |
 | [CardMovedToListTrigger](CardMovedToListTrigger) | Trigger of an event that is a Card is Moved to a List |
 | [CardUpdatedTrigger](CardUpdatedTrigger) | Trigger when a card is updated |
