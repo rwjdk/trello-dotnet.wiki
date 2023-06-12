@@ -21,6 +21,7 @@ foreach (TrelloAction trelloAction in trelloActions)
 {
     string commentText = trelloAction.Data.Text;
     Member memberThatCreatedTheComment = trelloAction.MemberCreator;
+    DateTimeOffset dateAndTimeOfTheComment = trelloAction.Date;
 }
 ```
 
