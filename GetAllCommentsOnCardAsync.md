@@ -15,10 +15,13 @@ public async Task<List<TrelloAction>> GetAllCommentsOnCardAsync(string cardId, C
 ### Examples
 
 ```cs
-var cardId = "63c939a5cea0cb006dc9e9dd";
-
-List<TrelloAction> allCommentsOnCardAsync = await _trelloClient.GetAllCommentsOnCardAsync(cardId);
-
+var cardId = "63c939a5cea0cb006dc9e9db";
+List<TrelloAction> trelloActions = await _trelloClient.GetAllCommentsOnCardAsync(cardId);
+foreach (TrelloAction trelloAction in trelloActions)
+{
+    string commentText = trelloAction.Data.Text;
+    Member memberThatCreatedTheComment = trelloAction.MemberCreator;
+}
 ```
 
 ### See Also
