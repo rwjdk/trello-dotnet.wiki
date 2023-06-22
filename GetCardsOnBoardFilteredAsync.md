@@ -15,6 +15,8 @@ public async Task<List<Card>> GetCardsOnBoardFilteredAsync(string boardId, Cards
 ```
 ### Examples
 
+- [E-Learning video](https://youtu.be/ucFGNB1R9Ic)
+
 ```cs
 string boardId = "63c939a5cea0cb006dc9e88b";
 var cardsOnBoardFiltered = await TrelloClient.GetCardsOnBoardFilteredAsync(boardId, CardsFilter.All);
