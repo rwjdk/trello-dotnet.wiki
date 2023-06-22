@@ -14,6 +14,8 @@ public async Task<Card> AddCardAsync(Card card, CancellationToken cancellationTo
 ```
 ### Examples
 
+- [E-Learning video](https://youtu.be/VBRfjHnCtyA)
+
 ```cs
 string listIdToAddTheCardTo = "63d128787441d05619f44dbe"; //Use 'TrelloClient.GetListsOnBoardAsync()' to find real list Ids
 
