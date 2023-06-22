@@ -1,5 +1,7 @@
 This is the Main Client to communicate with the Trello API (aka everything is done via this)
 
+- [Video Introduction]
+
 ## Creating a new TrelloClient
 In order to instantiate the client you need to provide:
 | Option | Description | 
@@ -10,9 +12,12 @@ In order to instantiate the client you need to provide:
 | `HttpClient` (Optional) | Optional HTTP Client if you wish to specify it on your own (else an internal static HttpClient will be used for re-use) |
 
 **Example**
+
+- [E-Learning video](https://youtu.be/0SfAmTeVLwY)
+
 ```cs
 //Create the Trello Client
-TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN"); //IMPORTANT: Remember to not leave Key and Token in clear text!
+TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN"); //IMPORTANT: Remember to not leave Key and Token in clear text (See this video for more: https://youtu.be/2IG7X_Pezy4)!
 
 //Get a board
 Board board = await client.GetBoardAsync("<boardId>");
