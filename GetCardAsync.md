@@ -16,6 +16,9 @@ public async Task<Card> GetCardAsync(string cardId, CancellationToken cancellati
 ```
 
 ### Examples
+
+- [E-Learning video](https://youtu.be/ucFGNB1R9Ic)
+
 ```cs
 //Get a card with a specific Id
 string cardId = "342423423423423";
