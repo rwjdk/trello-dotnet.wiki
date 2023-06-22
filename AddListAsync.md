@@ -17,6 +17,8 @@ public async Task<List> AddListAsync(List list, CancellationToken cancellationTo
 ```
 ### Examples
 
+- [E-Learning video](https://youtu.be/VLGL77sUtIo)
+
 ```cs
 string boardId = "343mfk4k4f49kf4k49k4";
 List addedList = await TrelloClient.AddListAsync(new List("My Cool List", boardId));
