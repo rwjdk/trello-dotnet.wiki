@@ -1,7 +1,5 @@
 This is the Main Client to communicate with the Trello API (aka everything is done via this)
 
-- [Video Introduction]
-
 ## Creating a new TrelloClient
 In order to instantiate the client you need to provide:
 | Option | Description | 
