@@ -37,4 +37,4 @@ The [Automation Engine](Automation-Engine) allows you to do automation based on 
 <hr>
 
 ## 3: WebHook Data Receiver
-The [WebHook Data Receiver](WebHook-Data-Receiver) allows you to do custom handling (aka if you do not wish to use the [Automation Engine](Automation-Engine))
+The [WebHook Data Receiver](WebHook-Data-Receiver) allows you to do custom webhook handling (aka if you do not wish to use the [Automation Engine](Automation-Engine))
