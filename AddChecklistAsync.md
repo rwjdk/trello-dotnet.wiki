@@ -66,3 +66,4 @@ await _trelloClient.AddChecklistAsync(otherCardId, checklistAdded.Id, ignoreIfAC
 - [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
 - [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
 - [`DeleteChecklistAsync`](DeleteChecklistAsync)
+- [`DeleteChecklistItemAsync`](DeleteChecklistItemAsync)
