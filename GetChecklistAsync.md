@@ -26,3 +26,4 @@ var checklist = await _trelloClient.GetChecklistAsync(checklistId);
 - [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
 - [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
 - [`DeleteChecklistAsync`](DeleteChecklistAsync)
+- [`DeleteChecklistItemAsync`](DeleteChecklistItemAsync)
