@@ -147,6 +147,7 @@ On a `Card`, you can have one or more `Checklists` that are essential 'SubTasks'
 | [GetChecklistsOnCardAsync](GetChecklistsOnCardAsync) | Get a list of Checklists that are used on a specific card |
 | [UpdateChecklistItemAsync](UpdateChecklistItemAsync) | Update a Check-item on a Card |
 | [DeleteChecklistAsync](DeleteChecklistAsync) | Delete a Checklist |
+| [DeleteChecklistItemAsync](DeleteChecklistItemAsync) | Delete a Checklist Item from a checklist |
 
 ### Comments Features
 On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are essentially special `Actions` so they will also appear there). Via the API you can do standard CRUD operations.
