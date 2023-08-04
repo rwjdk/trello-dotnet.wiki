@@ -248,8 +248,10 @@ This API does not cover every single little or obscure feature the Trello API ha
 |:---|:---|
 | [AddOrganizationAsync](AddOrganizationAsync) | Create a new Organization (Workspace) |
 | [GetOrganizationAsync](GetOrganizationAsync) | Get an Organization (also known as Workspace) |
+| [GetOrganizationsForMemberAsync](GetOrganizationsForMemberAsync) | Get the Organizations that the specified member has access to |
+| [GetOrganizationsCurrentTokenCanAccessAsync](GetOrganizationsCurrentTokenCanAccessAsync) | Get the Organizations that the token provided to the TrelloClient can Access |
 | [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
-| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete a entire Organization including all Boards it contains |
+| [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete an entire Organization including all Boards it contains |
 
 ### Sticker Features
 `Stickers` are visuals you can 'attach' at the top of `Cards` to indicate something special (for example a warning sticker about something is wrong with the card) or someone did a good/bad job with a thumbs-up/thumbs-down sticker. The API provides operations to add and remove stickers to cards.
