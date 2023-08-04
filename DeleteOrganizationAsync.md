@@ -29,4 +29,6 @@ _trelloClient.Options.AllowDeleteOfOrganizations = false;
 ### See Also
 - [`AddOrganizationAsync`](AddOrganizationAsync)
 - [`GetOrganizationAsync`](GetOrganizationAsync)
+- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
+- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
 - [`UpdateOrganizationAsync`](UpdateOrganizationAsync)
