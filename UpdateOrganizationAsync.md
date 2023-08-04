@@ -26,4 +26,6 @@ Organization updatedOrganization = await _trelloClient.UpdateOrganizationAsync(o
 ### See Also
 - [`AddOrganizationAsync`](AddOrganizationAsync)
 - [`GetOrganizationAsync`](GetOrganizationAsync)
+- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
+- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
 - [`DeleteOrganizationAsync`](DeleteOrganizationAsync)
