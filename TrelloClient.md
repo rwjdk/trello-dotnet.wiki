@@ -76,7 +76,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 - [List Features](TrelloClient#list-features)
 - [Member Features](TrelloClient#member-features)
 - [Membership Features](TrelloClient#membership-features)
-- [Organisation Features](TrelloClient#organization-features)
+- [Organization Features](TrelloClient#organization-features)
 - [Sticker Features](TrelloClient#sticker-features)
 - [Webhook Features](TrelloClient#wehook-features)
 
