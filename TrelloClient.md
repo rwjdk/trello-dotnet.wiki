@@ -59,6 +59,8 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | `IncludeCustomFieldsInCardGetMethods` | Control if cards should retrieve Custom Fields when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Custom fields) |
 |`IncludeAttachmentsInCardGetMethods`|Control if cards should retrieve Attachments when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Attachments)|
 |`AllowDeleteOfOrganizations`| Controls if it is allowed to delete Organizations (secondary confirmation) |
+|`MaxRetryCountForTokenLimitExceeded` | Controls how many automated Retries the API should try in case if get an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 3) set to -1 to disable the system |
+|`DelayInSecondsToWaitInTokenLimitExceededRetry` | Controls how long in seconds system should wait between retries, should it receive an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 1 sec) |
 
 ## Features of the API
 - [Action Features](TrelloClient#action-features)
