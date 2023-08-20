@@ -1,4 +1,4 @@
-The [Automation Engine](Automation-Engine) has various [out-of-the box Actions](Automation-Engine#Actions), but there can be cases where you wish to make your own custom Actions 
+The [Automation Engine](Automation-Engine) has various [out-of-the box Actions](Automation-Engine#actions), but there can be cases where you wish to make your own custom Actions 
 
 > If you think the Action you need so be an out-of-the-box Action feel free to [open an issue](https://github.com/rwjdk/TrelloDotNet/issues) or [create a Pull Request](https://github.com/rwjdk/TrelloDotNet/pulls) with your custom Action
 
