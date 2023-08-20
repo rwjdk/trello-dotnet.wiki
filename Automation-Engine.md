@@ -1,4 +1,4 @@
-The TrelloDotNet Automation Engine, is a system that leverages [`Trello Webhooks`](TrelloClient#webhook-features), in order to automate processes on a Trello Board when users trigger certain scenarios.
+The TrelloDotNet Automation Engine, is a system that leverages [`Trello Webhooks`](TrelloClient#webhook-features), in order to automate processes on a Trello Board when users trigger specific scenarios.
 
 > A more manual alternative to the Automation Engine is the [Webhook data receiver](WebHook-Data-Receiver). For comparison see [this page](Automation-Engine-vs-WebHook-Data-Receiver-Comparison)
 
@@ -10,7 +10,7 @@ The user-action on a Trello Board (Examples: 'Move a Card to another list', 'Add
 The Condition of an object, most often a card, have at the time of the trigger (Examples: 'Card have no members', 'Card is in List 'In Progress', 'There is an incomplete checklist on the Card')
 
 #### One or More <`Action(s)`>: 
-If the trigger happens and Condition(s) are met, it is time to do the Automation Action. The Action will often be something affecting the Trello Board (often on a card) or some 3rd party system with a [Custom Action](CustomAutomationActions) (Examples: 'Add a Label', 'Add a Warning sticker', 'Add a Checklist', 'Remove a member')
+If the trigger happens and Condition(s) are met, it is time to do the Automation Action. The Action will often be something affecting the Trello Board (often on a card) or some 3rd party system with a [Custom Action](Custom-Automation-Actions) (Examples: 'Add a Label', 'Add a Warning sticker', 'Add a Checklist', 'Remove a member')
 
 ## Examples of Automations the system supports (for inspiration):
 1. When a Card is moved to the In Progress Column <`Trigger`> and it has Label 'Product Feature' <`Condition`> then add a [Definition of Done](https://www.agilealliance.org/glossary/definition-of-done/) Checklist <`Action`>.
