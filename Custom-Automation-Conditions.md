@@ -1,4 +1,4 @@
-The [Automation Engine](Automation-Engine) has various [out-of-the box Conditions](Automation-Engine#Conditions), but there can be  cases where you wish to make your own custom condition 
+The [Automation Engine](Automation-Engine) has various [out-of-the box Conditions](Automation-Engine#conditions), but there can be  cases where you wish to make your own custom condition 
 
 > If you think the Condition you need so be an out-of-the-box Condition feel free to [open an issue](https://github.com/rwjdk/TrelloDotNet/issues) or [create a Pull Request](https://github.com/rwjdk/TrelloDotNet/pulls) with your custom Condition
 
