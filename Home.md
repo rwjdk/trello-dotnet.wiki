@@ -26,6 +26,7 @@ _Quick-link to feature areas:_
 [`Members`](TrelloClient#member-features)
 [`Memberships`](TrelloClient#membership-features)
 [`Organisations`](TrelloClient#organization-features)
+[`Search`](TrelloClient#search-features)
 [`Stickers`](TrelloClient#sticker-features)
 [`Webhooks`](TrelloClient#wehook-features)
 
