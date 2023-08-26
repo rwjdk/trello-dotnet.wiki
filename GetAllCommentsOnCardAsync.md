@@ -27,6 +27,7 @@ foreach (TrelloAction trelloAction in trelloActions)
 
 ### See Also
 - [`AddCommentAsync`](AddCommentAsync)
+- [`GetCommentReactions`](GetCommentReactions)
 - [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
 - [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
 - [`DeleteCommentActionAsync`](DeleteCommentActionAsync)
