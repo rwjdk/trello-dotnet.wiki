@@ -22,6 +22,7 @@ TrelloAction trelloActionComment = await _trelloClient.AddCommentAsync(cardId, n
 
 ### See Also
 - [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
+- [`GetCommentReactions`](GetCommentReactions)
 - [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
 - [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
 - [`DeleteCommentActionAsync`](DeleteCommentActionAsync)
