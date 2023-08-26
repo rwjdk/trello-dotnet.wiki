@@ -29,5 +29,6 @@ foreach (var trelloActionComment in allCommentsOnCard)
 ### See Also
 - [`AddCommentAsync`](AddCommentAsync)
 - [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
+- [`GetCommentReactions`](GetCommentReactions)
 - [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
 - [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
