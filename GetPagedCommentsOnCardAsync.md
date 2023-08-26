@@ -29,5 +29,6 @@ List<TrelloAction> next50CommentsOnCard = await TrelloClient.GetPagedCommentsOnC
 ### See Also
 - [`AddCommentAsync`](AddCommentAsync)
 - [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
+- [`GetCommentReactions`](GetCommentReactions)
 - [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
 - [`DeleteCommentActionAsync`](DeleteCommentActionAsync)
