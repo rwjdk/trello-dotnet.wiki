@@ -2,6 +2,8 @@
 
 Search Trello for Cards, Boards, and/or Organizations
 
+> Search-Tips: https://blog.trello.com/the-secrets-of-superior-trello-searches
+
 ## Signature
 ```cs
 /// <summary>
@@ -19,7 +21,8 @@ public async Task<SearchResult> SearchAsync(SearchRequest searchRequest, Cancell
 ```cs
 var _trelloClient = TrelloClient;
 
-var searchRequest = new SearchRequest("issue", true)
+//Search Cards only for the word 'issue'
+var searchRequest = new SearchRequest("issue", partialSearch: true)
 {
     SearchCards = true,
     SearchBoards = false,
