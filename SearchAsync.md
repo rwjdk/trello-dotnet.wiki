@@ -1,0 +1,36 @@
+[Back to Search Features](TrelloClient#search-features)
+
+Search Trello for Cards, Boards, and/or Organizations
+
+## Signature
+```cs
+/// <summary>
+/// Search Trello for Cards, Boards, and/or Organizations
+/// </summary>
+/// <remarks>
+/// Search-tips: https://blog.trello.com/the-secrets-of-superior-trello-searches
+/// </remarks>
+/// <param name="searchRequest">The Search Request</param>
+/// <param name="cancellationToken">CancellationToken</param>
+public async Task<SearchResult> SearchAsync(SearchRequest searchRequest, CancellationToken cancellationToken = default)
+```
+### Examples
+
+```cs
+var _trelloClient = TrelloClient;
+
+var searchRequest = new SearchRequest("issue", true)
+{
+    SearchCards = true,
+    SearchBoards = false,
+    SearchOrganizations = false,
+    CardLimit = 1000,
+    CardFields = new SearchRequestCardFields("id", "name")
+};
+
+SearchResult result = await _trelloClient.SearchAsync(searchRequest);
+List<Card> resultCards = result.Cards;
+```
+
+### See Also
+- [`SearchMembersAsync`](SearchMembersAsync)
