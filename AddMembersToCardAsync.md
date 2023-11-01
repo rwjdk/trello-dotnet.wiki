@@ -20,15 +20,3 @@ var memberId2 = "543d123923f544faa8b003c644";
 
 Card cardWithAddedMembers = await _trelloClient.AddMembersToCardAsync(cardId, memberId1, memberId2);
 ```
-
-### See Also
-- [`AddMemberToBoardAsync`](AddMemberToBoardAsync)
-- [`GetMemberAsync`](GetMemberAsync)
-- [`GetMembersOfCardAsync`](GetMembersOfCardAsync)
-- [`GetMembersOfBoardAsync`](GetMembersOfBoardAsync)
-- [`GetMembersOfOrganizationAsync`](GetMembersOfOrganizationAsync)
-- [`RemoveMembersFromCardAsync`](RemoveMembersFromCardAsync)
-- [`RemoveAllMembersFromCardAsync`](RemoveAllMembersFromCardAsync)
-- [`RemoveMemberFromBoardAsync`](RemoveMemberFromBoardAsync)
-- [`InviteMemberToBoardViaEmailAsync`](InviteMemberToBoardViaEmailAsync)
-- [`GetTokenMemberAsync`](GetTokenMemberAsync)
