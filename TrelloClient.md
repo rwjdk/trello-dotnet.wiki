@@ -77,6 +77,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 - [Member Features](TrelloClient#member-features)
 - [Membership Features](TrelloClient#membership-features)
 - [Organization Features](TrelloClient#organization-features)
+- [PluginData Features](TrelloClient#plugindata-features)
 - [Search Features](TrelloClient#search-features)
 - [Sticker Features](TrelloClient#sticker-features)
 - [Webhook Features](TrelloClient#wehook-features)
@@ -234,6 +235,9 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [RemoveMemberFromBoardAsync](RemoveMemberFromBoardAsync) | Remove a Member from a board (aka revoke access) |
 | [InviteMemberToBoardViaEmailAsync](InviteMemberToBoardViaEmailAsync) | Invite a Member to a board via email (aka give them access) |
 | [GetTokenMemberAsync](GetTokenMemberAsync) | Get information about the Member that owns the token used by this TrelloClient |
+| [AddVoteToCardAsync](AddVoteToCardAsync) | Add a Vote from a member to a card |
+| [RemoveVoteFromCardAsync](RemoveVoteFromCardAsync) | Remove a Member Vote from a card |
+| [GetMembersWhoVotedOnCardAsync](GetMembersWhoVotedOnCardAsync) | Get a list of Members who have voted for a Card |
 
 ### Membership Features
 `Memberships` are information about a `Member` access to a thing (Example: if the Member is `Admin` or `Normal User` on a `Board`). Via the API you can get and update the memberships
@@ -254,6 +258,14 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [GetOrganizationsCurrentTokenCanAccessAsync](GetOrganizationsCurrentTokenCanAccessAsync) | Get the Organizations that the token provided to the TrelloClient can Access |
 | [UpdateOrganizationAsync](UpdateOrganizationAsync) | Update an Organization (Workspace) |
 | [DeleteOrganizationAsync](DeleteOrganizationAsync) | Delete an entire Organization including all Boards it contains |
+
+### PluginData Features
+`PluginData` are in Trello data from PowerUps that are bound to cards or boards
+
+| Feature| Description |
+|:---|:---|
+| [GetPluginDataOnCardAsync](GetPluginDataOnCardAsync) | Get PluginData on a Card |
+| [GetPluginDataOfBoardAsync](GetPluginDataOfBoardAsync) | Get PluginData of a Board |
 
 ### Search Features
 `Search` makes it possible to search Organizations, Boards, Cards and Members.
