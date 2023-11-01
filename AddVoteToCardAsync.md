@@ -1,3 +1,5 @@
+[Back to Member Features](TrelloClient#member-features)
+
 Add a Vote to a Card for a specific member
 
 ### Examples
