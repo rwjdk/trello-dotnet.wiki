@@ -22,10 +22,3 @@ organization.DisplayName = "My new workspace name";
 
 Organization updatedOrganization = await _trelloClient.UpdateOrganizationAsync(organization);
 ```
-
-### See Also
-- [`AddOrganizationAsync`](AddOrganizationAsync)
-- [`GetOrganizationAsync`](GetOrganizationAsync)
-- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
-- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
-- [`DeleteOrganizationAsync`](DeleteOrganizationAsync)

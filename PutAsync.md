@@ -42,8 +42,3 @@ string rawUpdate = await TrelloClient.PutAsync($"cards/{cardId}", new QueryParam
 //Update a Card and get it back as Card Object
 Card rawUpdateCard = await TrelloClient.PutAsync<Card>($"cards/{cardId}", new QueryParameter("desc", "New Description"));
 ```
-
-### See Also
-- [`PostAsync`](PostAsync)
-- [`GetAsync`](GetAsync)
-- [`DeleteAsync`](DeleteAsync)

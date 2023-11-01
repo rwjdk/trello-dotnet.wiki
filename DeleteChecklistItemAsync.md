@@ -20,11 +20,3 @@ string checklistId = "64a86a1616a79a0f15320d85";
 string checklistItemId = "64a86a1b854d3490bc6c8aa3";
 await _trelloClient.DeleteChecklistItemAsync(checklistId, checklistItemId);
 ```
-
-### See Also
-- [`AddChecklistAsync`](AddChecklistAsync)
-- [`GetChecklistAsync`](GetChecklistAsync)
-- [`GetChecklistsOnBoardAsync`](GetChecklistsOnBoardAsync)
-- [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
-- [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
-- [`DeleteChecklistAsync`](DeleteChecklistAsync)

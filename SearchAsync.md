@@ -34,6 +34,3 @@ var searchRequest = new SearchRequest("issue", partialSearch: true)
 SearchResult result = await _trelloClient.SearchAsync(searchRequest);
 List<Card> resultCards = result.Cards;
 ```
-
-### See Also
-- [`SearchMembersAsync`](SearchMembersAsync)

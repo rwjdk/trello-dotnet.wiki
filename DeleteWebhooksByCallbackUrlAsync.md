@@ -17,12 +17,3 @@ public async Task DeleteWebhooksByCallbackUrlAsync(string callbackUrl, Cancellat
 string callbackUrl = "https://myUrlThatCanReceiveTheWebhook";
 await _trelloClient.DeleteWebhooksByCallbackUrlAsync(callbackUrl);
 ```
-
-### See Also
-- [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`GetWebhookAsync`](GetWebhookAsync)
-- [`UpdateWebhookAsync`](UpdateWebhookAsync)
-- [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByTargetModelIdAsync`](DeleteWebhooksByTargetModelIdAsync)

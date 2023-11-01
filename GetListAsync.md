@@ -19,12 +19,3 @@ var listId = "63d1239e857afaa8b003c633";
 
 List list = await _trelloClient.GetListAsync(listId);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

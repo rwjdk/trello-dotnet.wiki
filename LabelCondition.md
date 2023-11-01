@@ -28,13 +28,3 @@ Automation sampleAutomation = new Automation("A Definition of Done if Card is mo
         }))
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

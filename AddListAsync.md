@@ -23,12 +23,3 @@ public async Task<List> AddListAsync(List list, CancellationToken cancellationTo
 string boardId = "343mfk4k4f49kf4k49k4";
 List addedList = await TrelloClient.AddListAsync(new List("My Cool List", boardId));
 ```
-
-### See Also
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

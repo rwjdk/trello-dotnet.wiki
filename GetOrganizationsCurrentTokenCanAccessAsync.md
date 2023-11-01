@@ -13,10 +13,3 @@ public async Task<List<Organization>> GetOrganizationsCurrentTokenCanAccessAsync
 ```cs
 List<Organization> organizations = await _trelloClient.GetOrganizationsCurrentTokenCanAccessAsync();
 ```
-
-### See Also
-- [`AddOrganizationAsync`](AddOrganizationAsync)
-- [`GetOrganizationAsync`](GetOrganizationAsync)
-- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
-- [`UpdateOrganizationAsync`](UpdateOrganizationAsync)
-- [`DeleteOrganizationAsync`](DeleteOrganizationAsync)

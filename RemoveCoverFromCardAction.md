@@ -16,20 +16,3 @@ Automation sampleAutomation = new Automation("Remove Cover when the card is move
         new RemoveCoverFromCardAction()
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddChecklistToCardIfLabelMatchAction`](AddChecklistToCardIfLabelMatchAction) 
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddCoverOnCardAction`](AddCoverOnCardAction)
-- [`AddLabelsToCardAction`](AddLabelsToCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveCardDataAction`](RemoveCardDataAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`RemoveStickerFromCardAction`](RemoveStickerFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

@@ -20,9 +20,3 @@ var cardId = "63c939a5cea0cb006dc9e9dd";
 
 Sticker sticker = await _trelloClient.AddStickerToCardAsync(cardId, new Sticker(StickerDefaultImageId.Warning));
 ```
-
-### See Also
-- [`GetStickerAsync`](GetStickerAsync)
-- [`GetStickersOnCardAsync`](GetStickersOnCardAsync)
-- [`UpdateStickerAsync`](UpdateStickerAsync)
-- [`DeleteStickerAsync`](DeleteStickerAsync)

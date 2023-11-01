@@ -25,10 +25,3 @@ foreach (var trelloActionComment in allCommentsOnCard)
     await _trelloClient.DeleteCommentActionAsync(trelloActionComment.Id);
 }
 ```
-
-### See Also
-- [`AddCommentAsync`](AddCommentAsync)
-- [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
-- [`GetCommentReactions`](GetCommentReactions)
-- [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
-- [`UpdateCommentActionAsync`](UpdateCommentActionAsync)

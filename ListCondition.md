@@ -23,13 +23,3 @@ Automation sampleAutomation = new Automation("When a Card is Created, if it is i
         new SetFieldsOnCardAction(new SetCardStartFieldValue(DateTimeOffset.UtcNow))
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`LabelCondition`](LabelCondition)
-- [`MemberCondition`](MemberCondition)

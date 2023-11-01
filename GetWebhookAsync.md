@@ -18,12 +18,3 @@ public async Task<Webhook> GetWebhookAsync(string webhookId, CancellationToken c
 var webhookId = "3423343ffe344ea0cb0c9e565";
 Webhook webhook = await _trelloClient.GetWebhookAsync(webhookId);
 ```
-
-### See Also
-- [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`UpdateWebhookAsync`](UpdateWebhookAsync)
-- [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByCallbackUrlAsync`](DeleteWebhooksByCallbackUrlAsync)
-- [`DeleteWebhooksByTargetModelIdAsync`](DeleteWebhooksByTargetModelIdAsync)

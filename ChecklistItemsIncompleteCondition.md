@@ -19,13 +19,3 @@ Automation sampleAutomation = new Automation("Add Warning Sticker when card move
         new AddStickerToCardAction(new Sticker(StickerDefaultImageId.Warning))
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`LabelCondition`](LabelCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

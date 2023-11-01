@@ -19,19 +19,3 @@ Automation sampleAutomation = new Automation("When Card is moved to the 'On Hold
         new AddLabelsToCardAction("Blocked") { TreatLabelNameAsId = true}
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddChecklistToCardIfLabelMatchAction`](AddChecklistToCardIfLabelMatchAction) 
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddCoverOnCardAction`](AddCoverOnCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveCardDataAction`](RemoveCardDataAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`RemoveStickerFromCardAction`](RemoveStickerFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

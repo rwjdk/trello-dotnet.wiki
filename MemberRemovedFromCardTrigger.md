@@ -20,15 +20,3 @@ var sampleTrigger = new("Add a 'Member Left' comment on the card when a member l
         new AddCommentToCardAction("Member Left")
     });
 ```
-
-### See Also
-- [`CardCreatedTrigger`](CardCreatedTrigger)
-- [`CardEmailedTrigger`](CardEmailedTrigger)
-- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardMovedToListTrigger`](CardMovedToListTrigger)
-- [`CardUpdatedTrigger`](CardUpdatedTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)

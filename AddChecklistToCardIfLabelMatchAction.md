@@ -33,19 +33,3 @@ Automation automation = new Automation("Add DoD to Card when moved to the 'In Pr
         )
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddCoverOnCardAction`](AddCoverOnCardAction)
-- [`AddLabelsToCardAction`](AddLabelsToCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveCardDataAction`](RemoveCardDataAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`RemoveStickerFromCardAction`](RemoveStickerFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

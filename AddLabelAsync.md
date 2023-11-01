@@ -20,11 +20,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
 
 var bugLabel = await _trelloClient.AddLabelAsync(new Label(boardId, "Bug", "red"));
 ```
-
-### See Also
-- [`AddLabelsToCardAsync`](AddLabelsToCardAsync)
-- [`RemoveLabelsFromCardAsync`](RemoveLabelsFromCardAsync)
-- [`RemoveAllLabelsFromCardAsync`](RemoveAllLabelsFromCardAsync)
-- [`GetLabelsOfBoardAsync`](GetLabelsOfBoardAsync)
-- [`UpdateLabelAsync`](UpdateLabelAsync)
-- [`DeleteLabelAsync`](DeleteLabelAsync) 

@@ -19,6 +19,3 @@ var searchMemberRequest = new SearchMemberRequest("john")
 };
 List<Member> membersForSearch = await _trelloClient.SearchMembersAsync(searchMemberRequest);
 ```
-
-### See Also
-- [`SearchAsync`](SearchAsync)

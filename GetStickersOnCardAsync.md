@@ -18,9 +18,3 @@ public async Task<List<Sticker>> GetStickersOnCardAsync(string cardId, Cancellat
 string cardId = "63c939a5cea0cb006dc9e9dd";
 List<Sticker> stickers = await _trelloClient.GetStickersOnCardAsync(cardId);
 ```
-
-### See Also
-- [`AddStickerToCardAsync`](AddStickerToCardAsync)
-- [`GetStickerAsync`](GetStickerAsync)
-- [`UpdateStickerAsync`](UpdateStickerAsync)
-- [`DeleteStickerAsync`](DeleteStickerAsync)

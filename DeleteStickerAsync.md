@@ -20,9 +20,3 @@ string stickerId = "3f5443a5ce54322dedc5e443";
 
 await TrelloClient.DeleteStickerAsync(cardId, stickerId);
 ```
-
-### See Also
-- [`AddStickerToCardAsync`](AddStickerToCardAsync)
-- [`GetStickerAsync`](GetStickerAsync)
-- [`GetStickersOnCardAsync`](GetStickersOnCardAsync)
-- [`UpdateStickerAsync`](UpdateStickerAsync)

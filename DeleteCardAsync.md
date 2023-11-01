@@ -17,20 +17,3 @@ public async Task DeleteCardAsync(string cardId, CancellationToken cancellationT
 var cardId = "63c939a5cea0cb006dc9e9dd";
 await _trelloClient.DeleteCardAsync(cardId);
 ```
-
-### See Also
-- [`AddCardAsync`](AddCardAsync)
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ArchiveCardAsync`](ArchiveCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`MoveCardToListAsync`](MoveCardToListAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

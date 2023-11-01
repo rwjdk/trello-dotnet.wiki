@@ -18,20 +18,3 @@ string idOfListYouWishToArchiveAllcardsOn = "53c93955ceaa0cb006dc3e9dd";
 
 await _trelloClient.ArchiveAllCardsInListAsync(idOfListYouWishToArchiveAllcardsOn);
 ```
-
-### See Also
-- [`AddCardAsync`](AddCardAsync)
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ArchiveCardAsync`](ArchiveCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`MoveCardToListAsync`](MoveCardToListAsync)
-- [`DeleteCardAsync`](DeleteCardAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

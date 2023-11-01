@@ -21,10 +21,3 @@ newOrganization.Name = "myuniquelowercaseonlyname"; //Optional - If not provided
 newOrganization.Website = "https://www.mywebsite.com"; //Optional
 Organization addedOrganization = await _trelloClient.AddOrganizationAsync(newOrganization);
 ```
-
-### See Also
-- [`GetOrganizationAsync`](GetOrganizationAsync)
-- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
-- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
-- [`UpdateOrganizationAsync`](UpdateOrganizationAsync)
-- [`DeleteOrganizationAsync`](DeleteOrganizationAsync)

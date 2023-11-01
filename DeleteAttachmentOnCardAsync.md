@@ -26,7 +26,3 @@ foreach (var attachment in attachments)
     await _trelloClient.DeleteAttachmentOnCardAsync(cardId, attachment.Id);
 }
 ```
-
-### See Also
-- [`GetAttachmentsOnCardAsync`](GetAttachmentsOnCardAsync)
-- [`AddAttachmentToCardAsync`](AddAttachmentToCardAsync)

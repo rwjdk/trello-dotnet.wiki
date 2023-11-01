@@ -22,12 +22,3 @@ list.Name = "New Name";
 
 List updatedListWithNewName = await _trelloClient.UpdateListAsync(list);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

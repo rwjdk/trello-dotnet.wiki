@@ -19,10 +19,3 @@ var organizationId = "dasdasdas333d33dedc8e332";
 
 Organization organization = await _trelloClient.GetOrganizationAsync(organizationId);
 ```
-
-### See Also
-- [`AddOrganizationAsync`](AddOrganizationAsync)
-- [`GetOrganizationsForMemberAsync`](GetOrganizationsForMemberAsync)
-- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
-- [`UpdateOrganizationAsync`](UpdateOrganizationAsync)
-- [`DeleteOrganizationAsync`](DeleteOrganizationAsync)

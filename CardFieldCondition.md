@@ -37,13 +37,3 @@ Automation sampleAutomation2 = new Automation("Add the Bug Label if the name of 
         new AddLabelsToCardAction("Bug") { TreatLabelNameAsId = true }
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`LabelCondition`](LabelCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

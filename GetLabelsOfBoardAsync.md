@@ -19,11 +19,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
             
 List<Label> allLabelsOnBoard = await _trelloClient.GetLabelsOfBoardAsync(boardId);
 ```
-
-### See Also
-- [`AddLabelsToCardAsync`](AddLabelsToCardAsync)
-- [`RemoveLabelsFromCardAsync`](RemoveLabelsFromCardAsync)
-- [`RemoveAllLabelsFromCardAsync`](RemoveAllLabelsFromCardAsync)
-- [`AddLabelAsync`](AddLabelAsync)
-- [`UpdateLabelAsync`](UpdateLabelAsync)
-- [`DeleteLabelAsync`](DeleteLabelAsync) 

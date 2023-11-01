@@ -21,19 +21,3 @@ Automation sampleAutomation = new Automation("Remove warning Sticker when presen
         new RemoveStickerFromCardAction(StickerDefaultImageId.Warning)
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddChecklistToCardIfLabelMatchAction`](AddChecklistToCardIfLabelMatchAction) 
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddCoverOnCardAction`](AddCoverOnCardAction)
-- [`AddLabelsToCardAction`](AddLabelsToCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveCardDataAction`](RemoveCardDataAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

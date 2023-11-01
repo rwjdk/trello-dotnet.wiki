@@ -19,12 +19,3 @@ Webhook webhook = await _trelloClient.GetWebhookAsync("63e2892778670f4f7b7ffa2e"
 webhook.CallbackUrl = "https://www.host.com/api/NewTrelloWebhookEndpointReceiverUrl";
 var updatedWebhook = await _trelloClient.UpdateWebhookAsync(webhook);
 ```
-
-### See Also
-- [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`GetWebhookAsync`](GetWebhookAsync)
-- [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByCallbackUrlAsync`](DeleteWebhooksByCallbackUrlAsync)
-- [`DeleteWebhooksByTargetModelIdAsync`](DeleteWebhooksByTargetModelIdAsync)

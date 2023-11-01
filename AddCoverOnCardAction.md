@@ -18,19 +18,3 @@ Automation sampleAutomation = new Automation("When Card is moved to the 'On Hold
         new AddCoverOnCardAction(new CardCover(CardCoverColor.Red, CardCoverSize.Full)) //<-- Our Action
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddChecklistToCardIfLabelMatchAction`](AddChecklistToCardIfLabelMatchAction) 
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddLabelsToCardAction`](AddLabelsToCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveCardDataAction`](RemoveCardDataAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`RemoveStickerFromCardAction`](RemoveStickerFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

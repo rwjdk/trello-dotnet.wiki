@@ -21,15 +21,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
 //Invite 'user@domain.com' to be admin on the board (if email is not on an existing Trello user a 'Join Trello' invite is sent)
 await _trelloClient.InviteMemberToBoardViaEmailAsync(boardId, "user@domain.com", MembershipType.Admin);
 ```
-
-### See Also
-- [`AddMembersToCardAsync`](AddMembersToCardAsync)
-- [`AddMemberToBoardAsync`](AddMemberToBoardAsync)
-- [`GetMemberAsync`](GetMemberAsync)
-- [`GetMembersOfCardAsync`](GetMembersOfCardAsync)
-- [`GetMembersOfBoardAsync`](GetMembersOfBoardAsync)
-- [`GetMembersOfOrganizationAsync`](GetMembersOfOrganizationAsync)
-- [`RemoveMembersFromCardAsync`](RemoveMembersFromCardAsync)
-- [`RemoveAllMembersFromCardAsync`](RemoveAllMembersFromCardAsync)
-- [`RemoveMemberFromBoardAsync`](RemoveMemberFromBoardAsync)
-- [`GetTokenMemberAsync`](GetTokenMemberAsync)

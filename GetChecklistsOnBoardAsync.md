@@ -19,11 +19,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
 
 var allChecklistsOnBoardRegardlessOfWhatCard = await _trelloClient.GetChecklistsOnBoardAsync(boardId);
 ```
-
-### See Also
-- [`AddChecklistAsync`](AddChecklistAsync)
-- [`GetChecklistAsync`](GetChecklistAsync)
-- [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
-- [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
-- [`DeleteChecklistAsync`](DeleteChecklistAsync)
-- [`DeleteChecklistItemAsync`](DeleteChecklistItemAsync)

@@ -19,13 +19,3 @@ Automation sampleAutomation = new Automation("Remove Warning Sticker when All Ch
         new RemoveStickerFromCardAction(StickerDefaultImageId.Warning)
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`LabelCondition`](LabelCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

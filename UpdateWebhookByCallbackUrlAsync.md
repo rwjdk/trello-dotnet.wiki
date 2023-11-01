@@ -21,12 +21,3 @@ string oldCallbackUrl = "https://www.host.com/api/OldFunctionTrelloWebhookEndpoi
 string newCallbackUrl = "https://www.host.com/api/NewFunctionTrelloWebhookEndpointReceiver";
 await TrelloClient.UpdateWebhookByCallbackUrlAsync(oldCallbackUrl, newCallbackUrl);
 ```
-
-### See Also
-- [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`GetWebhookAsync`](GetWebhookAsync)
-- [`UpdateWebhookAsync`](UpdateWebhookAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByCallbackUrlAsync`](DeleteWebhooksByCallbackUrlAsync)
-- [`DeleteWebhooksByTargetModelIdAsync`](DeleteWebhooksByTargetModelIdAsync)

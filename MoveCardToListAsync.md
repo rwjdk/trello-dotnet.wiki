@@ -21,19 +21,3 @@ string listIdToMoveTheCardTo = "63d128787441d05619f44dbe"; //Use 'TrelloClient.G
 
 var movedCard = await _trelloClient.MoveCardToListAsync(cardId, listIdToMoveTheCardTo);
 ```
-
-### See Also
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ArchiveCardAsync`](ArchiveCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`DeleteCardAsync`](DeleteCardAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

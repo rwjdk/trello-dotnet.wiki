@@ -19,15 +19,3 @@ var sampleTrigger = new Automation("Whenever a card in 'In Progress' list is upd
         new SetFieldsOnCardAction(new SetCardStartFieldValue(DateTimeOffset.UtcNow))
     });
 ```
-
-### See Also
-- [`CardCreatedTrigger`](CardCreatedTrigger)
-- [`CardEmailedTrigger`](CardEmailedTrigger)
-- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardMovedToListTrigger`](CardMovedToListTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
-- [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)

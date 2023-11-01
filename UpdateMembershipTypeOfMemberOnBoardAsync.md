@@ -26,6 +26,3 @@ foreach (Membership membership in memberships)
     await _trelloClient.UpdateMembershipTypeOfMemberOnBoardAsync(boardId, membership.Id, MembershipType.Admin);
 }
 ```
-
-### See Also
-- [`GetMembershipsOfBoardAsync`](GetMembershipsOfBoardAsync)

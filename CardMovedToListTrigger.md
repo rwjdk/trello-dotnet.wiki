@@ -65,15 +65,3 @@ var cardMoveToListTriggerAutomation3 = new Automation("Set Due Completed if the 
         new SetFieldsOnCardAction(new SetCardDueCompleteFieldValue(true))
     });
 ```
-
-### See Also
-- [`CardCreatedTrigger`](CardCreatedTrigger)
-- [`CardEmailedTrigger`](CardEmailedTrigger)
-- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardUpdatedTrigger`](CardUpdatedTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
-- [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)

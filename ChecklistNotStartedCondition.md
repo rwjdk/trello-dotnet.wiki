@@ -21,13 +21,3 @@ Automation sampleAutomation = new Automation("Remove the 'Definition of Done' Ch
         new RemoveChecklistFromCardAction("Definition of Done")
     });
 ```
-
-### See Also
-- [`CardCoverCondition`](CardCoverCondition)
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`LabelCondition`](LabelCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

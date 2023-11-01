@@ -23,10 +23,3 @@ foreach (TrelloAction comment in comments)
     List<CommentReaction> reactions = await TrelloClient.GetCommentReactions(comment.Id);
 }
 ```
-
-### See Also
-- [`AddCommentAsync`](AddCommentAsync)
-- [`GetAllCommentsOnCardAsync`](GetAllCommentsOnCardAsync)
-- [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
-- [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
-- [`DeleteCommentActionAsync`](DeleteCommentActionAsync)

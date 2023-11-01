@@ -22,19 +22,3 @@ Automation sampleAutomation = new Automation("Remove all Previous Members, Label
             RemoveCardDataType.DueDate)
     });
 ```
-
-### See Also
-- [`AddChecklistToCardAction`](AddChecklistToCardAction)
-- [`AddChecklistToCardIfLabelMatchAction`](AddChecklistToCardIfLabelMatchAction) 
-- [`AddCommentToCardAction`](AddCommentToCardAction)
-- [`AddCoverOnCardAction`](AddCoverOnCardAction)
-- [`AddLabelsToCardAction`](AddLabelsToCardAction)
-- [`AddMembersToCardAction`](AddMembersToCardAction)
-- [`AddStickerToCardAction`](AddStickerToCardAction)
-- [`RemoveChecklistFromCardAction`](RemoveChecklistFromCardAction)
-- [`RemoveCoverFromCardAction`](RemoveCoverFromCardAction)
-- [`RemoveLabelsFromCardAction`](RemoveLabelsFromCardAction)
-- [`RemoveMembersFromCardAction`](RemoveMembersFromCardAction)
-- [`RemoveStickerFromCardAction`](RemoveStickerFromCardAction)
-- [`SetFieldsOnCardAction`](SetFieldsOnCardAction)
-- [`StopProcessingFurtherAction`](StopProcessingFurtherAction)

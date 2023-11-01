@@ -27,12 +27,3 @@ var idOfTypeYouWishToMonitor = boardId;
 var webhook = new Webhook(description, callbackUrl, idOfTypeYouWishToMonitor);
 var addedWebhook = _trelloClient.AddWebhookAsync(webhook);
 ```
-
-### See Also
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`GetWebhookAsync`](GetWebhookAsync)
-- [`UpdateWebhookAsync`](UpdateWebhookAsync)
-- [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByCallbackUrlAsync`](DeleteWebhooksByCallbackUrlAsync)
-- [`DeleteWebhooksByTargetModelIdAsync`](DeleteWebhooksByTargetModelIdAsync)

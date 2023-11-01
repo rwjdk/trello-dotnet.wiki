@@ -23,11 +23,3 @@ Label labelBug = labelsOnBoard.First(x => x.Name == "Bug");
 labelBug.Color = "red";
 var updatedLabel = await _trelloClient.UpdateLabelAsync(labelBug);
 ```
-
-### See Also
-- [`AddLabelsToCardAsync`](AddLabelsToCardAsync)
-- [`RemoveLabelsFromCardAsync`](RemoveLabelsFromCardAsync)
-- [`RemoveAllLabelsFromCardAsync`](RemoveAllLabelsFromCardAsync)
-- [`GetLabelsOfBoardAsync`](GetLabelsOfBoardAsync)
-- [`AddLabelAsync`](AddLabelAsync)
-- [`DeleteLabelAsync`](DeleteLabelAsync) 

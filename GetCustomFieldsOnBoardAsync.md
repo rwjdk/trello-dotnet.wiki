@@ -18,8 +18,3 @@ public async Task<List<CustomField>> GetCustomFieldsOnBoardAsync(string boardId,
 var boardId = "641ddde2e37dc99ab1ccc988";
 List<CustomField> customFieldsOnBoardAsync = await _trelloClient.GetCustomFieldsOnBoardAsync(boardId);
 ```
-
-### See Also
-- [`UpdateCustomFieldValueOnCardAsync`](UpdateCustomFieldValueOnCardAsync)
-- [`ClearCustomFieldValueOnCardAsync`](ClearCustomFieldValueOnCardAsync)
-- [`GetCustomFieldItemsForCardAsync`](GetCustomFieldItemsForCardAsync)

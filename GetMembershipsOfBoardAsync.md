@@ -23,6 +23,3 @@ foreach (Membership membership in memberships)
     MembershipType memberType = membership.MemberType; //Admin, Normal or Observer
 }
 ```
-
-### See Also
-- [`UpdateMembershipTypeOfMemberOnBoardAsync`](UpdateMembershipTypeOfMemberOnBoardAsync)

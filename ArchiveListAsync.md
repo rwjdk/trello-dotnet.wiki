@@ -20,12 +20,3 @@ public async Task<List> ArchiveListAsync(string listId, CancellationToken cancel
 var listId = "63d1239e857afaa8b003c633";
 List list = await _trelloClient.ArchiveListAsync(listId);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

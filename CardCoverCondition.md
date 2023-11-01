@@ -33,13 +33,3 @@ Automation sampleAutomation2 = new Automation("Add a start-date if cover does no
     }
 );
 ```
-
-### See Also
-- [`CardFieldCondition`](CardFieldCondition)
-- [`ChecklistItemsCompleteCondition`](ChecklistItemsCompleteCondition)
-- [`ChecklistItemsIncompleteCondition`](ChecklistItemsIncompleteCondition) 
-- [`ChecklistIncompleteCondition`](ChecklistIncompleteCondition)
-- [`ChecklistNotStartedCondition`](ChecklistNotStartedCondition)
-- [`LabelCondition`](LabelCondition)
-- [`ListCondition`](ListCondition)
-- [`MemberCondition`](MemberCondition)

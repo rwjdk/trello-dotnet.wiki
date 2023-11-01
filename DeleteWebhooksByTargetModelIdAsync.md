@@ -18,12 +18,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
 var idOfTypeYouWishToMonitor = boardId;
 await _trelloClient.DeleteWebhooksByTargetModelIdAsync(idOfTypeYouWishToMonitor);
 ```
-
-### See Also
-- [`AddWebhookAsync`](AddWebhookAsync)
-- [`GetWebhooksForCurrentTokenAsync`](GetWebhooksForCurrentTokenAsync)
-- [`GetWebhookAsync`](GetWebhookAsync)
-- [`UpdateWebhookAsync`](UpdateWebhookAsync)
-- [`UpdateWebhookByCallbackUrlAsync`](UpdateWebhookByCallbackUrlAsync)
-- [`DeleteWebhookAsync`](DeleteWebhookAsync)
-- [`DeleteWebhooksByCallbackUrlAsync`](DeleteWebhooksByCallbackUrlAsync)

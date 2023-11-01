@@ -71,8 +71,3 @@ foreach (var customField in customFieldsOnBoardAsync)
     }
 }
 ```
-
-### See Also
-- [`GetCustomFieldsOnBoardAsync`](GetCustomFieldsOnBoardAsync)
-- [`ClearCustomFieldValueOnCardAsync`](ClearCustomFieldValueOnCardAsync)
-- [`GetCustomFieldItemsForCardAsync`](GetCustomFieldItemsForCardAsync)

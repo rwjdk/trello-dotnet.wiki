@@ -21,15 +21,3 @@ Member member = await _trelloClient.GetMemberAsync(memberId);
 string fullName = member.FullName;
 string username = member.Username;
 ```
-
-### See Also
-- [`AddMembersToCardAsync`](AddMembersToCardAsync)
-- [`AddMemberToBoardAsync`](AddMemberToBoardAsync)
-- [`GetMembersOfCardAsync`](GetMembersOfCardAsync)
-- [`GetMembersOfBoardAsync`](GetMembersOfBoardAsync)
-- [`GetMembersOfOrganizationAsync`](GetMembersOfOrganizationAsync)
-- [`RemoveMembersFromCardAsync`](RemoveMembersFromCardAsync)
-- [`RemoveAllMembersFromCardAsync`](RemoveAllMembersFromCardAsync)
-- [`RemoveMemberFromBoardAsync`](RemoveMemberFromBoardAsync)
-- [`InviteMemberToBoardViaEmailAsync`](InviteMemberToBoardViaEmailAsync)
-- [`GetTokenMemberAsync`](GetTokenMemberAsync)

@@ -20,12 +20,3 @@ List archivedList = await _trelloClient.ArchiveListAsync(listId);
 
 List unarchivedList = await _trelloClient.ReOpenListAsync(listId);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)

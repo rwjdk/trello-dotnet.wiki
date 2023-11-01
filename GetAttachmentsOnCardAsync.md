@@ -20,7 +20,3 @@ var cardId = "63c939a5cea0cb006dc9e88c";
 //Get attachments linked to a card
 List<Attachment> attachments = await _trelloClient.GetAttachmentsOnCardAsync(cardId);
 ```
-
-### See Also
-- [`AddAttachmentToCardAsync`](AddAttachmentToCardAsync)
-- [`DeleteAttachmentOnCardAsync`](DeleteAttachmentOnCardAsync)

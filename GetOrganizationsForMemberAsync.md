@@ -19,10 +19,3 @@ string memberId = "34343l4343jjk3343jk43kj";
 
 List<Organization> organizations = await _trelloClient.GetOrganizationsForMemberAsync(memberId);
 ```
-
-### See Also
-- [`AddOrganizationAsync`](AddOrganizationAsync)
-- [`GetOrganizationAsync`](GetOrganizationAsync)
-- [`GetOrganizationsCurrentTokenCanAccessAsync`](GetOrganizationsCurrentTokenCanAccessAsync)
-- [`UpdateOrganizationAsync`](UpdateOrganizationAsync)
-- [`DeleteOrganizationAsync`](DeleteOrganizationAsync)

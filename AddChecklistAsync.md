@@ -59,11 +59,3 @@ var otherCardId = "45345345345345dc9e9dd";
 await _trelloClient.AddChecklistAsync(otherCardId, checklistAdded.Id, ignoreIfAChecklistWithThisNameAlreadyExist: false);
 
 ```
-
-### See Also
-- [`GetChecklistAsync`](GetChecklistAsync)
-- [`GetChecklistsOnBoardAsync`](GetChecklistsOnBoardAsync)
-- [`GetChecklistsOnCardAsync`](GetChecklistsOnCardAsync)
-- [`UpdateChecklistItemAsync`](UpdateChecklistItemAsync)
-- [`DeleteChecklistAsync`](DeleteChecklistAsync)
-- [`DeleteChecklistItemAsync`](DeleteChecklistItemAsync)

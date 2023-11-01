@@ -22,12 +22,3 @@ var targetBoardId = "63c939a5cea0cb006dc9e88b";
 List list = await _trelloClient.MoveListToBoardAsync(listId, targetBoardId);
 var newBoardId = list.BoardId; //Same as TargetBoardId
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

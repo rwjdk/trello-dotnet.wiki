@@ -32,15 +32,3 @@ await _trelloClient.AddMemberToBoardAsync(boardId2, memberId, MembershipType.Nor
 //Make the member Observer (Premium feature only) user on Board 3
 await _trelloClient.AddMemberToBoardAsync(boardId3, memberId, MembershipType.Observer);
 ```
-
-### See Also
-- [`AddMembersToCardAsync`](AddMembersToCardAsync)
-- [`GetMemberAsync`](GetMemberAsync)
-- [`GetMembersOfCardAsync`](GetMembersOfCardAsync)
-- [`GetMembersOfBoardAsync`](GetMembersOfBoardAsync)
-- [`GetMembersOfOrganizationAsync`](GetMembersOfOrganizationAsync)
-- [`RemoveMembersFromCardAsync`](RemoveMembersFromCardAsync)
-- [`RemoveAllMembersFromCardAsync`](RemoveAllMembersFromCardAsync)
-- [`RemoveMemberFromBoardAsync`](RemoveMemberFromBoardAsync)
-- [`InviteMemberToBoardViaEmailAsync`](InviteMemberToBoardViaEmailAsync)
-- [`GetTokenMemberAsync`](GetTokenMemberAsync)

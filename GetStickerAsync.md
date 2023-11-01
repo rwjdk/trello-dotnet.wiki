@@ -20,9 +20,3 @@ string cardId = "63c939a5cea0cb006dc9e9dd";
 string stickerId = "3f5443a5ce54322dedc5e443"; //Reality check: Rare that you know this without getting it from a card so method is rarely used but is here for completeness
 Sticker sticker = await _trelloClient.GetStickerAsync(cardId, stickerId);
 ```
-
-### See Also
-- [`AddStickerToCardAsync`](AddStickerToCardAsync)
-- [`GetStickersOnCardAsync`](GetStickersOnCardAsync)
-- [`UpdateStickerAsync`](UpdateStickerAsync)
-- [`DeleteStickerAsync`](DeleteStickerAsync)

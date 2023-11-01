@@ -22,14 +22,3 @@ Automation sampleAutomation = new Automation("Removed 'Blocked' label when moved
         }
     );
 ```
-
-### See Also
-- [`CardCreatedTrigger`](CardCreatedTrigger)
-- [`CardEmailedTrigger`](CardEmailedTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardUpdatedTrigger`](CardUpdatedTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
-- [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)

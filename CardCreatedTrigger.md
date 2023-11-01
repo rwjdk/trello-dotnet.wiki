@@ -19,15 +19,3 @@ var automation = new Automation("Add Start date to card if it is created in the 
         new SetFieldsOnCardAction(new SetCardStartFieldValue(DateTimeOffset.UtcNow))
     });
 ```
-
-### See Also
-- [`CardEmailedTrigger`](CardEmailedTrigger)
-- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardMovedToListTrigger`](CardMovedToListTrigger)
-- [`CardUpdatedTrigger`](CardUpdatedTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
-- [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)

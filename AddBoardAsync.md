@@ -28,13 +28,3 @@ var boardOptions = new AddBoardOptions
 };
 Board blankBoard = await _trelloClient.AddBoardAsync(new Board("My Second Board"), boardOptions);
 ```
-
-### See Also
-- [`GetBoardAsync`](GetBoardAsync)
-- [`GetBoardsForMemberAsync`](GetBoardsForMemberAsync)
-- [`GetBoardsCurrentTokenCanAccessAsync`](GetBoardsCurrentTokenCanAccessAsync)
-- [`GetBoardsInOrganization`](GetBoardsInOrganization)
-- [`UpdateBoardAsync`](UpdateBoardAsync)
-- [`CloseBoardAsync`](CloseBoardAsync)
-- [`ReOpenBoardAsync`](ReOpenBoardAsync)
-- [`DeleteBoardAsync`](DeleteBoardAsync)

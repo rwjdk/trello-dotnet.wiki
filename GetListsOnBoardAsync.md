@@ -19,12 +19,3 @@ var boardId = "63c939a5cea0cb006dc9e88b";
 //Get all open (visible lists on a board)
 List<List> listsOnBoard = await _trelloClient.GetListsOnBoardAsync(boardId);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardFilteredAsync`](GetListsOnBoardFilteredAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

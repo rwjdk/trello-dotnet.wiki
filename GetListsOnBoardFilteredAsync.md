@@ -27,12 +27,3 @@ List<List> closedListsOnBoard = await _trelloClient.GetListsOnBoardFilteredAsync
 //Get all lists regardless if they are closed or open
 List<List> allListsOnBoard = await _trelloClient.GetListsOnBoardFilteredAsync(boardId, ListFilter.Closed);
 ```
-
-### See Also
-- [`AddListAsync`](AddListAsync)
-- [`GetListAsync`](GetListAsync)
-- [`GetListsOnBoardAsync`](GetListsOnBoardAsync)
-- [`UpdateListAsync`](UpdateListAsync)
-- [`MoveListToBoardAsync`](MoveListToBoardAsync)
-- [`ArchiveListAsync`](ArchiveListAsync)
-- [`ReOpenListAsync`](ReOpenListAsync)

@@ -35,8 +35,3 @@ var cardId = "63c939a5cea0cb006dc454f33";
 //Delete a Card
 await TrelloClient.DeleteAsync($"cards/{cardId}");
 ```
-
-### See Also
-- [`PostAsync`](PostAsync)
-- [`GetAsync`](GetAsync)
-- [`PutAsync`](PutAsync)

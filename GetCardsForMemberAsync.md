@@ -20,20 +20,3 @@ public async Task<List<Card>> GetCardsForMemberAsync(string memberId, Cancellati
 var memberId = "63c939a5cesdfseeec9e89d";
 var cardsMemberIsAssignedTo = await _trelloClient.GetCardsForMemberAsync(memberId);
 ```
-
-### See Also
-- [`AddCardAsync`](AddCardAsync)
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ArchiveCardAsync`](ArchiveCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`MoveCardToListAsync`](MoveCardToListAsync)
-- [`DeleteCardAsync`](DeleteCardAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

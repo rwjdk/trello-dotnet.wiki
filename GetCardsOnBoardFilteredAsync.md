@@ -25,20 +25,3 @@ var cardsOnBoardFilteredOnlyOpen = await TrelloClient.GetCardsOnBoardFilteredAsy
 
 var cardsOnBoardFilteredOnlyClosed = await TrelloClient.GetCardsOnBoardFilteredAsync(boardId, CardsFilter.Closed);
 ```
-
-### See Also
-- [`AddCardAsync`](AddCardAsync)
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ArchiveCardAsync`](ArchiveCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`MoveCardToListAsync`](MoveCardToListAsync)
-- [`DeleteCardAsync`](DeleteCardAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

@@ -22,7 +22,3 @@ var cardId = "63c939a5cea0cb006dc9e9dd";
 var differentCover = new CardCover(CardCoverColor.Purple, CardCoverSize.Normal);
 Card cardWithCover = await _trelloClient.UpdateCoverOnCardAsync(cardId, differentCover);
 ```
-
-### See Also
-- [`AddCoverToCardAsync`](AddCoverToCardAsync)
-- [`RemoveCoverFromCardAsync`](RemoveCoverFromCardAsync)

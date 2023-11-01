@@ -24,10 +24,3 @@ foreach (TrelloAction trelloAction in trelloActions)
     DateTimeOffset dateAndTimeOfTheComment = trelloAction.Date;
 }
 ```
-
-### See Also
-- [`AddCommentAsync`](AddCommentAsync)
-- [`GetCommentReactions`](GetCommentReactions)
-- [`GetPagedCommentsOnCardAsync`](GetPagedCommentsOnCardAsync)
-- [`UpdateCommentActionAsync`](UpdateCommentActionAsync)
-- [`DeleteCommentActionAsync`](DeleteCommentActionAsync)

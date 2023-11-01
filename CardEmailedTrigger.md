@@ -20,15 +20,3 @@ var cardEmailedTriggerAutomation = new Automation("Add a 'From Email' Checklist 
         }))
     });
 ```
-
-### See Also
-- [`CardCreatedTrigger`](CardCreatedTrigger)
-- [`CardMovedAwayFromListTrigger`](CardMovedAwayFromListTrigger)
-- [`CardMovedToBoardTrigger`](CardMovedToBoardTrigger)
-- [`CardMovedToListTrigger`](CardMovedToListTrigger)
-- [`CardUpdatedTrigger`](CardUpdatedTrigger)
-- [`CheckItemStateUpdatedOnCardTrigger`](CheckItemStateUpdatedOnCardTrigger)
-- [`LabelAddedToCardTrigger`](LabelAddedToCardTrigger)
-- [`LabelRemovedFromCardTrigger`](LabelRemovedFromCardTrigger)
-- [`MemberAddedToCardTrigger`](MemberAddedToCardTrigger)
-- [`MemberRemovedFromCardTrigger`](MemberRemovedFromCardTrigger)

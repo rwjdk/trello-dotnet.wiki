@@ -37,8 +37,3 @@ Card? card = await _trelloClient.GetCardAsync(cardId);
 CustomFieldOption option = card.CustomFieldItems.GetCustomFieldValueAsOption(customField);
 var priorityDescription = option.Value.Text;
 ```
-
-### See Also
-- [`GetCustomFieldsOnBoardAsync`](GetCustomFieldsOnBoardAsync)
-- [`UpdateCustomFieldValueOnCardAsync`](UpdateCustomFieldValueOnCardAsync)
-- [`ClearCustomFieldValueOnCardAsync`](ClearCustomFieldValueOnCardAsync)

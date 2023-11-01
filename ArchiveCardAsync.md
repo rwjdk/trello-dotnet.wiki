@@ -18,20 +18,3 @@ public async Task<Card> ArchiveCardAsync(string cardId, CancellationToken cancel
 var cardId = "63c939a5cea0cb006dc9e9dd";
 await _trelloClient.ArchiveCardAsync(cardId);
 ```
-
-### See Also
-- [`AddCardAsync`](AddCardAsync)
-- [`GetCardAsync`](GetCardAsync)
-- [`GetCardsOnBoardAsync`](GetCardsOnBoardAsync)
-- [`GetCardsOnBoardFilteredAsync`](GetCardsOnBoardFilteredAsync)
-- [`GetCardsInListAsync`](GetCardsInListAsync)
-- [`GetCardsForMemberAsync`](GetCardsForMemberAsync)
-- [`UpdateCardAsync`](UpdateCardAsync)
-- [`ReOpenCardAsync`](ReOpenCardAsync)
-- [`ArchiveAllCardsInListAsync`](ArchiveAllCardsInListAsync)
-- [`MoveAllCardsInListAsync`](MoveAllCardsInListAsync)
-- [`MoveCardToListAsync`](MoveCardToListAsync)
-- [`DeleteCardAsync`](DeleteCardAsync)
-- [`SetDueDateOnCardAsync`](SetDueDateOnCardAsync)
-- [`SetStartDateOnCardAsync`](SetStartDateOnCardAsync)
-- [`SetStartDateAndDueDateOnCardAsync`](SetStartDateAndDueDateOnCardAsync)

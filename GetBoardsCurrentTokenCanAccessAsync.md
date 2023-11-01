@@ -15,12 +15,3 @@ public async Task<List<Board>> GetBoardsCurrentTokenCanAccessAsync(CancellationT
 ```cs
 List<Board> boardsForTokenMember = await _trelloClient.GetBoardsCurrentTokenCanAccessAsync();
 ```
-### See Also
-- [`AddBoardAsync`](AddBoardAsync)
-- [`GetBoardAsync`](GetBoardAsync)
-- [`GetBoardsForMemberAsync`](GetBoardsForMemberAsync)
-- [`GetBoardsInOrganization`](GetBoardsInOrganization)
-- [`UpdateBoardAsync`](UpdateBoardAsync)
-- [`CloseBoardAsync`](CloseBoardAsync)
-- [`ReOpenBoardAsync`](ReOpenBoardAsync)
-- [`DeleteBoardAsync`](DeleteBoardAsync)

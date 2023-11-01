@@ -41,7 +41,3 @@ var fileAttachment = await _trelloClient.AddAttachmentToCardAsync(cardId, new At
 ```
 
 ![image](https://github.com/rwjdk/TrelloDotNet/assets/7032102/b5e4fa20-6f35-4c4d-aeaa-9d2172c4b08e)
-
-### See Also
-- [`GetAttachmentsOnCardAsync`](GetAttachmentsOnCardAsync)
-- [`DeleteAttachmentOnCardAsync`](DeleteAttachmentOnCardAsync)

@@ -31,9 +31,3 @@ if (firstSticker != null)
     Sticker updatedSticker = await _trelloClient.UpdateStickerAsync(cardId, firstSticker);
 }
 ```
-
-### See Also
-- [`AddStickerToCardAsync`](AddStickerToCardAsync)
-- [`GetStickerAsync`](GetStickerAsync)
-- [`GetStickersOnCardAsync`](GetStickersOnCardAsync)
-- [`DeleteStickerAsync`](DeleteStickerAsync)
