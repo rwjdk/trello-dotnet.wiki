@@ -7,7 +7,7 @@ You can break any automation down to 3 parts; A <`Trigger`>, optional <`Conditio
 The user-action on a Trello Board (Examples: 'Move a Card to another list', 'Add a Member to a Card', 'Remove a Label from a Card', 'Create a Card', etc.)
 
 #### Zero, one or more <`Condition(s)`>:
-The Condition of an object, most often a card, have at the time of the trigger (Examples: 'Card have no members', 'Card is in List 'In Progress', 'There is an incomplete checklist on the Card')
+The Condition of an object, most often a card, have at the time of the trigger (Examples: 'Card has no members', 'Card is in List 'In Progress', 'There is an incomplete checklist on the Card')
 
 #### One or More <`Action(s)`>: 
 If the trigger happens and Condition(s) are met, it is time to do the Automation Action. The Action will often be something affecting the Trello Board (often on a card) or some 3rd party system with a [Custom Action](Custom-Automation-Actions) (Examples: 'Add a Label', 'Add a Warning sticker', 'Add a Checklist', 'Remove a member')
@@ -15,9 +15,9 @@ If the trigger happens and Condition(s) are met, it is time to do the Automation
 ## Examples of Automations the system supports (for inspiration):
 1. When a Card is moved to the In Progress Column <`Trigger`> and it has Label 'Product Feature' <`Condition`> then add a [Definition of Done](https://www.agilealliance.org/glossary/definition-of-done/) Checklist <`Action`>.
 2. When a Card is moved to the 'Done' List <`Trigger`>, check if there are incomplete checklists <`Condition`> and if so add a warning sticker <`Action`>
-3. When the 'Bug' label is added to a Card <`Trigger`>, and there is no members on the Card <`Condition`>, Send a e-mail to warn Trello Board Administrators <`Custom Action`>
+3. When the 'Bug' label is added to a Card <`Trigger`>, and there are no members on the Card <`Condition`>, Send an e-mail to warn Trello Board Administrators <`Custom Action`>
 
-_(There is no fixed set of scenarios the system can handle, only your imaganation)_
+_(There is no fixed set of scenarios the system can handle, only your imagination)_
 
 ## How to set up (Building Blocks)
 In order to get the Automation Engine working you need to do the following steps:
@@ -83,7 +83,7 @@ public class WebhookReceiver
             //todo - deal with exceptions (error mail or the like) and potential retry
         }
 
-        return req.CreateResponse(HttpStatusCode.OK);//This is still OK as Trello should not see exception as the receiver 
+        return req.CreateResponse(HttpStatusCode.OK);//This is still OK as Trello should not see an exception as the receiver 
     }
 }
 ```
@@ -109,7 +109,7 @@ Here is the full setup in overview form:
 ## Triggers
 The Automation engine has the following out-of-the-box Triggers
 
-> Note: In the examples of Triggers below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+> Note: In the examples of Triggers below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using IDs is better as the code is more resilient to List/Label name changes on the board.
 
 | Trigger | Description |
 |:---|:---|
@@ -130,7 +130,7 @@ _If you need other/more advanced triggers then please submit a [feature request 
 ## Conditions
 The Automation engine has the following out-of-the-box Conditions
 
-> Note: In the examples of Conditions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+> Note: In the examples of Conditions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using IDs is better as the code is more resilient to List/Label name changes on the board.
 
 | Condition | Description |
 |:---|:---|
@@ -142,14 +142,14 @@ The Automation engine has the following out-of-the-box Conditions
 | [ChecklistNotStartedCondition](ChecklistNotStartedCondition) | Condition that checks if a Card has a checklist with a specific name and that none of the items on that list is completed (aka the Checklist has not been started) |
 | [LabelCondition](LabelCondition) | Condition that checks labels on a Card is present/not present |
 | [ListCondition](ListCondition) | Condition that checks if a card is on a specific list or the event involved a specific list |
-| [MemberCondition](MemberCondition) | Condition that checks Members on a Card is present/not present |
+| [MemberCondition](MemberCondition) | Condition that checks whether Members on a Card is present/not present |
 
 _If you need other/more advanced conditions then please submit a [feature request issue](https://github.com/rwjdk/TrelloDotNet/issues) or make your own [Custom Condition](Custom-Automation-Conditions)_
 
 ## Actions
 The Automation engine has the following out-of-the-box Actions
 
-> Note: In the examples of Actions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using Ids are better as the code is more resilient to List/Label name changes on the board.
+> Note: In the examples of Actions below we over-use the `TreatListNameAsId` and `TreatLabelNameAsId` feature more than in 'real code' (as it is easier to understand). In real code using IDs is better as the code is more resilient to List/Label name changes on the board.
 
 | Action | Description |
 |:---|:---|
