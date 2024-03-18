@@ -80,7 +80,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 - [PluginData Features](TrelloClient#plugindata-features)
 - [Search Features](TrelloClient#search-features)
 - [Sticker Features](TrelloClient#sticker-features)
-- [Webhook Features](TrelloClient#wehook-features)
+- [Webhook Features](TrelloClient#webhook-features)
 
 
 ### Action Features
@@ -286,7 +286,7 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [UpdateStickerAsync](UpdateStickerAsync) | Update a sticker |
 | [DeleteStickerAsync](DeleteStickerAsync) | Delete a sticker |
 
-### Wehook Features
+### Webhook Features
 Trello has the option to create `Webhooks` that can, on each `Action` event you users do on a `board`, send the information to a `Callback` URL. The raw API provides CRUD operations for managing these Webhook subscriptions. For the reaction of event see the [Automation Engine](Automation-Engine) system [recommended] and/or the [Webhook Data Receiver](Webhook-Data-Receiver)
 
 | Feature | Description |
