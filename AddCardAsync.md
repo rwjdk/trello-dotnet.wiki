@@ -30,7 +30,7 @@ newAdvancedCard.Due = DateTimeOffset.Now.AddDays(7);
 newAdvancedCard.Cover = new CardCover(CardCoverColor.Blue, CardCoverSize.Full);
 newAdvancedCard.LabelIds = new List<string> { "LabelId1", "LabelId2" }; //Use 'TrelloClient.GetLabelsOfBoardAsync()' to find real ids
 newAdvancedCard.MemberIds = new List<string> { "MemberId" }; //Use 'TrelloClient.GetMembersOfBoardAsync()' to find real Ids
-newAdvancedCard.Position = 1.0m; //find other card in list to se there position and give a lower/higher value
+newAdvancedCard.Position = 1.0m; //find other card in list to see their position and give a lower/higher value
 
 var addedAdvancedCard = await _trelloClient.AddCardAsync(newAdvancedCard);
 ```
