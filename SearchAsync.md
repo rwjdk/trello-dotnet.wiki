@@ -2,7 +2,7 @@
 
 Search Trello for Cards, Boards, and/or Organizations
 
-> Search-Tips: https://blog.trello.com/the-secrets-of-superior-trello-searches
+> Search-Tips: https://support.atlassian.com/trello/docs/searching-for-cards-all-boards/ and https://blog.trello.com/the-secrets-of-superior-trello-searches
 
 ## Signature
 ```cs
