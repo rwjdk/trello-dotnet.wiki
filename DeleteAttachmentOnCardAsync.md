@@ -1,6 +1,6 @@
 [Back to Attachment Features](TrelloClient#attachment-features)
 
-Delete an Attachments on a card
+Delete Attachments on a card
 
 ## Signature
 ```cs
