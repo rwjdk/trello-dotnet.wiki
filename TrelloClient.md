@@ -103,8 +103,10 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | Feature| Description |
 |:---|:---|
 | [AddAttachmentToCardAsync](AddAttachmentToCardAsync) | Add an Attachment to a Card |
+| [GetAttachmentOnCardAsync](GetAttachmentOnCardAsync) | Get a Specific Attachment on a Card |
 | [GetAttachmentsOnCardAsync](GetAttachmentsOnCardAsync) | Get Attachments on a card |
 | [DeleteAttachmentOnCardAsync](DeleteAttachmentOnCardAsync) | Delete an Attachments on a card |
+| [DownloadAttachmentAsync](DownloadAttachmentAsync) | Download an Attachment on a card |
 
 ### Board Features
 `Boards` are where you have your `Lists` (and `Cards` on those lists). The API gives standard CRUD features (good if you programmatically wish to spin up template `Boards` in large organizations). A Board's 'parent' is an `Organization` (Workspace)
