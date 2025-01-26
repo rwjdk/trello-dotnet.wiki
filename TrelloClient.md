@@ -129,7 +129,6 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 | [AddCardAsync](AddCardAsync) | Add a Card |
 | [GetCardAsync](GetCardAsync) | Get Card by its Id |
 | [GetCardsOnBoardAsync](GetCardsOnBoardAsync) | Get all open cards on un-archived lists |
-| [GetCardsOnBoardFilteredAsync](GetCardsOnBoardFilteredAsync) | Get the cards on board based on their status regardless if they are on archived lists|
 | [GetCardsInListAsync](GetCardsInListAsync) | Get all open cards on a specific list |
 | [GetCardsForMemberAsync](GetCardsForMemberAsync) | Get all Cards a Member is on (across multiple boards) |
 | [MirrorCardAsync](MirrorCardASync) | Mirror a Card |
