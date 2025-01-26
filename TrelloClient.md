@@ -14,28 +14,88 @@ In order to instantiate the client you need to provide:
 - [E-Learning video](https://youtu.be/0SfAmTeVLwY)
 
 ```cs
-//Create the Trello Client
-TrelloClient _trelloClient = new TrelloClient("APIKey", "TOKEN"); //IMPORTANT: Remember to not leave Key and Token in clear text (See this video for more: https://youtu.be/2IG7X_Pezy4)!
+TrelloClient client = new TrelloDotNet.TrelloClient("APIKEY", "TOKEN"); //IMPORTANT: Remember to NOT leave Key and Token in clear text!
 
-//Get a board
+//Get all boards that Token Owner can Access
+List<Board> boards = await client.GetBoardsCurrentTokenCanAccessAsync();
+
+//Get a specific board
 Board board = await client.GetBoardAsync("<boardId>");
 
 //Get Lists on a board
-List<List> lists = await client.GetCardsOnBoardAsync("<boardId>");
-
-//Get a card
-Card card = await client.GetCardAsync("<cardId>");
+List<List> lists = await client.GetListsOnBoardAsync("<boardId>");
 
 //Get Cards on Board
 List<Card> cardsOnBoard = await trelloClient.GetCardsOnBoardAsync("<boardId>");
 
-//Get Cards in List
+//Get Cards in a specific List
 List<Card> cardsInList = await trelloClient.GetCardsInListAsync("<listId>");
 
-//Add a card
-var input = new Card("<listId>", "My Card", "My Card description");
-//todo - add more about the card 
-var newCard = await client.AddCardAsync(input);
+//Get a specific card
+Card card = await client.GetCardAsync("<cardId>");
+
+//Add a card (Simple)
+AddCardOptions newCardOptions = new AddCardOptions("<listId>", "My Card", "My Card description");
+Card newCard = await client.AddCardAsync(newCardOptions);
+
+//Add a Card (Advanced with all options set)
+Card newAdvancedCard = await client.AddCardAsync(new AddCardOptions
+{
+    //Mandatory options
+    ListId = "<listId>",
+    Name = "My Card",
+
+    //Optional options
+    Description = "Description of My Card",
+    Start = DateTimeOffset.Now,
+    Due = DateTimeOffset.Now.AddDays(3),
+    Cover = new CardCover(CardCoverColor.Blue, CardCoverSize.Normal),
+    LabelIds = new List<string>
+    {
+        "<labelId1>",
+        "<labelId2>",
+    },
+    MemberIds = new List<string>
+    {
+        "<memberId1>",
+        "<memberId2>"
+    },
+    Checklists = new List<Checklist>
+    {
+        new Checklist("Checklist 1", new List<ChecklistItem>
+        {
+            new ChecklistItem("Item 1"),
+            new ChecklistItem("Item 2"),
+            new ChecklistItem("Item 3")
+        }),
+        new Checklist("Checklist 2", new List<ChecklistItem>
+        {
+            new ChecklistItem("Item A"),
+            new ChecklistItem("Item B"),
+            new ChecklistItem("Item C")
+        }),
+    },
+    AttachmentUrlLinks = new List<AttachmentUrlLink>
+    {
+        new AttachmentUrlLink("https://www.google.com", "Google")
+    },
+    AttachmentFileUploads = new List<AttachmentFileUpload>
+    {
+        new AttachmentFileUpload(File.OpenRead(@"<pathToFile>"), "<Filename>", "<FileDescription>")
+    },
+    CustomFields = new List<AddCardOptionsCustomField>
+    {
+        new AddCardOptionsCustomField(customField1OnBoard, "ABC"),
+        new AddCardOptionsCustomField(customField2OnBoard, 123),
+    }
+});
+
+//Update a Card (with new name and description and removal of Due Date)
+var updateCard = await TrelloClient.UpdateCardAsync("<cardId>", [
+    CardUpdate.Name("New Name"),
+    CardUpdate.Description("New Description"),
+    CardUpdate.DueDate(null),
+]);
 
 //Add a Checklist to a card
 var checklistItems = new List<ChecklistItem>
@@ -44,20 +104,16 @@ var checklistItems = new List<ChecklistItem>
     new("ItemB"),
     new("ItemC")
 };
-var newChecklist = new Checklist("Sample Checklist", checklistItems);
-var addedChecklist = await client.AddChecklistAsync("<cardId>", newChecklist);
-
+Checklist newChecklist = new Checklist("Sample Checklist", checklistItems);
+Checklist addedChecklist = await client.AddChecklistAsync("<cardId>", newChecklist);
 
 ```
-
 ### TrelloClientOptions
 The TrelloClientOptions can be passed optionally to the TrelloClient Constructor with the following options:
 | Option | Description | 
 |:---|:---|
 | `ApiCallExceptionOption` | Control level of URL Details are shown in Exceptions from calls to the API |
 | `AllowDeleteOfBoards` | Controls if it is allowed to delete Boards (secondary confirmation) |
-| `IncludeCustomFieldsInCardGetMethods` | Control if cards should retrieve Custom Fields when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Custom fields) |
-|`IncludeAttachmentsInCardGetMethods`|Control if cards should retrieve Attachments when retrieving cards (WARNING: Non-Get-Methods returning Card will NOT include Attachments)|
 |`AllowDeleteOfOrganizations`| Controls if it is allowed to delete Organizations (secondary confirmation) |
 |`MaxRetryCountForTokenLimitExceeded` | Controls how many automated Retries the API should try in case if get an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 3) set to -1 to disable the system |
 |`DelayInSecondsToWaitInTokenLimitExceededRetry` | Controls how long in seconds system should wait between retries, should it receive an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 1 sec) |
@@ -124,6 +180,9 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 
 ### Card Features
 `Cards` are the main feature of any `Trello Board`. There are associated with a List and have various core fields (`Name`, `Description`, `Dates`) and Links to other Trello artifacts (`Labels`, `Members`, `Checklists`, `Attachments`, `Stickers`, and `Covers`). Via the API you can do standard CRUD operations and link/unlink the other artifacts.
+
+> Tip: On the various methods that get Cards you can optionally specify [GetCardOptions](GetCardOptions) to control what parts of a card is returned and what cards are returned when multiple is returned.
+
 | Feature| Description |
 |:---|:---|
 | [AddCardAsync](AddCardAsync) | Add a Card |
