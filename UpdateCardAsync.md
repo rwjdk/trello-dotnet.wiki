@@ -1,39 +1,26 @@
 [Back to Card Features](TrelloClient#card-features)
 
-Update a Card
+Update a Card (by providing the fields you have changes for via `CardUpdate.Xyz()`)
 
 ## Signature
 ```cs
 /// <summary>
-/// Update a Card
+/// Update one or more specific fields on a card
 /// </summary>
-/// <param name="cardWithChanges">The card with the changes</param>
-/// <param name="cancellationToken">Cancellation Token</param>
-/// <returns>The Updated Card</returns>
-public async Task<Card> UpdateCardAsync(Card cardWithChanges, CancellationToken cancellationToken = default) {...}
+/// <param name="cardId">Id of the Card</param>
+/// <param name="valuesToUpdate">The Specific values to set</param>
+/// <param name="cancellationToken">CancellationToken</param>
+public async Task<Card> UpdateCardAsync(string cardId, List<CardUpdate> valuesToUpdate, CancellationToken cancellationToken = default)
 ```
 ### Examples
 
 ```cs
 var cardId = "63c939a5cea0cb006dc9e9dd";
-var cardToUpdate = await _trelloClient.GetCardAsync(cardId); //Get the card you wish to update
 
-//Update various aspects of a card
-cardToUpdate.Start = DateTimeOffset.Now;
-
-cardToUpdate.Cover = null; //Set to Null to remove cover
-
-cardToUpdate.LabelIds.Add("My extra Label Id"); //Add One more label (Use 'TrelloClient.GetLabelsOfBoardAsync()' to find real ids)
-
-var updatedCard = await _trelloClient.UpdateCardAsync(cardToUpdate);
-
-//*********************************************************************
-
-//Move the card to another List and/or Position
-var cardToMove = await _trelloClient.GetCardAsync(cardId); //Get the card you wish to update
-
-cardToMove.ListId = "IdOfTheListToMoveTo";
-cardToMove.Position = 1; //Low number to move to the top, high number to move to the bottom
-
-await _trelloClient.UpdateCardAsync(cardToMove);
+//Update a Card (with new name and description and removal of Due Date)
+var updateCard = await TrelloClient.UpdateCardAsync(cardId, [
+    CardUpdate.Name("New Name"),
+    CardUpdate.Description("New Description"),
+    CardUpdate.DueDate(null),
+]);
 ```
