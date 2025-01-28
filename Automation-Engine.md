@@ -2,8 +2,8 @@ The TrelloDotNet Automation Engine, is a system that leverages [`Trello Webhooks
 
 > A more manual alternative to the Automation Engine is the [Webhook data receiver](WebHook-Data-Receiver). For comparison see [this page](Automation-Engine-vs-WebHook-Data-Receiver-Comparison)
 
-You can break any automation down to 3 parts; A <`Trigger`>, optional <`Condition(s)`>, and <`Action(s)`>
-#### A <`Trigger`>:
+You can break any automation down to 3 parts; <`Trigger(s)`>, optional <`Condition(s)`>, and <`Action(s)`>
+#### One or More <`Trigger(s)`>:
 The user-action on a Trello Board (Examples: 'Move a Card to another list', 'Add a Member to a Card', 'Remove a Label from a Card', 'Create a Card', etc.)
 
 #### Zero, one or more <`Condition(s)`>:
