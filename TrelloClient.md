@@ -234,7 +234,7 @@ On a `Card`, the `Members` of a `Board` can add Comments (Comments in Trello are
 | [RemoveCoverFromCardAsync](RemoveCoverFromCardAsync) | Remove a cover from a Card |
 
 ### Custom Field Features
-NB: Custom Fields are a Premium Trello Feature only :-/
+NB: Custom Fields are a Paid Trello Feature only :-/
 `Custom Fields` are as the name says, fields that you can make yourself in order to add custom values to `Cards`. As an example, Trello does not have a default `Priority` field, but with a custom field, you could make one.
 
 | Feature| Description |
