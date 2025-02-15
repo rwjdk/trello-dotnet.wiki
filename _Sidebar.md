@@ -7,6 +7,7 @@
   - [Attachments](TrelloClient#attachment-features) 
   - [Boards](TrelloClient#board-features) 
   - [Cards](TrelloClient#card-features) 
+    - [GetCardOptions](GetCardOptions)
   - [Checklist](TrelloClient#checklist-features)
   - [Comments](TrelloClient#comments-features)
   - [Covers](TrelloClient#cover-features)
