@@ -17,7 +17,7 @@
   - [Lists](TrelloClient#list-features)
   - [Members](TrelloClient#member-features)
   - [Memberships](TrelloClient#membership-features)
-  - [Organisations](TrelloClient#organization-features)
+  - [Organizations](TrelloClient#organization-features)
   - [PluginData](TrelloClient#plugindata-features)
   - [Search](TrelloClient#search-features)
   - [Stickers](TrelloClient#sticker-features)
