@@ -4,6 +4,41 @@ When you are returning a collection of cards from the API, you can via the [GetC
 
 > Example: _give me all cards on board that have the Red Label, 1-2 Members and the Description contains the word 'Urgent'_
 
+### Fields you can filter by:
+- Name
+- List (ListId)
+- Label (LabelIds)
+- Member (MemberIds)
+- Description
+- Due
+- DueComplete
+- DueWithNoDueComplete
+- Start
+- Created
+- CustomField
+
+### Conditions you can use (depending on the type of field (Example: it does not make sense to use GreaterThan on a Label-field))
+- Equal
+- NotEqual
+- GreaterThan
+- LessThan
+- GreaterThanOrEqual
+- LessThanOrEqual
+- HasAnyValue
+- DoNotHaveAnyValue
+- Contains
+- DoNotContains
+- AnyOfThese
+- AllOfThese
+- NoneOfThese
+- RegEx
+- StartsWith
+- EndsWith
+- DoNotStartWith
+- DoNotEndWith
+- Between
+- NotBetween
+
 ### Two ways to filter
 In TrelloDotNet you have two ways to filter: 
 
