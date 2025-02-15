@@ -29,3 +29,4 @@ In the various methods that return one or more Cards, you can optionally provide
 | Property | Description |
 | ----- | ----- |
 | Filter |  What Kind of Cards should be included (Active, Closed/Archived, or All) [Only used on [GetCardsForBoard](GetCardsOnBoardAsync) Calls] |
+| [FilterConditions](Filter-Condition-System) | Option to filter the cards return based on a filter (Example: _give me all cards on board that have the Red Label, 1-2 Members and the Description contains the word 'Urgent'_) **NB: Please note that the filter is an In-Memory Filter as Trello's do not allow Server-side filtering** |
