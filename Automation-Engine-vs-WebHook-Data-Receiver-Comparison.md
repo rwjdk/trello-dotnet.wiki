@@ -5,7 +5,7 @@ In TrelloDotNet, there are two ways to react to Webhook Events from a Trello Boa
 
 This page compares the two in various aspects for you to choose which is suitable for you:
 
-> For personal preference and having made both I personally prefer the [Automation Engine](Automation-Engine) despite giving up a bit of control.
+> Owner Note: For personal preference and having made both I personally prefer the [Automation Engine](Automation-Engine) despite giving up a bit of control.
 
 | Aspect | Automation Engine | Webhook Data Receiver
 |:---|:---:|:---:|
