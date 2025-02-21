@@ -1,6 +1,6 @@
 [Back to Card Features](TrelloClient#card-features)
 
-Add a Card
+Add a new Card to a board
 
 ## Signature
 ```cs
