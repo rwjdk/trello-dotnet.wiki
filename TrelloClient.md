@@ -275,7 +275,6 @@ This API does not cover every single little or obscure feature the Trello API ha
 | [AddListAsync](AddListAsync) |  Add a List to a Board |
 | [GetListAsync](GetListAsync) | Get a specific List (Column) based on its Id |
 | [GetListsOnBoardAsync](GetListsOnBoardAsync) | Get Lists (Columns) on a Board |
-| [GetListsOnBoardFilteredAsync](GetListsOnBoardFilteredAsync) | Get Lists on board based on their status |
 | [UpdateListAsync](UpdateListAsync) | Update a List |
 | [MoveListToBoardAsync](MoveListToBoardAsync) | Move an entire list to another board |
 | [ArchiveListAsync](ArchiveListAsync) | Archive a List |
