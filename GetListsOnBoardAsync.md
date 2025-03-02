@@ -8,9 +8,10 @@ Get Lists (Columns) on a Board
 /// Get Lists (Columns) on a Board
 /// </summary>
 /// <param name="boardId">Id of the Board (in its long or short version)</param>
+/// <param name="options">Options of the lists</param>
 /// <param name="cancellationToken">Cancellation Token</param>
 /// <returns>List of Lists (Columns)</returns>
-public async Task<List<List>> GetListsOnBoardAsync(string boardId, CancellationToken cancellationToken = default) {...}
+public async Task<List<List>> GetListsOnBoardAsync(string boardId, GetListOptions options, CancellationToken cancellationToken = default) {...}
 ```
 ### Examples
 ```cs
