@@ -6,9 +6,9 @@ When you are returning a collection of cards from the API, you can via the [GetC
 
 ### Fields you can filter by:
 - Name
-- List (ListId)
-- Label (LabelIds)
-- Member (MemberIds)
+- List (Id or Name)
+- Label (Id or Name)
+- Member (Id or Name)
 - Description
 - Due
 - DueComplete
