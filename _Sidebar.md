@@ -22,6 +22,7 @@
     - [GetMemberOptions](GetMemberOptions)
   - [Memberships](TrelloClient#membership-features)
   - [Organizations](TrelloClient#organization-features)
+    - [GetOrganizationOptions](GetOrganizationOptions)
   - [PluginData](TrelloClient#plugindata-features)
   - [Search](TrelloClient#search-features)
   - [Stickers](TrelloClient#sticker-features)
