@@ -6,6 +6,7 @@
   - [Actions](TrelloClient#action-features) 
   - [Attachments](TrelloClient#attachment-features) 
   - [Boards](TrelloClient#board-features) 
+    - [GetBoardOptions](GetBoardOptions)
   - [Cards](TrelloClient#card-features) 
     - [GetCardOptions](GetCardOptions)
   - [Checklist](TrelloClient#checklist-features)
