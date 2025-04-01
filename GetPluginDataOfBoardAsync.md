@@ -1,5 +1,21 @@
-[Back to PluginData features](TrelloClient#plugindata-features)
+This method retrieves all plugin data associated with a specific Trello board. Plugin data represents information stored by Power-Ups (plugins) that are enabled on the board. The returned data includes details for each plugin, with the value field containing JSON strings that represent the plugin-specific data. Users are responsible for deserializing these JSON strings to access the plugin-specific information. This method is useful for accessing and analyzing plugin data for boards, but note that the API does not support adding, updating, or removing plugin data.
 
-Get the Plugin data of a Board. The data is a list with data from each plugin, and the value field is a JSON string value of the one or more fields the plugin owns (since there is no common structure) that you should deserialize on your own.
+## Method Signature
+```csharp
+async Task<List<PluginData>> GetPluginDataOfBoardAsync(string boardId)
+```
 
-> NB: The API does not support Add/Update/Remove of the Plugin Data... On retrieval of the data
+### Parameters
+- `boardId` The unique identifier of the board whose plugin data is to be retrieved.
+### Return value
+`List<PluginData>` A collection of plugin data objects, each containing information about a specific plugin enabled on the board. The `value` field in each object is a JSON string that requires deserialization to access plugin-specific details.
+## Examples
+```csharp
+// Example 1: Retrieve plugin data for a specific board.
+string boardId = "<your_board_id>";
+List<PluginData> pluginData = await trelloClient.GetPluginDataOfBoardAsync(boardId);
+foreach (PluginData data in pluginData)
+{
+    Console.WriteLine($"Plugin ID: {data.PluginId}, Data: {data.Value}");
+}
+```
