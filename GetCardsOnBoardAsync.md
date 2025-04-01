@@ -1,40 +1,39 @@
 [Back to Card Features](TrelloClient#card-features)
 
-Get all open cards on un-archived lists on a board
+This method retrieves all cards associated with a specified Trello board. By default, it fetches cards from unarchived lists, but it can be configured to include archived cards or filter cards based on specific criteria using the [`GetCardOptions`](GetCardOptions) parameter. The method allows customization of the returned card data, such as including only specific fields or nested data, to optimize performance and reduce the need for additional API calls.
 
-> Tip: If you need both Normal + Archived or only Archive cards then use the options.Filter
-
-## Signature
-```cs
-/// <summary>
-/// Get all cards (default only all un-archived lists on a board; use options.Filter to get archived cards)
-/// </summary>
-/// <param name="boardId">Id of the Board (in its long or short version)</param>
-/// <param name="options">Options on how and what should be included on the cards (Example only a few fields to increase performance or more nested data to avoid more API calls)</param>
-/// <param name="cancellationToken">CancellationToken</param>
-/// <returns>List of Cards</returns>
-public async Task<List<Card>> GetCardsOnBoardAsync(string boardId, GetCardOptions options, CancellationToken cancellationToken = default)
+## Method Signature
+```csharp
+async Task<List<Card>> GetCardsOnBoardAsync(string boardId, GetCardOptions options)
 ```
-### Examples
 
-- [E-Learning video](https://youtu.be/ucFGNB1R9Ic)
-
-```cs
-string boardId = "63c939a5cea0cb006dc9e88b";
-
-//Get Cards on board with default return values
-List<Card> cardsOnBoardAsync = await _trelloClient.GetCardsOnBoardAsync(boardId);
-
-//Get Cards on board, but just the Name and StartDate (for better performance) of the Card + Full List instead of just it's Id so you do not need a secondary method call
-List<Card> cardsOnBoardAsync = await _trelloClient.GetCardsOnBoardAsync(boardId, new GetCardOptions
+### Parameters
+- `boardId` The unique identifier of the board from which cards are to be retrieved. It can be provided in its long or short format.
+- `options` An instance of [`GetCardOptions`](GetCardOptions) that allows customization of the data returned for each card. This includes filtering cards (e.g., archived or active), specifying which fields to include, and whether to include nested data such as lists or members.
+### Return value
+`List<Card>` A collection of `Card` objects representing the cards on the specified board. Each card contains details as specified by the [`GetCardOptions`](GetCardOptions) parameter.
+## Examples
+```csharp
+// Example 1: Retrieve all cards from a board with default settings.
+string boardId = "<your_board_id>";
+List<Card> cards = await trelloClient.GetCardsOnBoardAsync(boardId);
+```
+```csharp
+// Example 2: Retrieve cards with specific fields and include their associated lists.
+string boardId = "<your_board_id>";
+GetCardOptions options = new GetCardOptions
 {
-  CardFields = new CardFields(CardFieldsType.Name, CardFieldsType.Start),
-  IncludeList = true
-});
-
-//Get Archived Cards
-List<Card> archivedCardsOnBoardAsync = await _trelloClient.GetCardsOnBoardAsync(boardId, new GetCardOptions 
+    CardFields = new CardFields(CardFieldsType.Name, CardFieldsType.Start),
+    IncludeList = true
+};
+List<Card> cards = await trelloClient.GetCardsOnBoardAsync(boardId, options);
+```
+```csharp
+// Example 3: Retrieve only archived cards from a board.
+string boardId = "<your_board_id>";
+GetCardOptions options = new GetCardOptions
 {
-   Filter = CardsFilter.Closed
-});
+    Filter = CardsFilter.Closed
+};
+List<Card> archivedCards = await trelloClient.GetCardsOnBoardAsync(boardId, options);
 ```
