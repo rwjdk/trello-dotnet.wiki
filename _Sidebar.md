@@ -16,6 +16,7 @@
   - [Generic](TrelloClient#generic-features)
   - [Labels](TrelloClient#label-features)
   - [Lists](TrelloClient#list-features)
+    - [GetListOptions](GetListOptions)
   - [Members](TrelloClient#member-features)
   - [Memberships](TrelloClient#membership-features)
   - [Organizations](TrelloClient#organization-features)
