@@ -16,6 +16,7 @@
   - [Custom Fields](TrelloClient#custom-field-features)
   - [Generic](TrelloClient#generic-features)
   - [Labels](TrelloClient#label-features)
+    - [GetLabelOptions](GetLabelOptions)
   - [Lists](TrelloClient#list-features)
     - [GetListOptions](GetListOptions)
   - [Members](TrelloClient#member-features)
