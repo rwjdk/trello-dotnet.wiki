@@ -1,8 +1,6 @@
 The `GetBoardOptions` class provides options for customizing the data retrieved when fetching boards. This allows for performance optimization and tailored data retrieval.
 
-## Properties
-
-| PropertyName              | Description                                                                                                                                                                                                 |
+| Property              | Description                                                                                                                                                                                                 |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ActionsTypes              | Provide one or more action types (TrelloDotNet.Model.Webhook.WebhookActionTypes) to include with the board.                                                                                                 |
 | AdditionalParameters      | Additional parameters not supported out-of-the-box.                                                                                                                                                         |
