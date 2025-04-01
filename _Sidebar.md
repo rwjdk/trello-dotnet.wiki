@@ -4,6 +4,7 @@
   - [Trello Introduction](Trello-Introduction)
 - [TrelloClient](TrelloClient)
   - [Actions](TrelloClient#action-features) 
+    - [GetActionsOptions](GetActionsOptions)
   - [Attachments](TrelloClient#attachment-features) 
   - [Boards](TrelloClient#board-features) 
     - [GetBoardOptions](GetBoardOptions)
