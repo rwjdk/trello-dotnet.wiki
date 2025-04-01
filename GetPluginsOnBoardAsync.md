@@ -8,7 +8,7 @@ async Task<List<Plugin>> GetPluginsOnBoardAsync(string boardId)
 ### Parameters
 - `boardId` The unique identifier of the Trello board from which to retrieve the plugins.
 ### Return value
-`List<Plugin>` A collection of plugins registered on the specified board. Each plugin provides details about its functionality and integration.
+`List<Plugin>` A collection of plugins registered on the specified board.
 ## Examples
 ```csharp
 // Example 1: Retrieve all plugins on a specific board.
