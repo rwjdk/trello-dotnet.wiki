@@ -19,6 +19,7 @@
   - [Lists](TrelloClient#list-features)
     - [GetListOptions](GetListOptions)
   - [Members](TrelloClient#member-features)
+    - [GetMemberOptions](GetMemberOptions)
   - [Memberships](TrelloClient#membership-features)
   - [Organizations](TrelloClient#organization-features)
   - [PluginData](TrelloClient#plugindata-features)
