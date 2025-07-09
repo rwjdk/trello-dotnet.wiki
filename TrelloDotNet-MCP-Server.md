@@ -1,3 +1,5 @@
+>**TL;DR**: Use HTTP MCP Remote Server URL: https://trellodotnetassistantbackend.azurewebsites.net/runtime/webhooks/mcp/sse?code=Tools in your `mcp.json`
+
 ## What is MCP
 
 The Model Context Protocol (MCP) is a new AI standard that enables Large Language Models (LLMs) to call remote tools and retrieve precise, domain-specific information they don't inherently possess.
