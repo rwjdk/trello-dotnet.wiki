@@ -24,7 +24,7 @@ foreach (var customFieldItem in customFieldItemsForCardAsync)
     string checkboxValue = customFieldItem.Value.CheckedAsString;
     string dateValue = customFieldItem.Value.DateAsString;
     string numberValue = customFieldItem.Value.NumberAsString;
-    string textvalue = customFieldItem.Value.TextAsString;
+    string textValue = customFieldItem.Value.TextAsString;
     string? listValueId = customFieldItem.ValueId;
 }
 
@@ -32,8 +32,10 @@ foreach (var customFieldItem in customFieldItemsForCardAsync)
 var boardId = "63c939a5cea0cb006dc9e88b";
 List<CustomField>? customFieldsOnBoard = await _trelloClient.GetCustomFieldsOnBoardAsync(boardId);
 CustomField customField = customFieldsOnBoard.First(x => x.Name == "Priority");
-_trelloClient.Options.IncludeCustomFieldsInCardGetMethods = true;
-Card? card = await _trelloClient.GetCardAsync(cardId);
+Card? card = await _trelloClient.GetCardAsync(cardId, new GetCardOptions
+{
+    IncludeCustomFieldItems = true
+});
 CustomFieldOption option = card.CustomFieldItems.GetCustomFieldValueAsOption(customField);
 var priorityDescription = option.Value.Text;
 ```
