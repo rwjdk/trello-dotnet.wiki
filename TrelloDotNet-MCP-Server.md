@@ -36,13 +36,6 @@ To effectively use the Model Context Protocol (MCP) with your IDE and AI assista
 
 ## Setup
 
-### Quick Setup
-
-<a href="cursor://anysphere.cursor-deeplink/mcp/install?name=TrelloDotNetMcp&config=eyJ1cmwiOiJodHRwczovL3RyZWxsb2RvdG5ldGFzc2lzdGFudGJhY2tlbmQuYXp1cmV3ZWJzaXRlcy5uZXQvcnVudGltZS93ZWJob29rcy9tY3Avc3NlP2NvZGU9VG9vbHMifQ%3D%3D
-"><img src="https://cursor.com/deeplink/mcp-install-light.svg" alt="Add TrelloDotNetMcp MCP server to Cursor" height="32" /></a>
-
-### Manual Setup
-
 The TrelloDotNet MCP Server needs to be entered in your `mcp.json` file, which belongs to your development environment:
 
 ```json
