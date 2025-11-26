@@ -1,4 +1,4 @@
->**TL;DR**: Use HTTP MCP Remote Server URL: https://trellodotnetassistantbackend.azurewebsites.net/runtime/webhooks/mcp/sse?code=Tools in your `mcp.json`
+>**TL;DR**: Use HTTP MCP Remote Server URL: https://trellodotnetassistantbackend.azurewebsites.net/runtime/webhooks/mcp?code=Tools in your `mcp.json`
 
 ## What is MCP
 
@@ -41,7 +41,7 @@ The TrelloDotNet MCP Server needs to be entered in your `mcp.json` file, which b
 ```json
 "TrelloDotNetMcp": 
 {
-  "url": "https://trellodotnetassistantbackend.azurewebsites.net/runtime/webhooks/mcp/sse?code=Tools"
+  "url": "https://trellodotnetassistantbackend.azurewebsites.net/runtime/webhooks/mcp?code=Tools"
 }
 ```
 
