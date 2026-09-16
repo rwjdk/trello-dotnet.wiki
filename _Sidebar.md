@@ -3,6 +3,7 @@
 - [Home](Home)
   - [Trello Introduction](Trello-Introduction)
 - [TrelloClient](TrelloClient)
+  - [OAuth 2.0](OAuth-2.0)
   - [Actions](TrelloClient#action-features) 
     - [GetActionsOptions](GetActionsOptions)
   - [Attachments](TrelloClient#attachment-features) 
