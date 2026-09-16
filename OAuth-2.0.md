@@ -1,5 +1,3 @@
-# OAuth 2.0
-
 TrelloDotNet supports Trello's OAuth 2.0 authorization-code flow with PKCE. OAuth 2.0 is intended for applications that act on behalf of a Trello user. The user must complete an interactive browser authorization at least once. After that, a refresh token can keep the application authorized without further interaction while the grant and refresh-token chain remain valid.
 
 The implementation has two distinct parts:
