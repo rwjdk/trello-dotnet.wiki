@@ -1,6 +1,11 @@
 This is the Main Client to communicate with the Trello API (aka everything is done via this)
 
 ## Creating a new TrelloClient
+
+`TrelloClient` supports both Trello Auth API key/token authentication and OAuth 2.0. See the dedicated [OAuth 2.0 setup and usage guide](OAuth-2.0) for app configuration, browser authorization, PKCE, scopes, refresh-token storage, client lifetime, Blazor integration, and troubleshooting.
+
+### Trello Auth API key and token
+
 In order to instantiate the client you need to provide:
 | Option | Description | 
 |:---|:---|
@@ -108,6 +113,28 @@ Checklist newChecklist = new Checklist("Sample Checklist", checklistItems);
 Checklist addedChecklist = await client.AddChecklistAsync("<cardId>", newChecklist);
 
 ```
+
+### OAuth 2.0
+
+After completing the interactive OAuth 2.0 authorization flow, create a client from either an access token or a refresh token.
+
+Use an externally managed access token:
+
+```cs
+TrelloClient client = TrelloClient.FromOAuth2AccessToken(accessToken);
+```
+
+Or let TrelloDotNet obtain and refresh access tokens while your application durably saves every replacement refresh token:
+
+```cs
+TrelloClient client = TrelloClient.FromOAuth2RefreshToken(
+    clientId,
+    refreshToken,
+    refreshTokenSaver: SaveRefreshTokenAsync);
+```
+
+Refresh tokens rotate and may only be used once. Reuse one long-lived `TrelloClient` for each refresh-token lineage, and do not create multiple clients from the same refresh token. The complete authorization and persistence workflow is documented on the [OAuth 2.0 page](OAuth-2.0).
+
 ### TrelloClientOptions
 The TrelloClientOptions can be passed optionally to the TrelloClient Constructor with the following options:
 | Option | Description | 
@@ -118,6 +145,7 @@ The TrelloClientOptions can be passed optionally to the TrelloClient Constructor
 |`MaxRetryCountForTokenLimitExceeded` | Controls how many automated Retries the API should try in case if get an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 3) set to -1 to disable the system |
 |`DelayInSecondsToWaitInTokenLimitExceededRetry` | Controls how long in seconds system should wait between retries, should it receive an 'API_TOKEN_LIMIT_EXCEEDED' error from Trello (Default 1 sec) |
 |`SendCredentialsMode` | Controls if credentials are sent as query string (`QueryString`, default) or via `Authorization` header (`Header`) |
+|`Secret` | Trello Auth application secret or confidential OAuth 2.0 client secret used to validate Webhook signatures |
 
 **Example of sending credentials via headers**
 ```cs
